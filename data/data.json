@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-28T23:21:27.874486+01:00",
+ "generatedAt": "2026-11-28T23:53:51.035648+01:00",
  "windowDays": 3,
  "days": [
   "2026-11-28",
@@ -7401,7 +7401,41 @@
        "reason": "Leg Injury"
       }
      ],
-     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Tabelle, Verletztenliste, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
+     "lineups": {
+      "home": {
+       "formation": "3-4-1-2",
+       "xi": [
+        "R. Celentano",
+        "M. Robinson",
+        "J. Malatini",
+        "K. Smith",
+        "D. Douděra",
+        "P. Bucha",
+        "O. Nwobodo",
+        "T. Malacia",
+        "Evander",
+        "T. Barlow",
+        "K. Denkey"
+       ]
+      },
+      "away": {
+       "formation": "4-2-3-1",
+       "xi": [
+        "B. Schwake",
+        "A. Najar",
+        "J. Palacios",
+        "M. Woledzi",
+        "R. Baker-Whiting",
+        "P. Yazbek",
+        "M. Corcoran",
+        "C. Espinoza",
+        "H. Mukhtar",
+        "E. Saad",
+        "S. Surridge"
+       ]
+      }
+     },
+     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Tabelle, Verletztenliste, offizielle Aufstellungen, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
     },
     {
      "kickoff": "2026-11-29T02:30:00+01:00",
