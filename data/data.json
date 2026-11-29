@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T13:42:36.548496+01:00",
+ "generatedAt": "2026-11-29T15:58:23.600861+01:00",
  "windowDays": 3,
  "days": [
   "2026-11-29",
@@ -114,9 +114,9 @@
       }
      ],
      "prediction": {
-      "pHome": 0.3745,
+      "pHome": 0.3746,
       "pDraw": 0.223,
-      "pAway": 0.4025,
+      "pAway": 0.4023,
       "pOver25": 0.6775,
       "pBtts": 0.6812,
       "xgHome": 1.71,
@@ -214,7 +214,13 @@
        "reason": "Ankle Injury"
       }
      ],
-     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Verletztenliste, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
+     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Verletztenliste, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren.",
+     "news": [
+      {
+       "title": "LIVE! Starke Flanke von Scherhant - Freiburg aktuell Erster",
+       "link": "https://www.kicker.de/live-starke-flanke-von-scherhant-freiburg-aktuell-erster-1275293/artikel#omrss"
+      }
+     ]
     },
     {
      "kickoff": "2026-11-29T17:30:00+01:00",
@@ -272,17 +278,17 @@
       }
      ],
      "prediction": {
-      "pHome": 0.5835,
+      "pHome": 0.5834,
       "pDraw": 0.1924,
-      "pAway": 0.2239,
+      "pAway": 0.224,
       "pOver25": 0.732,
-      "pBtts": 0.6905,
+      "pBtts": 0.6906,
       "xgHome": 2.37,
       "xgAway": 1.43,
       "tipScore": "2:1",
       "confidence": "hoch"
      },
-     "pBtts": 0.6905,
+     "pBtts": 0.6906,
      "odds": {
       "h": 1.86,
       "d": 4.6,
@@ -404,10 +410,10 @@
       }
      ],
      "prediction": {
-      "pHome": 0.6197,
+      "pHome": 0.6198,
       "pDraw": 0.2069,
       "pAway": 0.1733,
-      "pOver25": 0.583,
+      "pOver25": 0.5831,
       "pBtts": 0.5445,
       "xgHome": 2.05,
       "xgAway": 0.98,
@@ -423,8 +429,8 @@
      },
      "value": {
       "outcome": "1",
-      "edge": 0.1644,
-      "modelP": 0.6197,
+      "edge": 0.1645,
+      "modelP": 0.6198,
       "odds": 2.14
      },
      "scorersHome": [
@@ -512,10 +518,6 @@
      "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Verletztenliste, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren.",
      "news": [
       {
-       "title": "Verschärfen formstarke Bayern-Amateure die Krise von Wacker Burghausen?",
-       "link": "https://www.kicker.de/verschaerfen-formstarke-bayern-amateure-die-krise-von-wacker-burghausen-1238049/artikel#omrss"
-      },
-      {
        "title": "OP nötig: Laimer fehlt FC Bayern \"bis auf Weiteres\"",
        "link": "https://www.kicker.de/op-noetig-laimer-fehlt-fc-bayern-bis-auf-weiteres-1276130/artikel#omrss"
       },
@@ -534,324 +536,15 @@
    "name": "2. Bundesliga",
    "flag": "🇩🇪",
    "espn": "ger.2",
-   "matches": [
-    {
-     "kickoff": "2026-11-29T13:30:00+01:00",
-     "home": "1. FC Magdeburg",
-     "away": "Energie Cottbus",
-     "homeIcon": "https://upload.wikimedia.org/wikipedia/commons/8/84/1._FC_Magdeburg.svg",
-     "awayIcon": "https://upload.wikimedia.org/wikipedia/commons/5/55/Logo_Energie_Cottbus.svg",
-     "matchday": 13,
-     "roundName": null,
-     "formHome": [
-      "N",
-      "S",
-      "U",
-      "S",
-      "S"
-     ],
-     "formAway": [
-      "U",
-      "U",
-      "N",
-      "U",
-      "N"
-     ],
-     "formHomeH": [
-      "S",
-      "S",
-      "S",
-      "S",
-      "S"
-     ],
-     "formAwayA": [
-      "U",
-      "S",
-      "N",
-      "U",
-      "U"
-     ],
-     "load14Home": 1,
-     "load14Away": 1,
-     "posHome": 3,
-     "posAway": 18,
-     "nTeams": 18,
-     "h2h": [],
-     "prediction": {
-      "pHome": 0.7371,
-      "pDraw": 0.1415,
-      "pAway": 0.1203,
-      "pOver25": 0.7891,
-      "pBtts": 0.6626,
-      "xgHome": 3.01,
-      "xgAway": 1.2,
-      "tipScore": "3:1",
-      "confidence": "hoch"
-     },
-     "pBtts": 0.6626,
-     "odds": {
-      "h": 1.43,
-      "d": 4.25,
-      "a": 5.75,
-      "src": "Unibet (NL)"
-     },
-     "value": {
-      "outcome": "1",
-      "edge": 0.1063,
-      "modelP": 0.7371,
-      "odds": 1.43
-     },
-     "scorersHome": [
-      {
-       "name": "E. Iyoha",
-       "goals": 7
-      },
-      {
-       "name": "M. Zukowski",
-       "goals": 6
-      },
-      {
-       "name": "R. Simic",
-       "goals": 2
-      }
-     ],
-     "scorersAway": [
-      {
-       "name": "Tolcay Cigerci",
-       "goals": 5
-      },
-      {
-       "name": "J. Butler",
-       "goals": 5
-      },
-      {
-       "name": "Lucas Copado",
-       "goals": 2
-      }
-     ],
-     "scorersPeriod": "Saison",
-     "analysis": "1. FC Magdeburg geht als klarer Favorit (74 %) in das Heimspiel gegen Energie Cottbus. In der Tabelle stehen sich Platz 3 und Platz 18 gegenüber. Die Form spricht für 1. FC Magdeburg: 3 Siege aus den letzten 5 Spielen, Energie Cottbus holte nur 0. Heim-/Auswärtsbilanz: 1. FC Magdeburg gewann 5 der letzten 5 Heimspiele, Energie Cottbus 1 der letzten 5 Auswärtsspiele. Das Modell erwartet ein torreiches Spiel (xG 3,0:1,2; über 2,5 Tore: 79 %, beide Teams treffen zu 66 %). Gefährlichste Torschützen: bei 1. FC Magdeburg E. Iyoha (7 Tore) und bei Energie Cottbus Tolcay Cigerci (5 Tore). Quoten-Hinweis: Das Modell hält Tipp 1 (Quote 1,43) für 11 Prozentpunkte wahrscheinlicher als der Markt.",
-     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: bestätigte Ausfälle, Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren.",
-     "news": [
-      {
-       "title": "LIVE! Fürth trifft den Pfosten - Rauch stoppt Partie in Magdeburg - Arnold in Wolfsburgs Abwehr",
-       "link": "https://www.kicker.de/live-fuerth-trifft-den-pfosten-rauch-stoppt-partie-in-magdeburg-arnold-in-wolfsburgs-abwehr-1275290/artikel#omrss"
-      }
-     ]
-    },
-    {
-     "kickoff": "2026-11-29T13:30:00+01:00",
-     "home": "Eintracht Braunschweig",
-     "away": "VfL Wolfsburg",
-     "homeIcon": "https://upload.wikimedia.org/wikipedia/de/4/45/Logo_Eintracht_Braunschweig.svg",
-     "awayIcon": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/VfL_Wolfsburg_logo_2026.svg/960px-VfL_Wolfsburg_logo_2026.svg.png",
-     "matchday": 13,
-     "roundName": null,
-     "formHome": [
-      "N",
-      "S",
-      "N",
-      "U",
-      "S"
-     ],
-     "formAway": [
-      "S",
-      "U",
-      "S",
-      "N",
-      "S"
-     ],
-     "formHomeH": [
-      "N",
-      "U",
-      "S",
-      "S",
-      "U"
-     ],
-     "formAwayA": [
-      "S",
-      "N",
-      "U",
-      "U",
-      "N"
-     ],
-     "load14Home": 1,
-     "load14Away": 1,
-     "posHome": 12,
-     "posAway": 4,
-     "nTeams": 18,
-     "h2h": [],
-     "prediction": {
-      "pHome": 0.2235,
-      "pDraw": 0.2055,
-      "pAway": 0.5709,
-      "pOver25": 0.6662,
-      "pBtts": 0.6387,
-      "xgHome": 1.28,
-      "xgAway": 2.15,
-      "tipScore": "1:2",
-      "confidence": "hoch"
-     },
-     "pBtts": 0.6387,
-     "odds": {
-      "h": 4.35,
-      "d": 4.14,
-      "a": 1.71,
-      "src": "Pinnacle"
-     },
-     "value": null,
-     "scorersHome": [
-      {
-       "name": "J. Urbich",
-       "goals": 4
-      },
-      {
-       "name": "Y. Sturm",
-       "goals": 4
-      },
-      {
-       "name": "Mehmet Can Aydin",
-       "goals": 2
-      }
-     ],
-     "scorersAway": [
-      {
-       "name": "F. Reese",
-       "goals": 6
-      },
-      {
-       "name": "R. Glatzel",
-       "goals": 5
-      },
-      {
-       "name": "A. Bernhardsson",
-       "goals": 4
-      }
-     ],
-     "scorersPeriod": "Saison",
-     "analysis": "VfL Wolfsburg reist als klarer Favorit (57 %) zu Eintracht Braunschweig. In der Tabelle stehen sich Platz 12 und Platz 4 gegenüber. Heim-/Auswärtsbilanz: Eintracht Braunschweig gewann 2 der letzten 5 Heimspiele, VfL Wolfsburg 1 der letzten 5 Auswärtsspiele. Das Modell erwartet ein torreiches Spiel (xG 1,3:2,1; über 2,5 Tore: 67 %, beide Teams treffen zu 64 %). Gefährlichste Torschützen: bei Eintracht Braunschweig J. Urbich (4 Tore) und bei VfL Wolfsburg F. Reese (6 Tore).",
-     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: bestätigte Ausfälle, Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren.",
-     "news": [
-      {
-       "title": "LIVE! Fürth trifft den Pfosten - Rauch stoppt Partie in Magdeburg - Arnold in Wolfsburgs Abwehr",
-       "link": "https://www.kicker.de/live-fuerth-trifft-den-pfosten-rauch-stoppt-partie-in-magdeburg-arnold-in-wolfsburgs-abwehr-1275290/artikel#omrss"
-      }
-     ]
-    },
-    {
-     "kickoff": "2026-11-29T13:30:00+01:00",
-     "home": "SpVgg Greuther Fürth",
-     "away": "DSC Arminia Bielefeld",
-     "homeIcon": "https://i.imgur.com/pwuVbKr.png",
-     "awayIcon": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Arminia_Bielefeld_Logo_2021%E2%80%93.svg",
-     "matchday": 13,
-     "roundName": null,
-     "formHome": [
-      "S",
-      "N",
-      "S",
-      "N",
-      "N"
-     ],
-     "formAway": [
-      "S",
-      "N",
-      "S",
-      "S",
-      "N"
-     ],
-     "formHomeH": [
-      "N",
-      "N",
-      "U",
-      "S",
-      "S"
-     ],
-     "formAwayA": [
-      "N",
-      "N",
-      "S",
-      "N",
-      "S"
-     ],
-     "load14Home": 1,
-     "load14Away": 1,
-     "posHome": 14,
-     "posAway": 8,
-     "nTeams": 18,
-     "h2h": [
-      {
-       "date": "20.02.2026",
-       "home": "SpVgg Greuther Fürth",
-       "away": "DSC Arminia Bielefeld",
-       "score": "2:1"
-      },
-      {
-       "date": "19.09.2025",
-       "home": "DSC Arminia Bielefeld",
-       "away": "SpVgg Greuther Fürth",
-       "score": "1:3"
-      }
-     ],
-     "prediction": {
-      "pHome": 0.3667,
-      "pDraw": 0.2349,
-      "pAway": 0.3984,
-      "pOver25": 0.6161,
-      "pBtts": 0.6336,
-      "xgHome": 1.55,
-      "xgAway": 1.63,
-      "tipScore": "1:1",
-      "confidence": "hoch"
-     },
-     "pBtts": 0.6336,
-     "odds": {
-      "h": 3.17,
-      "d": 3.18,
-      "a": 2.35,
-      "src": "Pinnacle"
-     },
-     "value": {
-      "outcome": "1",
-      "edge": 0.0678,
-      "modelP": 0.3667,
-      "odds": 3.17
-     },
-     "scorersHome": [
-      {
-       "name": "F. Klaus",
-       "goals": 7
-      },
-      {
-       "name": "O. Pohlmann",
-       "goals": 2
-      },
-      {
-       "name": "Omar Sillah",
-       "goals": 2
-      }
-     ],
-     "scorersAway": [
-      {
-       "name": "Joel Grodowski",
-       "goals": 7
-      },
-      {
-       "name": "M. Wörl",
-       "goals": 2
-      },
-      {
-       "name": "M. Mehlem",
-       "goals": 1
-      }
-     ],
-     "scorersPeriod": "Saison",
-     "analysis": "Zwischen SpVgg Greuther Fürth und DSC Arminia Bielefeld deutet das Modell auf ein Duell auf Augenhöhe hin (Sieg SpVgg Greuther Fürth 37 %, Unentschieden 23 %, Sieg DSC Arminia Bielefeld 40 %). In der Tabelle stehen sich Platz 14 und Platz 8 gegenüber. Heim-/Auswärtsbilanz: SpVgg Greuther Fürth gewann 2 der letzten 5 Heimspiele, DSC Arminia Bielefeld 2 der letzten 5 Auswärtsspiele. Das letzte Duell (2026) endete 2:1 (SpVgg Greuther Fürth – DSC Arminia Bielefeld). Das Modell erwartet ein torreiches Spiel (xG 1,6:1,6; über 2,5 Tore: 62 %, beide Teams treffen zu 63 %). Gefährlichste Torschützen: bei SpVgg Greuther Fürth F. Klaus (7 Tore) und bei DSC Arminia Bielefeld Joel Grodowski (7 Tore). Quoten-Hinweis: Das Modell hält Tipp 1 (Quote 3,17) für 7 Prozentpunkte wahrscheinlicher als der Markt.",
-     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: bestätigte Ausfälle, Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
-    }
-   ],
+   "matches": [],
    "seasonHasStarted": true,
-   "isCup": false
+   "isCup": false,
+   "nextMatch": {
+    "kickoff": "2026-12-04T18:30:00+01:00",
+    "home": "DSC Arminia Bielefeld",
+    "away": "Dynamo Dresden",
+    "matchday": 14
+   }
   },
   {
    "id": "bl3",
@@ -902,10 +595,10 @@
      "nTeams": 20,
      "h2h": [],
      "prediction": {
-      "pHome": 0.6337,
+      "pHome": 0.6338,
       "pDraw": 0.2284,
-      "pAway": 0.1379,
-      "pOver25": 0.4339,
+      "pAway": 0.1378,
+      "pOver25": 0.434,
       "pBtts": 0.4021,
       "xgHome": 1.75,
       "xgAway": 0.67,
@@ -921,8 +614,8 @@
      },
      "value": {
       "outcome": "1",
-      "edge": 0.2165,
-      "modelP": 0.6337,
+      "edge": 0.2166,
+      "modelP": 0.6338,
       "odds": 2.2
      },
      "scorersHome": [
@@ -958,7 +651,7 @@
      "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: bestätigte Ausfälle, Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren.",
      "news": [
       {
-       "title": "LIVE! Fortuna gastiert zum Kölner Derby bei der Viktoria",
+       "title": "4:1 gegen die Fortuna: Spitzenreiter Viktoria auch im Kölner Derby torhungrig",
        "link": "https://www.kicker.de/vikt-koeln-gegen-f-koeln-2026-liga-5233357/spielbericht#omrss"
       }
      ]
@@ -1006,17 +699,17 @@
      "nTeams": 20,
      "h2h": [],
      "prediction": {
-      "pHome": 0.5018,
-      "pDraw": 0.2489,
-      "pAway": 0.2493,
+      "pHome": 0.5016,
+      "pDraw": 0.249,
+      "pAway": 0.2494,
       "pOver25": 0.4967,
-      "pBtts": 0.5209,
+      "pBtts": 0.521,
       "xgHome": 1.61,
-      "xgAway": 1.05,
+      "xgAway": 1.06,
       "tipScore": "1:1",
       "confidence": "hoch"
      },
-     "pBtts": 0.5209,
+     "pBtts": 0.521,
      "odds": {
       "h": 1.62,
       "d": 4.3,
@@ -1054,7 +747,13 @@
      ],
      "scorersPeriod": "Saison",
      "analysis": "SV Wehen Wiesbaden ist gegen SV Meppen leicht favorisiert (50 % zu 25 %). In der Tabelle stehen sich Platz 9 und Platz 13 gegenüber. Heim-/Auswärtsbilanz: SV Wehen Wiesbaden gewann 3 der letzten 5 Heimspiele, SV Meppen 1 der letzten 5 Auswärtsspiele. Das Modell erwartet eine offene Tor-Ausbeute (xG 1,6:1,1; über 2,5 Tore: 50 %, beide Teams treffen zu 52 %). Gefährlichste Torschützen: bei SV Wehen Wiesbaden G. Fechner (3 Tore) und bei SV Meppen Stefan Rankic (3 Tore).",
-     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: bestätigte Ausfälle, Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
+     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: bestätigte Ausfälle, Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren.",
+     "news": [
+      {
+       "title": "LIVE! Aufsteiger Meppen bei SVWW zu Gast",
+       "link": "https://www.kicker.de/wiesbaden-gegen-meppen-2026-liga-5233355/spielbericht#omrss"
+      }
+     ]
     },
     {
      "kickoff": "2026-11-29T19:30:00+01:00",
@@ -1112,9 +811,9 @@
       }
      ],
      "prediction": {
-      "pHome": 0.4465,
+      "pHome": 0.4464,
       "pDraw": 0.2352,
-      "pAway": 0.3183,
+      "pAway": 0.3184,
       "pOver25": 0.6015,
       "pBtts": 0.6179,
       "xgHome": 1.7,
@@ -1172,558 +871,6 @@
    "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
    "espn": "eng.1",
    "matches": [
-    {
-     "kickoff": "2026-11-29T15:05:00+01:00",
-     "home": "Brighton & Hove Albion",
-     "away": "Newcastle United",
-     "homeIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
-     "awayIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
-     "matchday": null,
-     "roundName": null,
-     "formHome": [
-      "S",
-      "N",
-      "S",
-      "S",
-      "N"
-     ],
-     "formAway": [
-      "N",
-      "S",
-      "N",
-      "U",
-      "U"
-     ],
-     "formHomeH": [
-      "S",
-      "U",
-      "S",
-      "S",
-      "S"
-     ],
-     "formAwayA": [
-      "S",
-      "N",
-      "N",
-      "S",
-      "U"
-     ],
-     "load14Home": 1,
-     "load14Away": 1,
-     "posHome": 2,
-     "posAway": 13,
-     "nTeams": 20,
-     "h2h": [
-      {
-       "date": "02.05.2026",
-       "home": "Newcastle",
-       "away": "Brighton",
-       "score": "3:1"
-      },
-      {
-       "date": "18.10.2025",
-       "home": "Brighton",
-       "away": "Newcastle",
-       "score": "2:1"
-      }
-     ],
-     "prediction": {
-      "pHome": 0.6583,
-      "pDraw": 0.1932,
-      "pAway": 0.1484,
-      "pOver25": 0.5977,
-      "pBtts": 0.5343,
-      "xgHome": 2.17,
-      "xgAway": 0.92,
-      "tipScore": "2:0",
-      "confidence": "hoch"
-     },
-     "pBtts": 0.5343,
-     "odds": {
-      "h": 1.56,
-      "d": 4.48,
-      "a": 6.02,
-      "src": "Pinnacle"
-     },
-     "value": null,
-     "scorersHome": [
-      {
-       "name": "P. Groß",
-       "goals": 4
-      },
-      {
-       "name": "C. Kostoulas",
-       "goals": 3
-      }
-     ],
-     "scorersAway": [],
-     "scorersPeriod": "Saison",
-     "analysis": "Brighton & Hove Albion geht als klarer Favorit (66 %) in das Heimspiel gegen Newcastle United. In der Tabelle stehen sich Platz 2 und Platz 13 gegenüber. Die Form spricht für Brighton & Hove Albion: 3 Siege aus den letzten 5 Spielen, Newcastle United holte nur 1. Heim-/Auswärtsbilanz: Brighton & Hove Albion gewann 4 der letzten 5 Heimspiele, Newcastle United 2 der letzten 5 Auswärtsspiele. Das letzte Duell (2026) endete 3:1 (Newcastle – Brighton). Das Modell erwartet ein torreiches Spiel (xG 2,2:0,9; über 2,5 Tore: 60 %, beide Teams treffen zu 53 %). Personal: Brighton & Hove Albion fehlen 17 Spieler (u.a. C. Baleba); Newcastle United fehlen 11 Spieler (u.a. Joelinton).",
-     "injuriesHome": [
-      {
-       "name": "C. Baleba",
-       "reason": "Ankle Injury"
-      },
-      {
-       "name": "Y. Minteh",
-       "reason": "Injury"
-      },
-      {
-       "name": "M. O'Riley",
-       "reason": "Illness"
-      },
-      {
-       "name": "J. Hinshelwood",
-       "reason": "Injury"
-      },
-      {
-       "name": "M. Orozco",
-       "reason": "Injury"
-      },
-      {
-       "name": "G. Rutter",
-       "reason": "Injury"
-      }
-     ],
-     "injuriesAway": [
-      {
-       "name": "Joelinton",
-       "reason": "Injury"
-      },
-      {
-       "name": "V. Livramento",
-       "reason": "Hamstring Injury"
-      },
-      {
-       "name": "D. Burn",
-       "reason": "Ankle Injury"
-      },
-      {
-       "name": "W. Osula",
-       "reason": "Injury"
-      },
-      {
-       "name": "A. Elanga",
-       "reason": "Knee Injury"
-      },
-      {
-       "name": "E. Jaouen",
-       "reason": "Ankle Injury"
-      }
-     ],
-     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Verletztenliste, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
-    },
-    {
-     "kickoff": "2026-11-29T15:05:00+01:00",
-     "home": "Crystal Palace",
-     "away": "Hull City",
-     "homeIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
-     "awayIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
-     "matchday": null,
-     "roundName": null,
-     "formHome": [
-      "N",
-      "N",
-      "N",
-      "N",
-      "N"
-     ],
-     "formAway": [
-      "N",
-      "U",
-      "U",
-      "N",
-      "S"
-     ],
-     "formHomeH": [
-      "N",
-      "N",
-      "S",
-      "N",
-      "N"
-     ],
-     "formAwayA": [
-      "S",
-      "U",
-      "N",
-      "N",
-      "N"
-     ],
-     "load14Home": 1,
-     "load14Away": 1,
-     "posHome": 20,
-     "posAway": 12,
-     "nTeams": 20,
-     "h2h": [],
-     "prediction": {
-      "pHome": 0.2428,
-      "pDraw": 0.2741,
-      "pAway": 0.483,
-      "pOver25": 0.399,
-      "pBtts": 0.4437,
-      "xgHome": 0.9,
-      "xgAway": 1.39,
-      "tipScore": "0:1",
-      "confidence": "hoch"
-     },
-     "pBtts": 0.4437,
-     "odds": {
-      "h": 2.04,
-      "d": 3.64,
-      "a": 3.85,
-      "src": "Pinnacle"
-     },
-     "value": {
-      "outcome": "2",
-      "edge": 0.2295,
-      "modelP": 0.483,
-      "odds": 3.85
-     },
-     "scorersHome": [],
-     "scorersAway": [
-      {
-       "name": "O. McBurnie",
-       "goals": 4
-      },
-      {
-       "name": "M. Belloumi",
-       "goals": 3
-      }
-     ],
-     "scorersPeriod": "Saison",
-     "analysis": "Hull City ist bei Crystal Palace leicht favorisiert (49 % zu 24 %). In der Tabelle stehen sich Platz 20 und Platz 11 gegenüber. Heim-/Auswärtsbilanz: Crystal Palace gewann 1 der letzten 5 Heimspiele, Hull City 1 der letzten 5 Auswärtsspiele. Das Modell erwartet eher wenige Tore (xG 0,9:1,4; über 2,5 Tore: 40 %, beide Teams treffen zu 44 %). Quoten-Hinweis: Das Modell hält Tipp 2 (Quote 3,85) für 23 Prozentpunkte wahrscheinlicher als der Markt. Personal: Crystal Palace fehlen 11 Spieler (u.a. I. Sarr); Hull City fehlen 18 Spieler (u.a. J. Butland).",
-     "injuriesHome": [
-      {
-       "name": "I. Sarr",
-       "reason": "Injury"
-      },
-      {
-       "name": "E. Nketiah",
-       "reason": "Injury"
-      },
-      {
-       "name": "A. Disasi",
-       "reason": "Red Card"
-      },
-      {
-       "name": "D. Henderson",
-       "reason": "Foot Injury"
-      },
-      {
-       "name": "B. Chilwell",
-       "reason": "Injury"
-      },
-      {
-       "name": "J. Larsen",
-       "reason": "Ankle Injury"
-      }
-     ],
-     "injuriesAway": [
-      {
-       "name": "J. Butland",
-       "reason": "Arm Injury"
-      },
-      {
-       "name": "J. Gelhardt",
-       "reason": "Ankle Injury"
-      },
-      {
-       "name": "D. Gyabi",
-       "reason": "Groin Injury"
-      },
-      {
-       "name": "M. Jacob",
-       "reason": "Hip Injury"
-      },
-      {
-       "name": "H. Morita",
-       "reason": "Calf Injury"
-      },
-      {
-       "name": "O. Zambrano",
-       "reason": "Hamstring Injury"
-      }
-     ],
-     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Verletztenliste, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
-    },
-    {
-     "kickoff": "2026-11-29T15:05:00+01:00",
-     "home": "Fulham",
-     "away": "AFC Bournemouth",
-     "homeIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
-     "awayIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
-     "matchday": null,
-     "roundName": null,
-     "formHome": [
-      "S",
-      "S",
-      "U",
-      "U",
-      "U"
-     ],
-     "formAway": [
-      "S",
-      "S",
-      "S",
-      "S",
-      "S"
-     ],
-     "formHomeH": [
-      "N",
-      "N",
-      "U",
-      "S",
-      "U"
-     ],
-     "formAwayA": [
-      "N",
-      "U",
-      "N",
-      "S",
-      "S"
-     ],
-     "load14Home": 1,
-     "load14Away": 1,
-     "posHome": 17,
-     "posAway": 7,
-     "nTeams": 20,
-     "h2h": [
-      {
-       "date": "09.05.2026",
-       "home": "Fulham",
-       "away": "Bournemouth",
-       "score": "0:1"
-      },
-      {
-       "date": "03.10.2025",
-       "home": "Bournemouth",
-       "away": "Fulham",
-       "score": "3:1"
-      }
-     ],
-     "prediction": {
-      "pHome": 0.3519,
-      "pDraw": 0.2729,
-      "pAway": 0.3752,
-      "pOver25": 0.4443,
-      "pBtts": 0.4994,
-      "xgHome": 1.2,
-      "xgAway": 1.25,
-      "tipScore": "1:1",
-      "confidence": "hoch"
-     },
-     "pBtts": 0.4994,
-     "odds": {
-      "h": 2.91,
-      "d": 3.48,
-      "a": 2.54,
-      "src": "Pinnacle"
-     },
-     "value": null,
-     "scorersHome": [],
-     "scorersAway": [
-      {
-       "name": "Evanilson",
-       "goals": 6
-      },
-      {
-       "name": "Marcus Tavernier",
-       "goals": 5
-      }
-     ],
-     "scorersPeriod": "Saison",
-     "analysis": "Zwischen Fulham und AFC Bournemouth deutet das Modell auf ein Duell auf Augenhöhe hin (Sieg Fulham 35 %, Unentschieden 27 %, Sieg AFC Bournemouth 38 %). In der Tabelle stehen sich Platz 15 und Platz 5 gegenüber. Die Form spricht für AFC Bournemouth: 5 Siege aus den letzten 5 Spielen, Fulham holte nur 2. Heim-/Auswärtsbilanz: Fulham gewann 1 der letzten 5 Heimspiele, AFC Bournemouth 2 der letzten 5 Auswärtsspiele. Das letzte Duell (2026) endete 0:1 (Fulham – Bournemouth). Das Modell erwartet eher wenige Tore (xG 1,2:1,2; über 2,5 Tore: 44 %, beide Teams treffen zu 50 %). Gefährlichste Torschützen: bei AFC Bournemouth Evanilson (6 Tore). Personal: Fulham fehlen 10 Spieler (u.a. J. Andersen); AFC Bournemouth fehlen 13 Spieler (u.a. A. Adli).",
-     "injuriesHome": [
-      {
-       "name": "J. Andersen",
-       "reason": "Red Card"
-      },
-      {
-       "name": "T. Cairney",
-       "reason": "Knee Injury"
-      },
-      {
-       "name": "L. De Fougerolles",
-       "reason": "Injury"
-      },
-      {
-       "name": "K. Tete",
-       "reason": "Concussion"
-      },
-      {
-       "name": "A. Robinson",
-       "reason": "Ankle Injury"
-      },
-      {
-       "name": "H. Larsson",
-       "reason": "Groin Injury"
-      }
-     ],
-     "injuriesAway": [
-      {
-       "name": "A. Adli",
-       "reason": "Injury"
-      },
-      {
-       "name": "R. Christie",
-       "reason": "Red Card"
-      },
-      {
-       "name": "E. J. Kroupi",
-       "reason": "Foot Injury"
-      },
-      {
-       "name": "V. Milosavljevic",
-       "reason": "Injury"
-      },
-      {
-       "name": "J. Soler",
-       "reason": "Lacking Match Fitness"
-      },
-      {
-       "name": "J. Kluivert",
-       "reason": "Muscle Injury"
-      }
-     ],
-     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Verletztenliste, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
-    },
-    {
-     "kickoff": "2026-11-29T15:05:00+01:00",
-     "home": "Sunderland",
-     "away": "Tottenham Hotspur",
-     "homeIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
-     "awayIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
-     "matchday": null,
-     "roundName": null,
-     "formHome": [
-      "N",
-      "U",
-      "N",
-      "S",
-      "U"
-     ],
-     "formAway": [
-      "S",
-      "S",
-      "S",
-      "N",
-      "S"
-     ],
-     "formHomeH": [
-      "S",
-      "N",
-      "N",
-      "U",
-      "S"
-     ],
-     "formAwayA": [
-      "N",
-      "U",
-      "U",
-      "S",
-      "N"
-     ],
-     "load14Home": 1,
-     "load14Away": 1,
-     "posHome": 18,
-     "posAway": 10,
-     "nTeams": 20,
-     "h2h": [
-      {
-       "date": "12.04.2026",
-       "home": "Sunderland",
-       "away": "Tottenham",
-       "score": "1:0"
-      },
-      {
-       "date": "04.01.2026",
-       "home": "Tottenham",
-       "away": "Sunderland",
-       "score": "1:1"
-      }
-     ],
-     "prediction": {
-      "pHome": 0.3458,
-      "pDraw": 0.3002,
-      "pAway": 0.354,
-      "pOver25": 0.3483,
-      "pBtts": 0.4208,
-      "xgHome": 1.04,
-      "xgAway": 1.05,
-      "tipScore": "1:1",
-      "confidence": "hoch"
-     },
-     "pBtts": 0.4208,
-     "odds": {
-      "h": 4.24,
-      "d": 3.46,
-      "a": 2.0,
-      "src": "Pinnacle"
-     },
-     "value": {
-      "outcome": "1",
-      "edge": 0.1157,
-      "modelP": 0.3458,
-      "odds": 4.24
-     },
-     "scorersHome": [],
-     "scorersAway": [],
-     "scorersPeriod": "Saison",
-     "analysis": "Zwischen Sunderland und Tottenham Hotspur deutet das Modell auf ein Duell auf Augenhöhe hin (Sieg Sunderland 35 %, Unentschieden 30 %, Sieg Tottenham Hotspur 35 %). In der Tabelle stehen sich Platz 18 und Platz 10 gegenüber. Die Form spricht für Tottenham Hotspur: 4 Siege aus den letzten 5 Spielen, Sunderland holte nur 1. Heim-/Auswärtsbilanz: Sunderland gewann 2 der letzten 5 Heimspiele, Tottenham Hotspur 1 der letzten 5 Auswärtsspiele. Das letzte Duell (2026) endete 1:0 (Sunderland – Tottenham). Das Modell erwartet eher wenige Tore (xG 1,0:1,1; über 2,5 Tore: 35 %, beide Teams treffen zu 42 %). Quoten-Hinweis: Das Modell hält Tipp 1 (Quote 4,24) für 12 Prozentpunkte wahrscheinlicher als der Markt. Personal: Sunderland fehlen 13 Spieler (u.a. S. Adingra); Tottenham Hotspur fehlen 18 Spieler (u.a. M. Kudus).",
-     "injuriesHome": [
-      {
-       "name": "S. Adingra",
-       "reason": "Foot Injury"
-      },
-      {
-       "name": "D. Methalie",
-       "reason": "Yellow Cards"
-      },
-      {
-       "name": "H. Diarra",
-       "reason": "Hamstring Injury"
-      },
-      {
-       "name": "R. Mandava",
-       "reason": "Red Card"
-      },
-      {
-       "name": "B. Brobbey",
-       "reason": "Muscle Injury"
-      },
-      {
-       "name": "W. Isidor",
-       "reason": "Injury"
-      }
-     ],
-     "injuriesAway": [
-      {
-       "name": "M. Kudus",
-       "reason": "Muscle Injury"
-      },
-      {
-       "name": "D. Kulusevski",
-       "reason": "Knee Injury"
-      },
-      {
-       "name": "P. Porro",
-       "reason": "Inactive"
-      },
-      {
-       "name": "P. M. Sarr",
-       "reason": "Injury"
-      },
-      {
-       "name": "M. van de Ven",
-       "reason": "Injury"
-      },
-      {
-       "name": "J. Maddison",
-       "reason": "Knock"
-      }
-     ],
-     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Verletztenliste, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
-    },
     {
      "kickoff": "2026-11-29T17:30:00+01:00",
      "home": "Arsenal",
@@ -1994,138 +1141,6 @@
    "flag": "🇮🇹",
    "espn": "ita.1",
    "matches": [
-    {
-     "kickoff": "2026-11-29T15:00:00+01:00",
-     "home": "Sassuolo",
-     "away": "Napoli",
-     "homeIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png",
-     "awayIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
-     "matchday": null,
-     "roundName": null,
-     "formHome": [
-      "N",
-      "N",
-      "N",
-      "N",
-      "N"
-     ],
-     "formAway": [
-      "U",
-      "S",
-      "N",
-      "U",
-      "S"
-     ],
-     "formHomeH": [
-      "S",
-      "U",
-      "N",
-      "N",
-      "N"
-     ],
-     "formAwayA": [
-      "N",
-      "U",
-      "N",
-      "S",
-      "N"
-     ],
-     "load14Home": 1,
-     "load14Away": 1,
-     "posHome": 17,
-     "posAway": 9,
-     "nTeams": 20,
-     "h2h": [
-      {
-       "date": "17.01.2026",
-       "home": "Napoli",
-       "away": "Sassuolo",
-       "score": "1:0"
-      },
-      {
-       "date": "23.08.2025",
-       "home": "Sassuolo",
-       "away": "Napoli",
-       "score": "0:2"
-      }
-     ],
-     "prediction": {
-      "pHome": 0.1823,
-      "pDraw": 0.213,
-      "pAway": 0.6047,
-      "pOver25": 0.5706,
-      "pBtts": 0.5417,
-      "xgHome": 0.99,
-      "xgAway": 1.98,
-      "tipScore": "0:1",
-      "confidence": "hoch"
-     },
-     "pBtts": 0.5417,
-     "odds": {
-      "h": 4.8,
-      "d": 4.06,
-      "a": 1.74,
-      "src": "Pinnacle"
-     },
-     "value": null,
-     "scorersHome": [],
-     "scorersAway": [],
-     "scorersPeriod": "Saison",
-     "analysis": "Napoli reist als klarer Favorit (61 %) zu Sassuolo. In der Tabelle stehen sich Platz 18 und Platz 8 gegenüber. Die Form spricht für Napoli: 2 Siege aus den letzten 5 Spielen, Sassuolo holte nur 0. Heim-/Auswärtsbilanz: Sassuolo gewann 1 der letzten 5 Heimspiele, Napoli 1 der letzten 5 Auswärtsspiele. Das letzte Duell (2026) endete 1:0 (Napoli – Sassuolo). Das Modell erwartet ein torreiches Spiel (xG 1,0:2,0; über 2,5 Tore: 57 %, beide Teams treffen zu 54 %). Personal: Sassuolo fehlen 15 Spieler (u.a. D. Berardi); Napoli fehlen 21 Spieler (u.a. M. Folorunsho).",
-     "injuriesHome": [
-      {
-       "name": "D. Berardi",
-       "reason": "Ankle Injury"
-      },
-      {
-       "name": "A. Pinamonti",
-       "reason": "Injury"
-      },
-      {
-       "name": "I. Koné",
-       "reason": "Broken Leg"
-      },
-      {
-       "name": "C. Volpato",
-       "reason": "Thigh Problems"
-      },
-      {
-       "name": "E. Pieragnolo",
-       "reason": "Jumpers Knee"
-      },
-      {
-       "name": "S. Walukiewicz",
-       "reason": "Muscle Bruise"
-      }
-     ],
-     "injuriesAway": [
-      {
-       "name": "M. Folorunsho",
-       "reason": "Inactive"
-      },
-      {
-       "name": "P. Mazzocchi",
-       "reason": "Knee Injury"
-      },
-      {
-       "name": "S. McTominay",
-       "reason": "Heart Problems"
-      },
-      {
-       "name": "Giovane",
-       "reason": "Groin Injury"
-      },
-      {
-       "name": "Luca Marianucci",
-       "reason": "Jumpers Knee"
-      },
-      {
-       "name": "A. Buongiorno",
-       "reason": "Jumpers Knee"
-      }
-     ],
-     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Verletztenliste, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
-    },
     {
      "kickoff": "2026-11-29T18:00:00+01:00",
      "home": "AS Roma",
@@ -2682,177 +1697,6 @@
    "espn": "esp.1",
    "matches": [
     {
-     "kickoff": "2026-11-29T14:00:00+01:00",
-     "home": "Valencia",
-     "away": "Osasuna",
-     "homeIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
-     "awayIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
-     "matchday": null,
-     "roundName": null,
-     "formHome": [
-      "U",
-      "N",
-      "S",
-      "N",
-      "S"
-     ],
-     "formAway": [
-      "S",
-      "N",
-      "N",
-      "U",
-      "S"
-     ],
-     "formHomeH": [
-      "N",
-      "N",
-      "U",
-      "N",
-      "N"
-     ],
-     "formAwayA": [
-      "N",
-      "N",
-      "N",
-      "N",
-      "N"
-     ],
-     "load14Home": 1,
-     "load14Away": 1,
-     "posHome": 17,
-     "posAway": 14,
-     "nTeams": 20,
-     "h2h": [
-      {
-       "date": "01.03.2026",
-       "home": "Valencia",
-       "away": "Osasuna",
-       "score": "1:0"
-      },
-      {
-       "date": "24.08.2025",
-       "home": "Osasuna",
-       "away": "Valencia",
-       "score": "1:0"
-      }
-     ],
-     "prediction": {
-      "pHome": 0.4393,
-      "pDraw": 0.2772,
-      "pAway": 0.2835,
-      "pOver25": 0.4109,
-      "pBtts": 0.4647,
-      "xgHome": 1.32,
-      "xgAway": 1.0,
-      "tipScore": "1:1",
-      "confidence": "hoch"
-     },
-     "pBtts": 0.4647,
-     "odds": {
-      "h": 2.16,
-      "d": 3.22,
-      "a": 3.96,
-      "src": "Pinnacle"
-     },
-     "value": null,
-     "scorersHome": [],
-     "scorersAway": [
-      {
-       "name": "Ante Budimir",
-       "goals": 9
-      }
-     ],
-     "scorersPeriod": "Saison",
-     "analysis": "Valencia ist gegen Osasuna leicht favorisiert (44 % zu 28 %). In der Tabelle stehen sich Platz 17 und Platz 13 gegenüber. Heim-/Auswärtsbilanz: Valencia gewann 0 der letzten 5 Heimspiele, Osasuna 0 der letzten 5 Auswärtsspiele. Das letzte Duell (2026) endete 1:0 (Valencia – Osasuna). Das Modell erwartet eher wenige Tore (xG 1,3:1,0; über 2,5 Tore: 41 %, beide Teams treffen zu 46 %). Gefährlichste Torschützen: bei Osasuna Ante Budimir (9 Tore). Die Aufstellungen sind offiziell (4-4-2 gegen 4-3-3). Personal: Valencia fehlen 18 Spieler (u.a. S. Canos); Osasuna fehlen 12 Spieler (u.a. V. Rosier).",
-     "injuriesHome": [
-      {
-       "name": "S. Canos",
-       "reason": "Knee Injury"
-      },
-      {
-       "name": "J. Copete",
-       "reason": "Ankle Injury"
-      },
-      {
-       "name": "D. Foulquier",
-       "reason": "Knee Injury"
-      },
-      {
-       "name": "D. Lopez",
-       "reason": "Knee Injury"
-      },
-      {
-       "name": "A. Mari",
-       "reason": "Leg Injury"
-      },
-      {
-       "name": "L. Rioja",
-       "reason": "Muscle Injury"
-      }
-     ],
-     "injuriesAway": [
-      {
-       "name": "V. Rosier",
-       "reason": "Hamstring Injury"
-      },
-      {
-       "name": "J. Herrando",
-       "reason": "Muscle Injury"
-      },
-      {
-       "name": "A. Oroz",
-       "reason": "Muscle Injury"
-      },
-      {
-       "name": "M. Gomez",
-       "reason": "Hamstring Injury"
-      },
-      {
-       "name": "K. Barja",
-       "reason": "Muscle Injury"
-      },
-      {
-       "name": "A. Bonel",
-       "reason": "Inactive"
-      }
-     ],
-     "lineups": {
-      "home": {
-       "formation": "4-4-2",
-       "xi": [
-        "S. Dimitrievski",
-        "Arnau Martínez",
-        "César Tárrega",
-        "Copete",
-        "José Gayà",
-        "Dani Raba",
-        "G. Rodríguez",
-        "Pepelu",
-        "Luis Rioja",
-        "Javi Guerra",
-        "U. Sadiq"
-       ]
-      },
-      "away": {
-       "formation": "4-3-3",
-       "xi": [
-        "Sergio Herrera",
-        "V. Rosier",
-        "F. Boyomo",
-        "Jorge Herrando",
-        "Diego Rico",
-        "Aimar Oroz",
-        "Moncayola",
-        "Moi Gómez",
-        "Jonathan Dubasin",
-        "A. Budimir",
-        "Raul Moro"
-       ]
-      }
-     },
-     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Verletztenliste, offizielle Aufstellungen, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
-    },
-    {
      "kickoff": "2026-11-29T16:15:00+01:00",
      "home": "Deportivo",
      "away": "Barcelona",
@@ -3348,134 +2192,6 @@
    "espn": "esp.2",
    "matches": [
     {
-     "kickoff": "2026-11-29T14:00:00+01:00",
-     "home": "Granada",
-     "away": "Ceuta",
-     "homeIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/3747.png",
-     "awayIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/5404.png",
-     "matchday": null,
-     "roundName": null,
-     "formHome": [
-      "S",
-      "S",
-      "S",
-      "S",
-      "U"
-     ],
-     "formAway": [
-      "N",
-      "N",
-      "N",
-      "N",
-      "N"
-     ],
-     "formHomeH": [
-      "U",
-      "N",
-      "S",
-      "S",
-      "S"
-     ],
-     "formAwayA": [
-      "N",
-      "U",
-      "N",
-      "N",
-      "N"
-     ],
-     "load14Home": 1,
-     "load14Away": 1,
-     "posHome": 5,
-     "posAway": 22,
-     "nTeams": 22,
-     "h2h": [
-      {
-       "date": "20.02.2026",
-       "home": "Ceuta",
-       "away": "Granada",
-       "score": "2:1"
-      },
-      {
-       "date": "07.12.2025",
-       "home": "Granada",
-       "away": "Ceuta",
-       "score": "1:1"
-      }
-     ],
-     "prediction": {
-      "pHome": 0.6637,
-      "pDraw": 0.1954,
-      "pAway": 0.1408,
-      "pOver25": 0.5706,
-      "pBtts": 0.506,
-      "xgHome": 2.12,
-      "xgAway": 0.86,
-      "tipScore": "2:0",
-      "confidence": "hoch"
-     },
-     "pBtts": 0.506,
-     "odds": {
-      "h": 1.54,
-      "d": 3.8,
-      "a": 4.75,
-      "src": "LeoVegas (SE)"
-     },
-     "value": null,
-     "scorersHome": [
-      {
-       "name": "Jorge Pascual",
-       "goals": 5
-      }
-     ],
-     "scorersAway": [
-      {
-       "name": "Jordi Escobar",
-       "goals": 4
-      },
-      {
-       "name": "Carlos Hernández",
-       "goals": 4
-      }
-     ],
-     "scorersPeriod": "Saison",
-     "analysis": "Granada geht als klarer Favorit (66 %) in das Heimspiel gegen Ceuta. In der Tabelle stehen sich Platz 4 und Platz 22 gegenüber. Die Form spricht für Granada: 4 Siege aus den letzten 5 Spielen, Ceuta holte nur 0. Heim-/Auswärtsbilanz: Granada gewann 3 der letzten 5 Heimspiele, Ceuta 0 der letzten 5 Auswärtsspiele. Das letzte Duell (2026) endete 2:1 (Ceuta – Granada). Das Modell erwartet ein torreiches Spiel (xG 2,1:0,9; über 2,5 Tore: 57 %, beide Teams treffen zu 51 %). Die Aufstellungen sind offiziell (4-3-3 gegen 4-2-3-1).",
-     "lineups": {
-      "home": {
-       "formation": "4-3-3",
-       "xi": [
-        "Alberto Flores",
-        "Diego Pampín",
-        "Juan José Flores Castro",
-        "Manu Lama",
-        "B. Diallo",
-        "Pedro Alemañ",
-        "Rubén Alcaraz",
-        "Gumbau",
-        "Sergio Rodelas",
-        "Jorge Pascual",
-        "K. Bamba"
-       ]
-      },
-      "away": {
-       "formation": "4-2-3-1",
-       "xi": [
-        "Guille Vallejo",
-        "Alex Petxarroman",
-        "Carlos Hernández",
-        "Y. Bodiger",
-        "José Matos",
-        "Álex Meléndez",
-        "Marino Illescas",
-        "E. Sevikyan",
-        "Kuki",
-        "A. Tuhami",
-        "O. Sadik"
-       ]
-      }
-     },
-     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, offizielle Aufstellungen, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: bestätigte Ausfälle, xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
-    },
-    {
      "kickoff": "2026-11-29T16:15:00+01:00",
      "home": "Mallorca",
      "away": "Castellón",
@@ -3549,8 +2265,42 @@
       }
      ],
      "scorersPeriod": "Saison",
-     "analysis": "Zwischen Mallorca und Castellón deutet das Modell auf ein Duell auf Augenhöhe hin (Sieg Mallorca 35 %, Unentschieden 33 %, Sieg Castellón 32 %). In der Tabelle stehen sich Platz 6 und Platz 2 gegenüber. Die Form spricht für Castellón: 4 Siege aus den letzten 5 Spielen, Mallorca holte nur 1. Heim-/Auswärtsbilanz: Mallorca gewann 3 der letzten 5 Heimspiele, Castellón 3 der letzten 5 Auswärtsspiele. Das Modell erwartet eher wenige Tore (xG 0,9:0,9; über 2,5 Tore: 27 %, beide Teams treffen zu 35 %). Gefährlichste Torschützen: bei Mallorca Fuentes (7 Tore) und bei Castellón Israel Suero (6 Tore).",
-     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: bestätigte Ausfälle, Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
+     "analysis": "Zwischen Mallorca und Castellón deutet das Modell auf ein Duell auf Augenhöhe hin (Sieg Mallorca 35 %, Unentschieden 33 %, Sieg Castellón 32 %). In der Tabelle stehen sich Platz 6 und Platz 2 gegenüber. Die Form spricht für Castellón: 4 Siege aus den letzten 5 Spielen, Mallorca holte nur 1. Heim-/Auswärtsbilanz: Mallorca gewann 3 der letzten 5 Heimspiele, Castellón 3 der letzten 5 Auswärtsspiele. Das Modell erwartet eher wenige Tore (xG 0,9:0,9; über 2,5 Tore: 27 %, beide Teams treffen zu 35 %). Gefährlichste Torschützen: bei Mallorca Fuentes (7 Tore) und bei Castellón Israel Suero (6 Tore). Die Aufstellungen sind offiziell (4-4-2 gegen 4-4-2).",
+     "lineups": {
+      "home": {
+       "formation": "4-4-2",
+       "xi": [
+        "Arnau Tenas",
+        "Arnau Puigmal",
+        "M. Valjent",
+        "Raíllo",
+        "A. Souhmahoro",
+        "Josep Cerdà",
+        "Darder",
+        "Álex Sala",
+        "Adrian Liso",
+        "Fuentes",
+        "Pablo Torre"
+       ]
+      },
+      "away": {
+       "formation": "4-4-2",
+       "xi": [
+        "R. Matthys",
+        "J. Mellot",
+        "Alberto Jiménez",
+        "A. Sienra",
+        "Iñigo Córdoba",
+        "Juanjo Nieto",
+        "M. Orozco",
+        "Barri",
+        "A. Jakobsen",
+        "Álvaro Martín",
+        "Ousmane Camara"
+       ]
+      }
+     },
+     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, offizielle Aufstellungen, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: bestätigte Ausfälle, xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
     },
     {
      "kickoff": "2026-11-29T18:30:00+01:00",
@@ -3798,148 +2548,6 @@
    "espn": "fra.1",
    "matches": [
     {
-     "kickoff": "2026-11-29T15:00:00+01:00",
-     "home": "AJ Auxerre",
-     "away": "Marseille",
-     "homeIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/172.png",
-     "awayIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/176.png",
-     "matchday": null,
-     "roundName": null,
-     "formHome": [
-      "S",
-      "U",
-      "N",
-      "N",
-      "U"
-     ],
-     "formAway": [
-      "S",
-      "S",
-      "S",
-      "S",
-      "N"
-     ],
-     "formHomeH": [
-      "N",
-      "S",
-      "S",
-      "U",
-      "N"
-     ],
-     "formAwayA": [
-      "N",
-      "N",
-      "S",
-      "S",
-      "S"
-     ],
-     "load14Home": 1,
-     "load14Away": 1,
-     "posHome": 15,
-     "posAway": 7,
-     "nTeams": 18,
-     "h2h": [
-      {
-       "date": "13.03.2026",
-       "home": "Marseille",
-       "away": "Auxerre",
-       "score": "1:0"
-      },
-      {
-       "date": "01.11.2025",
-       "home": "Auxerre",
-       "away": "Marseille",
-       "score": "0:1"
-      }
-     ],
-     "prediction": {
-      "pHome": 0.2446,
-      "pDraw": 0.2155,
-      "pAway": 0.5399,
-      "pOver25": 0.6424,
-      "pBtts": 0.6295,
-      "xgHome": 1.3,
-      "xgAway": 2.01,
-      "tipScore": "1:2",
-      "confidence": "hoch"
-     },
-     "pBtts": 0.6295,
-     "odds": {
-      "h": 4.03,
-      "d": 3.83,
-      "a": 1.93,
-      "src": "Pinnacle"
-     },
-     "value": null,
-     "scorersHome": [
-      {
-       "name": "Cameron Archer",
-       "goals": 6
-      }
-     ],
-     "scorersAway": [
-      {
-       "name": "Amine Gouiri",
-       "goals": 8
-      }
-     ],
-     "scorersPeriod": "Saison",
-     "analysis": "Marseille ist bei AJ Auxerre leicht favorisiert (54 % zu 24 %). In der Tabelle stehen sich Platz 15 und Platz 5 gegenüber. Die Form spricht für Marseille: 4 Siege aus den letzten 5 Spielen, AJ Auxerre holte nur 1. Heim-/Auswärtsbilanz: AJ Auxerre gewann 2 der letzten 5 Heimspiele, Marseille 3 der letzten 5 Auswärtsspiele. Das letzte Duell (2026) endete 1:0 (Marseille – Auxerre). Das Modell erwartet ein torreiches Spiel (xG 1,3:2,0; über 2,5 Tore: 64 %, beide Teams treffen zu 63 %). Gefährlichste Torschützen: bei AJ Auxerre Cameron Archer (6 Tore) und bei Marseille Amine Gouiri (8 Tore). Personal: AJ Auxerre fehlen 18 Spieler (u.a. T. Bair); Marseille fehlen 11 Spieler (u.a. L. Balerdi).",
-     "injuriesHome": [
-      {
-       "name": "T. Bair",
-       "reason": "Suspended"
-      },
-      {
-       "name": "S. Fofana",
-       "reason": "Groin Injury"
-      },
-      {
-       "name": "R. Labeau Lascary",
-       "reason": "Loan agreement"
-      },
-      {
-       "name": "M. Senaya",
-       "reason": "Injury"
-      },
-      {
-       "name": "F. Sierralta",
-       "reason": "Injury"
-      },
-      {
-       "name": "T. Siwe",
-       "reason": "Thigh Injury"
-      }
-     ],
-     "injuriesAway": [
-      {
-       "name": "L. Balerdi",
-       "reason": "Calf Injury"
-      },
-      {
-       "name": "F. Moumbagna",
-       "reason": "Injury"
-      },
-      {
-       "name": "Q. Timber",
-       "reason": "Yellow Cards"
-      },
-      {
-       "name": "I. Paixao",
-       "reason": "Muscle Injury"
-      },
-      {
-       "name": "G. Kondogbia",
-       "reason": "Thigh Injury"
-      },
-      {
-       "name": "T. Nnadi",
-       "reason": "Knee Injury"
-      }
-     ],
-     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Verletztenliste, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
-    },
-    {
      "kickoff": "2026-11-29T17:15:00+01:00",
      "home": "Toulouse",
      "away": "Stade Rennais",
@@ -4186,303 +2794,6 @@
    "espn": "ned.1",
    "matches": [
     {
-     "kickoff": "2026-11-29T14:30:00+01:00",
-     "home": "Feyenoord Rotterdam",
-     "away": "Ajax Amsterdam",
-     "homeIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
-     "awayIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
-     "matchday": null,
-     "roundName": null,
-     "formHome": [
-      "S",
-      "U",
-      "U",
-      "N",
-      "N"
-     ],
-     "formAway": [
-      "S",
-      "S",
-      "S",
-      "U",
-      "S"
-     ],
-     "formHomeH": [
-      "U",
-      "S",
-      "S",
-      "U",
-      "N"
-     ],
-     "formAwayA": [
-      "S",
-      "S",
-      "S",
-      "S",
-      "U"
-     ],
-     "load14Home": 1,
-     "load14Away": 1,
-     "posHome": 5,
-     "posAway": 2,
-     "nTeams": 18,
-     "h2h": [
-      {
-       "date": "22.03.2026",
-       "home": "Feyenoord",
-       "away": "Ajax",
-       "score": "1:1"
-      },
-      {
-       "date": "14.12.2025",
-       "home": "Ajax",
-       "away": "Feyenoord",
-       "score": "2:0"
-      }
-     ],
-     "prediction": {
-      "pHome": 0.3694,
-      "pDraw": 0.2275,
-      "pAway": 0.4031,
-      "pOver25": 0.6539,
-      "pBtts": 0.6628,
-      "xgHome": 1.64,
-      "xgAway": 1.72,
-      "tipScore": "1:1",
-      "confidence": "hoch"
-     },
-     "pBtts": 0.6628,
-     "odds": {
-      "h": 2.28,
-      "d": 4.0,
-      "a": 3.0,
-      "src": "Unibet (NL)"
-     },
-     "value": {
-      "outcome": "2",
-      "edge": 0.0769,
-      "modelP": 0.4031,
-      "odds": 3.0
-     },
-     "scorersHome": [
-      {
-       "name": "A. Hadj-Moussa",
-       "goals": 7
-      },
-      {
-       "name": "Nacho Ferri",
-       "goals": 6
-      }
-     ],
-     "scorersAway": [
-      {
-       "name": "T. Arokodare",
-       "goals": 7
-      },
-      {
-       "name": "J. Brandt",
-       "goals": 6
-      }
-     ],
-     "scorersPeriod": "Saison",
-     "analysis": "Zwischen Feyenoord Rotterdam und Ajax Amsterdam deutet das Modell auf ein Duell auf Augenhöhe hin (Sieg Feyenoord Rotterdam 37 %, Unentschieden 23 %, Sieg Ajax Amsterdam 40 %). In der Tabelle stehen sich Platz 5 und Platz 2 gegenüber. Die Form spricht für Ajax Amsterdam: 4 Siege aus den letzten 5 Spielen, Feyenoord Rotterdam holte nur 1. Heim-/Auswärtsbilanz: Feyenoord Rotterdam gewann 2 der letzten 5 Heimspiele, Ajax Amsterdam 4 der letzten 5 Auswärtsspiele. Das letzte Duell (2026) endete 1:1 (Feyenoord – Ajax). Das Modell erwartet ein torreiches Spiel (xG 1,6:1,7; über 2,5 Tore: 65 %, beide Teams treffen zu 66 %). Quoten-Hinweis: Das Modell hält Tipp 2 (Quote 3,00) für 8 Prozentpunkte wahrscheinlicher als der Markt. Personal: Feyenoord Rotterdam fehlen 12 Spieler (u.a. T. Beelen); Ajax Amsterdam fehlen 18 Spieler (u.a. R. Bounida).",
-     "injuriesHome": [
-      {
-       "name": "T. Beelen",
-       "reason": "Broken Leg"
-      },
-      {
-       "name": "J. Bos",
-       "reason": "Knee Injury"
-      },
-      {
-       "name": "J. Moder",
-       "reason": "Knee Injury"
-      },
-      {
-       "name": "B. Nieuwkoop",
-       "reason": "Injury"
-      },
-      {
-       "name": "G. Smal",
-       "reason": "Ankle Injury"
-      },
-      {
-       "name": "T. Watanabe",
-       "reason": "Ribs Injury"
-      }
-     ],
-     "injuriesAway": [
-      {
-       "name": "R. Bounida",
-       "reason": "Injury"
-      },
-      {
-       "name": "J. Faberski",
-       "reason": "Knee Injury"
-      },
-      {
-       "name": "A. Kaplan",
-       "reason": "Knee Injury"
-      },
-      {
-       "name": "J. Sutalo",
-       "reason": "Injury"
-      },
-      {
-       "name": "A. van Axel Dongen",
-       "reason": "Thigh Injury"
-      },
-      {
-       "name": "D. Blind",
-       "reason": "Injury"
-      }
-     ],
-     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Verletztenliste, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
-    },
-    {
-     "kickoff": "2026-11-29T14:30:00+01:00",
-     "home": "Fortuna Sittard",
-     "away": "Heerenveen",
-     "homeIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/143.png",
-     "awayIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/146.png",
-     "matchday": null,
-     "roundName": null,
-     "formHome": [
-      "U",
-      "S",
-      "U",
-      "U",
-      "S"
-     ],
-     "formAway": [
-      "S",
-      "S",
-      "S",
-      "S",
-      "S"
-     ],
-     "formHomeH": [
-      "N",
-      "N",
-      "U",
-      "S",
-      "U"
-     ],
-     "formAwayA": [
-      "U",
-      "S",
-      "N",
-      "S",
-      "S"
-     ],
-     "load14Home": 1,
-     "load14Away": 1,
-     "posHome": 7,
-     "posAway": 6,
-     "nTeams": 18,
-     "h2h": [
-      {
-       "date": "25.04.2026",
-       "home": "Heerenveen",
-       "away": "For Sittard",
-       "score": "2:1"
-      },
-      {
-       "date": "08.11.2025",
-       "home": "For Sittard",
-       "away": "Heerenveen",
-       "score": "2:0"
-      }
-     ],
-     "prediction": {
-      "pHome": 0.2733,
-      "pDraw": 0.233,
-      "pAway": 0.4937,
-      "pOver25": 0.5855,
-      "pBtts": 0.596,
-      "xgHome": 1.27,
-      "xgAway": 1.77,
-      "tipScore": "1:1",
-      "confidence": "hoch"
-     },
-     "pBtts": 0.596,
-     "odds": {
-      "h": 4.0,
-      "d": 3.9,
-      "a": 1.92,
-      "src": "Unibet (NL)"
-     },
-     "value": null,
-     "scorersHome": [
-      {
-       "name": "A. Descotte",
-       "goals": 6
-      }
-     ],
-     "scorersAway": [
-      {
-       "name": "J. Trenskow",
-       "goals": 6
-      }
-     ],
-     "scorersPeriod": "Saison",
-     "analysis": "Heerenveen ist bei Fortuna Sittard leicht favorisiert (50 % zu 27 %). In der Tabelle stehen sich Platz 7 und Platz 6 gegenüber. Die Form spricht für Heerenveen: 5 Siege aus den letzten 5 Spielen, Fortuna Sittard holte nur 2. Heim-/Auswärtsbilanz: Fortuna Sittard gewann 1 der letzten 5 Heimspiele, Heerenveen 3 der letzten 5 Auswärtsspiele. Das letzte Duell (2026) endete 2:1 (Heerenveen – For Sittard). Das Modell erwartet ein torreiches Spiel (xG 1,3:1,8; über 2,5 Tore: 59 %, beide Teams treffen zu 60 %). Personal: Fortuna Sittard fehlen 12 Spieler (u.a. R. Bayram); Heerenveen fehlen 7 Spieler (u.a. O. Braude).",
-     "injuriesHome": [
-      {
-       "name": "R. Bayram",
-       "reason": "Knee Injury"
-      },
-      {
-       "name": "I. Marquez",
-       "reason": "Injury"
-      },
-      {
-       "name": "S. Simons",
-       "reason": "Hamstring Injury"
-      },
-      {
-       "name": "K. Peterson",
-       "reason": "Inactive"
-      },
-      {
-       "name": "O. Romeny",
-       "reason": "Red Card"
-      },
-      {
-       "name": "S. Wylin",
-       "reason": "Injury"
-      }
-     ],
-     "injuriesAway": [
-      {
-       "name": "O. Braude",
-       "reason": "Injury"
-      },
-      {
-       "name": "M. Egbring",
-       "reason": "Injury"
-      },
-      {
-       "name": "M. Linday",
-       "reason": "Inactive"
-      },
-      {
-       "name": "M. Hilgers",
-       "reason": "Knee Injury"
-      },
-      {
-       "name": "D. Proper",
-       "reason": "Hamstring Injury"
-      },
-      {
-       "name": "L. Smans",
-       "reason": "Inactive"
-      }
-     ],
-     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Verletztenliste, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
-    },
-    {
      "kickoff": "2026-11-29T16:45:00+01:00",
      "home": "PEC Zwolle",
      "away": "AZ Alkmaar",
@@ -4661,7 +2972,7 @@
      ],
      "load14Home": 1,
      "load14Away": 1,
-     "posHome": 13,
+     "posHome": 14,
      "posAway": 3,
      "nTeams": 18,
      "h2h": [
@@ -4877,86 +3188,6 @@
    "espn": "bel.1",
    "matches": [
     {
-     "kickoff": "2026-11-29T16:00:00+01:00",
-     "home": "Antwerp",
-     "away": "Anderlecht",
-     "homeIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/17544.png",
-     "awayIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/441.png",
-     "matchday": null,
-     "roundName": null,
-     "formHome": [
-      "N",
-      "S",
-      "N",
-      "U",
-      "U"
-     ],
-     "formAway": [
-      "S",
-      "N",
-      "S",
-      "U",
-      "S"
-     ],
-     "formHomeH": [
-      "U",
-      "N",
-      "N",
-      "S",
-      "U"
-     ],
-     "formAwayA": [
-      "N",
-      "S",
-      "S",
-      "N",
-      "U"
-     ],
-     "load14Home": 1,
-     "load14Away": 1,
-     "posHome": 15,
-     "posAway": 5,
-     "nTeams": 18,
-     "h2h": [
-      {
-       "date": "21.12.2025",
-       "home": "Antwerp",
-       "away": "Anderlecht",
-       "score": "2:2"
-      },
-      {
-       "date": "20.09.2025",
-       "home": "Anderlecht",
-       "away": "Antwerp",
-       "score": "0:0"
-      }
-     ],
-     "prediction": {
-      "pHome": 0.3808,
-      "pDraw": 0.2525,
-      "pAway": 0.3667,
-      "pOver25": 0.5316,
-      "pBtts": 0.5684,
-      "xgHome": 1.42,
-      "xgAway": 1.39,
-      "tipScore": "1:1",
-      "confidence": "hoch"
-     },
-     "pBtts": 0.5684,
-     "odds": {
-      "h": 3.75,
-      "d": 3.7,
-      "a": 1.83,
-      "src": "William Hill"
-     },
-     "value": null,
-     "scorersHome": [],
-     "scorersAway": [],
-     "scorersPeriod": "Saison",
-     "analysis": "Zwischen Antwerp und Anderlecht deutet das Modell auf ein Duell auf Augenhöhe hin (Sieg Antwerp 38 %, Unentschieden 25 %, Sieg Anderlecht 37 %). In der Tabelle stehen sich Platz 13 und Platz 5 gegenüber. Die Form spricht für Anderlecht: 3 Siege aus den letzten 5 Spielen, Antwerp holte nur 1. Heim-/Auswärtsbilanz: Antwerp gewann 1 der letzten 5 Heimspiele, Anderlecht 2 der letzten 5 Auswärtsspiele. Das letzte Duell (2025) endete 2:2 (Antwerp – Anderlecht). Das Modell erwartet eine offene Tor-Ausbeute (xG 1,4:1,4; über 2,5 Tore: 53 %, beide Teams treffen zu 57 %).",
-     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: bestätigte Ausfälle, Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
-    },
-    {
      "kickoff": "2026-11-29T18:30:00+01:00",
      "home": "Standard Liege",
      "away": "Club Brugge",
@@ -5127,7 +3358,7 @@
      "pBtts": 0.4762,
      "odds": {
       "h": 1.44,
-      "d": 4.0,
+      "d": 4.2,
       "a": 6.0,
       "src": "William Hill"
      },
@@ -5145,7 +3376,13 @@
      "scorersAway": [],
      "scorersPeriod": "Saison",
      "analysis": "Union St.-Gilloise geht als klarer Favorit (60 %) in das Heimspiel gegen KAA Gent. In der Tabelle stehen sich Platz 1 und Platz 4 gegenüber. Das letzte Duell (2026) endete 0:0 (Gent – Union St. Gilloise). Das Modell erwartet eine offene Tor-Ausbeute (xG 1,8:0,8; über 2,5 Tore: 49 %, beide Teams treffen zu 48 %). Gefährlichste Torschützen: bei Union St.-Gilloise R. Florucz (5 Tore).",
-     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: bestätigte Ausfälle, Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
+     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: bestätigte Ausfälle, Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren.",
+     "news": [
+      {
+       "title": "Wirtz-Assist und Frimpongs Eigentor: Everton ringt Liverpool Remis ab",
+       "link": "https://www.kicker.de/everton-gegen-liverpool-2026-premier-league-5213383/spielbericht#omrss"
+      }
+     ]
     }
    ],
    "seasonHasStarted": true,
@@ -5157,96 +3394,6 @@
    "flag": "🇧🇪",
    "espn": "bel.2",
    "matches": [
-    {
-     "kickoff": "2026-11-29T16:00:00+01:00",
-     "home": "Excelsior Virton",
-     "away": "Dender",
-     "homeIcon": null,
-     "awayIcon": null,
-     "matchday": null,
-     "roundName": "Regular Season - 12",
-     "formHome": [
-      "N",
-      "N",
-      "S",
-      "N",
-      "U"
-     ],
-     "formAway": [
-      "S",
-      "N",
-      "U",
-      "N",
-      "U"
-     ],
-     "formHomeH": [],
-     "formAwayA": [],
-     "load14Home": 0,
-     "load14Away": 0,
-     "posHome": 8,
-     "posAway": 2,
-     "nTeams": null,
-     "h2h": [
-      {
-       "date": "16.04.2023",
-       "home": "Excelsior Virton",
-       "away": "Dender",
-       "score": "0:1"
-      },
-      {
-       "date": "24.02.2023",
-       "home": "Dender",
-       "away": "Excelsior Virton",
-       "score": "2:1"
-      },
-      {
-       "date": "21.01.2023",
-       "home": "Dender",
-       "away": "Excelsior Virton",
-       "score": "3:4"
-      },
-      {
-       "date": "04.09.2022",
-       "home": "Excelsior Virton",
-       "away": "Dender",
-       "score": "1:1"
-      }
-     ],
-     "prediction": {
-      "pHome": 0.3673,
-      "pDraw": 0.2612,
-      "pAway": 0.3715,
-      "pOver25": 0.493,
-      "pBtts": 0.5382,
-      "xgHome": 1.32,
-      "xgAway": 1.33,
-      "tipScore": "1:1",
-      "confidence": "mittel"
-     },
-     "pBtts": 0.5382,
-     "odds": {
-      "h": 3.5,
-      "d": 3.3,
-      "a": 1.91,
-      "src": "William Hill"
-     },
-     "value": {
-      "outcome": "1",
-      "edge": 0.1104,
-      "modelP": 0.3673,
-      "odds": 3.5
-     },
-     "scorersHome": [
-      {
-       "name": "A. Hachem",
-       "goals": 4
-      }
-     ],
-     "scorersAway": [],
-     "scorersPeriod": "Saison",
-     "analysis": "Zwischen Excelsior Virton und Dender deutet das Modell auf ein Duell auf Augenhöhe hin (Sieg Excelsior Virton 37 %, Unentschieden 26 %, Sieg Dender 37 %). In der Tabelle stehen sich Platz 8 und Platz 2 gegenüber. Das letzte Duell (2023) endete 0:1 (Excelsior Virton – Dender). Das Modell erwartet eine offene Tor-Ausbeute (xG 1,3:1,3; über 2,5 Tore: 49 %, beide Teams treffen zu 54 %). Gefährlichste Torschützen: bei Excelsior Virton A. Hachem (4 Tore). Quoten-Hinweis: Das Modell hält Tipp 1 (Quote 3,50) für 11 Prozentpunkte wahrscheinlicher als der Markt.",
-     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Tabelle, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: bestätigte Ausfälle, Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
-    },
     {
      "kickoff": "2026-11-29T19:15:00+01:00",
      "home": "Sporting Hasselt",
@@ -5390,9 +3537,9 @@
      },
      "pBtts": 0.4619,
      "odds": {
-      "h": 1.73,
+      "h": 1.75,
       "d": 3.6,
-      "a": 4.5,
+      "a": 4.33,
       "src": "William Hill"
      },
      "value": null,
@@ -5484,7 +3631,7 @@
      "odds": {
       "h": 1.91,
       "d": 3.4,
-      "a": 3.75,
+      "a": 3.7,
       "src": "William Hill"
      },
      "value": null,
@@ -5697,189 +3844,6 @@
    "flag": "🇹🇷",
    "espn": "tur.1",
    "matches": [
-    {
-     "kickoff": "2026-11-29T14:00:00+01:00",
-     "home": "Eyupspor",
-     "away": "Istanbul Basaksehir",
-     "homeIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/20729.png",
-     "awayIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/7914.png",
-     "matchday": null,
-     "roundName": null,
-     "formHome": [
-      "N",
-      "N",
-      "N",
-      "N",
-      "N"
-     ],
-     "formAway": [
-      "S",
-      "N",
-      "S",
-      "S",
-      "S"
-     ],
-     "formHomeH": [
-      "S",
-      "N",
-      "N",
-      "N",
-      "N"
-     ],
-     "formAwayA": [],
-     "load14Home": 1,
-     "load14Away": 0,
-     "posHome": 18,
-     "posAway": 7,
-     "nTeams": 18,
-     "h2h": [
-      {
-       "date": "08.02.2026",
-       "home": "Eyüpspor",
-       "away": "Başakşehir",
-       "score": "1:2"
-      },
-      {
-       "date": "31.08.2025",
-       "home": "Başakşehir",
-       "away": "Eyüpspor",
-       "score": "0:0"
-      },
-      {
-       "date": "31.03.2025",
-       "home": "Eyüpspor",
-       "away": "Başakşehir",
-       "score": "1:3"
-      },
-      {
-       "date": "27.02.2025",
-       "home": "Eyüpspor",
-       "away": "Başakşehir",
-       "score": "0:0"
-      },
-      {
-       "date": "28.10.2024",
-       "home": "Başakşehir",
-       "away": "Eyüpspor",
-       "score": "1:1"
-      }
-     ],
-     "prediction": {
-      "pHome": 0.2267,
-      "pDraw": 0.2136,
-      "pAway": 0.5596,
-      "pOver25": 0.6308,
-      "pBtts": 0.6131,
-      "xgHome": 1.22,
-      "xgAway": 2.03,
-      "tipScore": "1:2",
-      "confidence": "mittel"
-     },
-     "pBtts": 0.6131,
-     "odds": {
-      "h": 7.0,
-      "d": 5.0,
-      "a": 1.35,
-      "src": "William Hill"
-     },
-     "value": null,
-     "scorersHome": [],
-     "scorersAway": [
-      {
-       "name": "Eldor Shomurodov",
-       "goals": 9
-      }
-     ],
-     "scorersPeriod": "Saison",
-     "analysis": "Istanbul Basaksehir reist als klarer Favorit (56 %) zu Eyupspor. In der Tabelle stehen sich Platz 18 und Platz 7 gegenüber. Die Form spricht für Istanbul Basaksehir: 4 Siege aus den letzten 5 Spielen, Eyupspor holte nur 0. Das letzte Duell (2026) endete 1:2 (Eyüpspor – Başakşehir). Das Modell erwartet ein torreiches Spiel (xG 1,2:2,0; über 2,5 Tore: 63 %, beide Teams treffen zu 61 %). Gefährlichste Torschützen: bei Istanbul Basaksehir Eldor Shomurodov (9 Tore). Personal: Eyupspor fehlen 6 Spieler (u.a. A. Abdullahi); Istanbul Basaksehir fehlen 6 Spieler (u.a. E. Visca).",
-     "injuriesHome": [
-      {
-       "name": "A. Abdullahi",
-       "reason": "Injury"
-      },
-      {
-       "name": "D. Costa",
-       "reason": "Red Card"
-      },
-      {
-       "name": "A. Sabiri",
-       "reason": "Muscle Injury"
-      },
-      {
-       "name": "I. Taskin",
-       "reason": "Injury"
-      },
-      {
-       "name": "J. El Yamiq",
-       "reason": "Inactive"
-      },
-      {
-       "name": "B. Boutobba",
-       "reason": "Injury"
-      }
-     ],
-     "injuriesAway": [
-      {
-       "name": "E. Visca",
-       "reason": "Inactive"
-      },
-      {
-       "name": "U. Bozok",
-       "reason": "Red Card"
-      },
-      {
-       "name": "C. Operi",
-       "reason": "Inactive"
-      },
-      {
-       "name": "J. Opoku",
-       "reason": "Inactive"
-      },
-      {
-       "name": "M. Sengezer",
-       "reason": "Inactive"
-      },
-      {
-       "name": "A. Fayzullaev",
-       "reason": "Injury"
-      }
-     ],
-     "lineups": {
-      "home": {
-       "formation": "4-1-4-1",
-       "xi": [
-        "E. Bilgin",
-        "Yigit Demir",
-        "A. Yaşar",
-        "Z. Jules",
-        "M. Demir",
-        "T. İlter",
-        "H. Akman",
-        "David Costa",
-        "C. Raux Yao",
-        "Y. Barası",
-        "Christ Sadia"
-       ]
-      },
-      "away": {
-       "formation": "4-2-3-1",
-       "xi": [
-        "M. Şengezer",
-        "O. Bulut",
-        "S. Kharebashvili",
-        "J. Opoku",
-        "M. Karbownik",
-        "O. Kemen",
-        "J. Kałuziński",
-        "A. Skov Olsen",
-        "E. Shomurodov",
-        "I. Brnić",
-        "B. Yıldırım"
-       ]
-      }
-     },
-     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Verletztenliste, offizielle Aufstellungen, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
-    },
     {
      "kickoff": "2026-11-29T17:00:00+01:00",
      "home": "Fenerbahce",
@@ -6250,143 +4214,6 @@
    "espn": "aut.1",
    "matches": [
     {
-     "kickoff": "2026-11-29T14:30:00+01:00",
-     "home": "SK Sturm Graz",
-     "away": "WSG Swarovski Tirol",
-     "homeIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/3746.png",
-     "awayIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/18794.png",
-     "matchday": null,
-     "roundName": null,
-     "formHome": [],
-     "formAway": [],
-     "formHomeH": [],
-     "formAwayA": [],
-     "load14Home": 0,
-     "load14Away": 0,
-     "posHome": 5,
-     "posAway": null,
-     "nTeams": null,
-     "h2h": [],
-     "prediction": null,
-     "pBtts": null,
-     "odds": null,
-     "value": null,
-     "scorersHome": [
-      {
-       "name": "Oumar Diakité",
-       "goals": 9
-      }
-     ],
-     "scorersAway": [],
-     "scorersPeriod": "Saison",
-     "analysis": "Gefährlichste Torschützen: bei SK Sturm Graz Oumar Diakité (9 Tore).",
-     "basis": "Datenbasis: Tabelle. Nicht in den Zahlen enthalten: bestätigte Ausfälle, Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
-    },
-    {
-     "kickoff": "2026-11-29T14:30:00+01:00",
-     "home": "SV Josko Ried",
-     "away": "TSV Hartberg",
-     "homeIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/3759.png",
-     "awayIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/6907.png",
-     "matchday": null,
-     "roundName": null,
-     "formHome": [
-      "N",
-      "U",
-      "N",
-      "U",
-      "S"
-     ],
-     "formAway": [
-      "U",
-      "S",
-      "S",
-      "U",
-      "N"
-     ],
-     "formHomeH": [],
-     "formAwayA": [],
-     "load14Home": 0,
-     "load14Away": 0,
-     "posHome": 6,
-     "posAway": 4,
-     "nTeams": null,
-     "h2h": [
-      {
-       "date": "30.08.2026",
-       "home": "TSV Hartberg",
-       "away": "Ried",
-       "score": "3:2"
-      },
-      {
-       "date": "22.11.2025",
-       "home": "TSV Hartberg",
-       "away": "Ried",
-       "score": "2:0"
-      },
-      {
-       "date": "14.09.2025",
-       "home": "Ried",
-       "away": "TSV Hartberg",
-       "score": "0:2"
-      },
-      {
-       "date": "27.05.2023",
-       "home": "TSV Hartberg",
-       "away": "Ried",
-       "score": "2:0"
-      },
-      {
-       "date": "08.04.2023",
-       "home": "Ried",
-       "away": "TSV Hartberg",
-       "score": "1:3"
-      }
-     ],
-     "prediction": {
-      "pHome": 0.4319,
-      "pDraw": 0.2021,
-      "pAway": 0.3659,
-      "pOver25": 0.7839,
-      "pBtts": 0.7643,
-      "xgHome": 2.17,
-      "xgAway": 1.99,
-      "tipScore": "2:1",
-      "confidence": "mittel"
-     },
-     "pBtts": 0.7643,
-     "odds": {
-      "h": 2.25,
-      "d": 3.5,
-      "a": 2.75,
-      "src": "William Hill"
-     },
-     "value": null,
-     "scorersHome": [
-      {
-       "name": "I. Kiese Thelin",
-       "goals": 5
-      },
-      {
-       "name": "P. Pomer",
-       "goals": 4
-      },
-      {
-       "name": "S. Schwab",
-       "goals": 4
-      }
-     ],
-     "scorersAway": [
-      {
-       "name": "Marco Hoffman",
-       "goals": 10
-      }
-     ],
-     "scorersPeriod": "Saison",
-     "analysis": "Zwischen SV Josko Ried und TSV Hartberg deutet das Modell auf ein Duell auf Augenhöhe hin (Sieg SV Josko Ried 43 %, Unentschieden 20 %, Sieg TSV Hartberg 37 %). In der Tabelle stehen sich Platz 6 und Platz 4 gegenüber. Das letzte Duell (2026) endete 3:2 (TSV Hartberg – Ried). Das Modell erwartet ein torreiches Spiel (xG 2,2:2,0; über 2,5 Tore: 78 %, beide Teams treffen zu 76 %). Gefährlichste Torschützen: bei SV Josko Ried I. Kiese Thelin (5 Tore) und bei TSV Hartberg Marco Hoffman (10 Tore).",
-     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Tabelle, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: bestätigte Ausfälle, Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
-    },
-    {
      "kickoff": "2026-11-29T17:00:00+01:00",
      "home": "RB Salzburg",
      "away": "LASK Linz",
@@ -6438,144 +4265,6 @@
    "flag": "🇨🇭",
    "espn": "sui.1",
    "matches": [
-    {
-     "kickoff": "2026-11-29T14:00:00+01:00",
-     "home": "FC Luzern",
-     "away": "FC Lugano",
-     "homeIcon": null,
-     "awayIcon": null,
-     "matchday": null,
-     "roundName": "Regular Season - 15",
-     "formHome": [
-      "S",
-      "N",
-      "U",
-      "N",
-      "S"
-     ],
-     "formAway": [
-      "S",
-      "S",
-      "N",
-      "S",
-      "N"
-     ],
-     "formHomeH": [],
-     "formAwayA": [],
-     "load14Home": 0,
-     "load14Away": 0,
-     "posHome": 7,
-     "posAway": 1,
-     "nTeams": null,
-     "h2h": [
-      {
-       "date": "10.10.2026",
-       "home": "FC Lugano",
-       "away": "FC Luzern",
-       "score": "4:0"
-      },
-      {
-       "date": "07.03.2026",
-       "home": "FC Lugano",
-       "away": "FC Luzern",
-       "score": "1:3"
-      },
-      {
-       "date": "17.01.2026",
-       "home": "FC Luzern",
-       "away": "FC Lugano",
-       "score": "2:5"
-      },
-      {
-       "date": "30.10.2025",
-       "home": "FC Lugano",
-       "away": "FC Luzern",
-       "score": "2:0"
-      },
-      {
-       "date": "04.05.2025",
-       "home": "FC Luzern",
-       "away": "FC Lugano",
-       "score": "0:2"
-      }
-     ],
-     "prediction": {
-      "pHome": 0.3673,
-      "pDraw": 0.2091,
-      "pAway": 0.4236,
-      "pOver25": 0.7485,
-      "pBtts": 0.7363,
-      "xgHome": 1.88,
-      "xgAway": 2.03,
-      "tipScore": "1:2",
-      "confidence": "mittel"
-     },
-     "pBtts": 0.7363,
-     "odds": {
-      "h": 2.45,
-      "d": 3.6,
-      "a": 2.45,
-      "src": "William Hill"
-     },
-     "value": null,
-     "scorersHome": [
-      {
-       "name": "Lucas Ferreira",
-       "goals": 4
-      }
-     ],
-     "scorersAway": [
-      {
-       "name": "Daniel Dos Santos",
-       "goals": 6
-      },
-      {
-       "name": "D. Moncada",
-       "goals": 5
-      },
-      {
-       "name": "Y. Cimignani",
-       "goals": 4
-      }
-     ],
-     "scorersPeriod": "Saison",
-     "analysis": "Zwischen FC Luzern und FC Lugano deutet das Modell auf ein Duell auf Augenhöhe hin (Sieg FC Luzern 37 %, Unentschieden 21 %, Sieg FC Lugano 42 %). In der Tabelle stehen sich Platz 7 und Platz 1 gegenüber. Das letzte Duell (2026) endete 4:0 (FC Lugano – FC Luzern). Das Modell erwartet ein torreiches Spiel (xG 1,9:2,0; über 2,5 Tore: 75 %, beide Teams treffen zu 74 %). Gefährlichste Torschützen: bei FC Luzern Lucas Ferreira (4 Tore) und bei FC Lugano Daniel Dos Santos (6 Tore).",
-     "lineups": {
-      "home": {
-       "formation": "4-3-3",
-       "xi": [
-        "K. Letica",
-        "P. Dorn",
-        "L. Lüthi",
-        "B. Freimann",
-        "R. Fernandes",
-        "Levin Winkler",
-        "M. Di Giusto",
-        "T. Owusu",
-        "O. tshikomb",
-        "D. Mikołajewski",
-        "A. Cigaņiks"
-       ]
-      },
-      "away": {
-       "formation": "3-5-2",
-       "xi": [
-        "D. von Ballmoos",
-        "A. Papadopoulos",
-        "L. Mai",
-        "Martim Marques",
-        "M. Zanotti",
-        "U. Bislimi",
-        "A. Grgić",
-        "Daniel Dos Santos",
-        "Y. Cimignani",
-        "R. Steffen",
-        "K. Behrens"
-       ]
-      }
-     },
-     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Tabelle, offizielle Aufstellungen, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: bestätigte Ausfälle, xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
-    },
     {
      "kickoff": "2026-11-29T16:30:00+01:00",
      "home": "FC Sion",
@@ -6683,7 +4372,41 @@
      ],
      "scorersPeriod": "Vorsaison",
      "analysis": "FC Sion ist gegen BSC Young Boys leicht favorisiert (44 % zu 35 %). In der Tabelle stehen sich Platz 3 und Platz 2 gegenüber. Das letzte Duell (2026) endete 4:2 (BSC Young Boys – FC Sion). Das Modell erwartet ein torreiches Spiel (xG 2,1:1,8; über 2,5 Tore: 75 %, beide Teams treffen zu 74 %). Gefährlichste Torschützen: bei FC Sion Rilind Nivokazi (3 Tore) und bei BSC Young Boys Chris Bedia (5 Tore). Quoten-Hinweis: Das Modell hält Tipp 1 (Quote 2,45) für 7 Prozentpunkte wahrscheinlicher als der Markt.",
-     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Tabelle, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: bestätigte Ausfälle, Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
+     "lineups": {
+      "home": {
+       "formation": "4-2-3-1",
+       "xi": [
+        "A. Racioppi",
+        "N. Lavanchy",
+        "K. Hajrizi",
+        "J. Kronig",
+        "N. Hefti",
+        "A. Kabacalman",
+        "Baltazar Costa",
+        "I. Chouaref",
+        "D. Rrudhani",
+        "T. Berdayes",
+        "R. Nivokazi"
+       ]
+      },
+      "away": {
+       "formation": "4-2-3-1",
+       "xi": [
+        "M. Keller",
+        "L. Blum",
+        "M. Jenz",
+        "C. Zesiger",
+        "I. Schmidt",
+        "E. Fernandes",
+        "S. Lauper",
+        "A. Sanches",
+        "D. Pech",
+        "A. Virginius",
+        "S. Essende"
+       ]
+      }
+     },
+     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Tabelle, offizielle Aufstellungen, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: bestätigte Ausfälle, xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
     },
     {
      "kickoff": "2026-11-29T16:30:00+01:00",
@@ -6788,7 +4511,41 @@
      ],
      "scorersPeriod": "Vorsaison",
      "analysis": "Zwischen FC Thun und FC ST. Gallen deutet das Modell auf ein Duell auf Augenhöhe hin (Sieg FC Thun 41 %, Unentschieden 21 %, Sieg FC ST. Gallen 38 %). In der Tabelle stehen sich Platz 9 und Platz 4 gegenüber. Das letzte Duell (2026) endete 3:4 (FC ST. Gallen – FC Thun). Das Modell erwartet ein torreiches Spiel (xG 2,0:1,9; über 2,5 Tore: 74 %, beide Teams treffen zu 73 %). Gefährlichste Torschützen: bei FC Thun Christopher Ibayi (5 Tore) und bei FC ST. Gallen Alessandro Vogt (5 Tore). Quoten-Hinweis: Das Modell hält Tipp 1 (Quote 3,20) für 13 Prozentpunkte wahrscheinlicher als der Markt.",
-     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Tabelle, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: bestätigte Ausfälle, Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
+     "lineups": {
+      "home": {
+       "formation": "4-4-2",
+       "xi": [
+        "N. Steffen",
+        "F. Fehr",
+        "N. Bürgy",
+        "M. Bürki",
+        "T. Strannegård",
+        "N. Reichmuth",
+        "N. Zoukit",
+        "M. Käit",
+        "J. Roth",
+        "B. Labeau",
+        "N. Christoffersson"
+       ]
+      },
+      "away": {
+       "formation": "3-5-2",
+       "xi": [
+        "L. Zigi",
+        "T. Gaal",
+        "J. Stanić",
+        "M. Heydari",
+        "H. Vandermersch",
+        "C. Boukhalfa",
+        "M. Stevanovic",
+        "L. Daschner",
+        "C. Okoroji",
+        "A. Balde",
+        "A. Hunziker"
+       ]
+      }
+     },
+     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Tabelle, offizielle Aufstellungen, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: bestätigte Ausfälle, xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
     }
    ],
    "seasonHasStarted": false,
@@ -6799,123 +4556,7 @@
    "name": "Premiership (Schottland)",
    "flag": "🏴󠁧󠁢󠁳󠁣󠁴󠁿",
    "espn": "sco.1",
-   "matches": [
-    {
-     "kickoff": "2026-11-29T16:00:00+01:00",
-     "home": "Heart of Midlothian",
-     "away": "Celtic",
-     "homeIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/262.png",
-     "awayIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/256.png",
-     "matchday": null,
-     "roundName": null,
-     "formHome": [
-      "N",
-      "N",
-      "N",
-      "S",
-      "N"
-     ],
-     "formAway": [
-      "S",
-      "U",
-      "N",
-      "S",
-      "S"
-     ],
-     "formHomeH": [],
-     "formAwayA": [
-      "S",
-      "S",
-      "S",
-      "S",
-      "N"
-     ],
-     "load14Home": 0,
-     "load14Away": 1,
-     "posHome": 4,
-     "posAway": 2,
-     "nTeams": 12,
-     "h2h": [
-      {
-       "date": "18.10.2026",
-       "home": "Celtic",
-       "away": "Heart Of Midlothian",
-       "score": "7:1"
-      },
-      {
-       "date": "16.05.2026",
-       "home": "Celtic",
-       "away": "Heart Of Midlothian",
-       "score": "3:1"
-      },
-      {
-       "date": "25.01.2026",
-       "home": "Heart Of Midlothian",
-       "away": "Celtic",
-       "score": "2:2"
-      },
-      {
-       "date": "07.12.2025",
-       "home": "Celtic",
-       "away": "Heart Of Midlothian",
-       "score": "1:2"
-      },
-      {
-       "date": "26.10.2025",
-       "home": "Heart Of Midlothian",
-       "away": "Celtic",
-       "score": "3:1"
-      }
-     ],
-     "prediction": {
-      "pHome": 0.4271,
-      "pDraw": 0.2061,
-      "pAway": 0.3667,
-      "pOver25": 0.7635,
-      "pBtts": 0.7481,
-      "xgHome": 2.08,
-      "xgAway": 1.93,
-      "tipScore": "2:1",
-      "confidence": "mittel"
-     },
-     "pBtts": 0.7481,
-     "odds": {
-      "h": 3.3,
-      "d": 3.7,
-      "a": 1.95,
-      "src": "William Hill"
-     },
-     "value": {
-      "outcome": "1",
-      "edge": 0.1481,
-      "modelP": 0.4271,
-      "odds": 3.3
-     },
-     "scorersHome": [
-      {
-       "name": "Cláudio Braga",
-       "goals": 7
-      },
-      {
-       "name": "Calvin Miller",
-       "goals": 5
-      }
-     ],
-     "scorersAway": [
-      {
-       "name": "Camilo Durán",
-       "goals": 8
-      },
-      {
-       "name": "Benjamin Nygren",
-       "goals": 6
-      }
-     ],
-     "scorersPeriod": "Saison",
-     "analysis": "Zwischen Heart of Midlothian und Celtic deutet das Modell auf ein Duell auf Augenhöhe hin (Sieg Heart of Midlothian 42 %, Unentschieden 21 %, Sieg Celtic 37 %). In der Tabelle stehen sich Platz 4 und Platz 2 gegenüber. Die Form spricht für Celtic: 3 Siege aus den letzten 5 Spielen, Heart of Midlothian holte nur 1. Das letzte Duell (2026) endete 7:1 (Celtic – Heart Of Midlothian). Das Modell erwartet ein torreiches Spiel (xG 2,1:1,9; über 2,5 Tore: 76 %, beide Teams treffen zu 75 %). Gefährlichste Torschützen: bei Heart of Midlothian Cláudio Braga (7 Tore) und bei Celtic Camilo Durán (8 Tore). Quoten-Hinweis: Das Modell hält Tipp 1 (Quote 3,30) für 15 Prozentpunkte wahrscheinlicher als der Markt.",
-     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: bestätigte Ausfälle, Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
-    }
-   ],
+   "matches": [],
    "seasonHasStarted": true,
    "isCup": false
   },
@@ -7008,9 +4649,9 @@
      },
      "pBtts": 0.4993,
      "odds": {
-      "h": 4.5,
+      "h": 4.6,
       "d": 3.9,
-      "a": 1.65,
+      "a": 1.62,
       "src": "William Hill"
      },
      "value": null,
@@ -7165,13 +4806,13 @@
      "pBtts": 0.5854,
      "odds": {
       "h": 2.75,
-      "d": 3.3,
+      "d": 3.4,
       "a": 2.3,
       "src": "William Hill"
      },
      "value": {
       "outcome": "1",
-      "edge": 0.128,
+      "edge": 0.1253,
       "modelP": 0.4581,
       "odds": 2.75
      },
@@ -7568,9 +5209,9 @@
      },
      "pBtts": 0.4544,
      "odds": {
-      "h": 2.45,
-      "d": 3.25,
-      "a": 2.62,
+      "h": 2.25,
+      "d": 3.3,
+      "a": 2.88,
       "src": "William Hill"
      },
      "value": null,
@@ -7642,148 +5283,6 @@
    "flag": "🇳🇴",
    "espn": "nor.1",
    "matches": [
-    {
-     "kickoff": "2026-11-29T14:30:00+01:00",
-     "home": "Fredrikstad",
-     "away": "Aalesund",
-     "homeIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/3039.png",
-     "awayIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/3278.png",
-     "matchday": null,
-     "roundName": null,
-     "formHome": [
-      "N",
-      "S",
-      "N",
-      "U",
-      "U"
-     ],
-     "formAway": [
-      "N",
-      "S",
-      "N",
-      "N",
-      "U"
-     ],
-     "formHomeH": [],
-     "formAwayA": [],
-     "load14Home": 0,
-     "load14Away": 0,
-     "posHome": 11,
-     "posAway": 15,
-     "nTeams": null,
-     "h2h": [
-      {
-       "date": "07.04.2026",
-       "home": "Aalesund",
-       "away": "Fredrikstad",
-       "score": "2:3"
-      },
-      {
-       "date": "22.02.2026",
-       "home": "Aalesund",
-       "away": "Fredrikstad",
-       "score": "2:3"
-      },
-      {
-       "date": "06.11.2021",
-       "home": "Fredrikstad",
-       "away": "Aalesund",
-       "score": "2:2"
-      },
-      {
-       "date": "12.06.2021",
-       "home": "Aalesund",
-       "away": "Fredrikstad",
-       "score": "2:2"
-      }
-     ],
-     "prediction": {
-      "pHome": 0.4251,
-      "pDraw": 0.2161,
-      "pAway": 0.3587,
-      "pOver25": 0.7105,
-      "pBtts": 0.7059,
-      "xgHome": 1.92,
-      "xgAway": 1.76,
-      "tipScore": "1:1",
-      "confidence": "mittel"
-     },
-     "pBtts": 0.7059,
-     "odds": {
-      "h": 1.95,
-      "d": 3.8,
-      "a": 3.2,
-      "src": "William Hill"
-     },
-     "value": {
-      "outcome": "2",
-      "edge": 0.0716,
-      "modelP": 0.3587,
-      "odds": 3.2
-     },
-     "scorersHome": [],
-     "scorersAway": [
-      {
-       "name": "Mathias Christensen",
-       "goals": 11
-      }
-     ],
-     "scorersPeriod": "Saison",
-     "analysis": "Zwischen Fredrikstad und Aalesund deutet das Modell auf ein Duell auf Augenhöhe hin (Sieg Fredrikstad 42 %, Unentschieden 22 %, Sieg Aalesund 36 %). In der Tabelle stehen sich Platz 11 und Platz 15 gegenüber. Das letzte Duell (2026) endete 2:3 (Aalesund – Fredrikstad). Das Modell erwartet ein torreiches Spiel (xG 1,9:1,8; über 2,5 Tore: 71 %, beide Teams treffen zu 71 %). Gefährlichste Torschützen: bei Aalesund Mathias Christensen (11 Tore). Quoten-Hinweis: Das Modell hält Tipp 2 (Quote 3,20) für 7 Prozentpunkte wahrscheinlicher als der Markt. Personal: Fredrikstad fehlen 6 Spieler (u.a. S. Kvile); Aalesund fehlen 6 Spieler (u.a. M. Kristensen).",
-     "injuriesHome": [
-      {
-       "name": "S. Kvile",
-       "reason": "Thigh Injury"
-      },
-      {
-       "name": "J. Nysveen",
-       "reason": "Injury"
-      },
-      {
-       "name": "B. Faraas",
-       "reason": "Injury"
-      },
-      {
-       "name": "S. Owusu",
-       "reason": "Injury"
-      },
-      {
-       "name": "F. Holme",
-       "reason": "Injury"
-      },
-      {
-       "name": "J. Nunez",
-       "reason": "Leg Injury"
-      }
-     ],
-     "injuriesAway": [
-      {
-       "name": "M. Kristensen",
-       "reason": "Injury"
-      },
-      {
-       "name": "P. Ngongo",
-       "reason": "Surgery"
-      },
-      {
-       "name": "J. Seehusen",
-       "reason": "Injury"
-      },
-      {
-       "name": "P. Aukland",
-       "reason": "Knock"
-      },
-      {
-       "name": "U. Syversen",
-       "reason": "Injury"
-      },
-      {
-       "name": "O. Gudmundsson",
-       "reason": "Ankle Injury"
-      }
-     ],
-     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Tabelle, Verletztenliste, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
-    },
     {
      "kickoff": "2026-11-29T17:00:00+01:00",
      "home": "IK Start",
@@ -8359,1109 +5858,7 @@
    "name": "Allsvenskan (Schweden)",
    "flag": "🇸🇪",
    "espn": "swe.1",
-   "matches": [
-    {
-     "kickoff": "2026-11-29T15:00:00+01:00",
-     "home": "Degerfors IF",
-     "away": "Örgryte IS",
-     "homeIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/20856.png",
-     "awayIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/131552.png",
-     "matchday": null,
-     "roundName": null,
-     "formHome": [
-      "N",
-      "N",
-      "N",
-      "N",
-      "U"
-     ],
-     "formAway": [
-      "U",
-      "N",
-      "N",
-      "U",
-      "S"
-     ],
-     "formHomeH": [],
-     "formAwayA": [],
-     "load14Home": 0,
-     "load14Away": 0,
-     "posHome": 16,
-     "posAway": 14,
-     "nTeams": null,
-     "h2h": [
-      {
-       "date": "27.04.2026",
-       "home": "Orgryte IS",
-       "away": "Degerfors IF",
-       "score": "1:1"
-      },
-      {
-       "date": "26.08.2024",
-       "home": "Orgryte IS",
-       "away": "Degerfors IF",
-       "score": "1:3"
-      },
-      {
-       "date": "18.05.2024",
-       "home": "Degerfors IF",
-       "away": "Orgryte IS",
-       "score": "4:1"
-      },
-      {
-       "date": "18.02.2024",
-       "home": "Degerfors IF",
-       "away": "Orgryte IS",
-       "score": "5:0"
-      },
-      {
-       "date": "21.10.2020",
-       "home": "Degerfors IF",
-       "away": "Orgryte IS",
-       "score": "2:0"
-      }
-     ],
-     "prediction": {
-      "pHome": 0.372,
-      "pDraw": 0.2565,
-      "pAway": 0.3715,
-      "pOver25": 0.5136,
-      "pBtts": 0.5544,
-      "xgHome": 1.37,
-      "xgAway": 1.36,
-      "tipScore": "1:1",
-      "confidence": "mittel"
-     },
-     "pBtts": 0.5544,
-     "odds": {
-      "h": 2.0,
-      "d": 3.4,
-      "a": 3.3,
-      "src": "William Hill"
-     },
-     "value": {
-      "outcome": "2",
-      "edge": 0.0953,
-      "modelP": 0.3715,
-      "odds": 3.3
-     },
-     "scorersHome": [],
-     "scorersAway": [
-      {
-       "name": "N. Christoffersson",
-       "goals": 8
-      }
-     ],
-     "scorersPeriod": "Saison",
-     "analysis": "Zwischen Degerfors IF und Örgryte IS deutet das Modell auf ein Duell auf Augenhöhe hin (Sieg Degerfors IF 37 %, Unentschieden 26 %, Sieg Örgryte IS 37 %). In der Tabelle stehen sich Platz 16 und Platz 14 gegenüber. Das letzte Duell (2026) endete 1:1 (Orgryte IS – Degerfors IF). Das Modell erwartet eine offene Tor-Ausbeute (xG 1,4:1,4; über 2,5 Tore: 51 %, beide Teams treffen zu 55 %). Gefährlichste Torschützen: bei Örgryte IS N. Christoffersson (8 Tore). Quoten-Hinweis: Das Modell hält Tipp 2 (Quote 3,30) für 10 Prozentpunkte wahrscheinlicher als der Markt. Personal: Degerfors IF fehlen 6 Spieler (u.a. A. Berisson); Örgryte IS fehlen 6 Spieler (u.a. A. Abukar).",
-     "injuriesHome": [
-      {
-       "name": "A. Berisson",
-       "reason": "Inactive"
-      },
-      {
-       "name": "M. Diaby",
-       "reason": "Injury"
-      },
-      {
-       "name": "J. Hernandez",
-       "reason": "Injury"
-      },
-      {
-       "name": "W. Jakobsson",
-       "reason": "Inactive"
-      },
-      {
-       "name": "S. Ohlsson",
-       "reason": "Injury"
-      },
-      {
-       "name": "B. Hussein",
-       "reason": "Inactive"
-      }
-     ],
-     "injuriesAway": [
-      {
-       "name": "A. Abukar",
-       "reason": "Inactive"
-      },
-      {
-       "name": "M. Nilsson",
-       "reason": "Inactive"
-      },
-      {
-       "name": "C. Vindehall",
-       "reason": "Inactive"
-      },
-      {
-       "name": "R. Alm",
-       "reason": "Injury"
-      },
-      {
-       "name": "S. Lagerlund",
-       "reason": "Inactive"
-      },
-      {
-       "name": "J. Tibbling",
-       "reason": "Yellow Cards"
-      }
-     ],
-     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Tabelle, Verletztenliste, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
-    },
-    {
-     "kickoff": "2026-11-29T15:00:00+01:00",
-     "home": "Djurgården",
-     "away": "BK Häcken",
-     "homeIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/2339.png",
-     "awayIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/7834.png",
-     "matchday": null,
-     "roundName": null,
-     "formHome": [
-      "U",
-      "U",
-      "S",
-      "N",
-      "N"
-     ],
-     "formAway": [
-      "S",
-      "U",
-      "S",
-      "N",
-      "S"
-     ],
-     "formHomeH": [],
-     "formAwayA": [],
-     "load14Home": 0,
-     "load14Away": 0,
-     "posHome": 3,
-     "posAway": 4,
-     "nTeams": null,
-     "h2h": [
-      {
-       "date": "06.07.2026",
-       "home": "BK Hacken",
-       "away": "Djurgardens IF",
-       "score": "2:4"
-      },
-      {
-       "date": "27.07.2025",
-       "home": "BK Hacken",
-       "away": "Djurgardens IF",
-       "score": "1:6"
-      },
-      {
-       "date": "25.05.2025",
-       "home": "Djurgardens IF",
-       "away": "BK Hacken",
-       "score": "1:1"
-      },
-      {
-       "date": "19.09.2024",
-       "home": "BK Hacken",
-       "away": "Djurgardens IF",
-       "score": "1:2"
-      },
-      {
-       "date": "08.04.2024",
-       "home": "Djurgardens IF",
-       "away": "BK Hacken",
-       "score": "3:3"
-      }
-     ],
-     "prediction": {
-      "pHome": 0.3799,
-      "pDraw": 0.2751,
-      "pAway": 0.345,
-      "pOver25": 0.4352,
-      "pBtts": 0.4919,
-      "xgHome": 1.25,
-      "xgAway": 1.17,
-      "tipScore": "1:1",
-      "confidence": "mittel"
-     },
-     "pBtts": 0.4919,
-     "odds": {
-      "h": 2.2,
-      "d": 3.6,
-      "a": 2.75,
-      "src": "William Hill"
-     },
-     "value": null,
-     "scorersHome": [
-      {
-       "name": "Kristian Stromland Lien",
-       "goals": 16
-      },
-      {
-       "name": "Bo Hegland",
-       "goals": 11
-      }
-     ],
-     "scorersAway": [
-      {
-       "name": "Gustav Lindgren",
-       "goals": 14
-      }
-     ],
-     "scorersPeriod": "Saison",
-     "analysis": "Zwischen Djurgården und BK Häcken deutet das Modell auf ein Duell auf Augenhöhe hin (Sieg Djurgården 38 %, Unentschieden 28 %, Sieg BK Häcken 34 %). In der Tabelle stehen sich Platz 3 und Platz 4 gegenüber. Die Form spricht für BK Häcken: 3 Siege aus den letzten 5 Spielen, Djurgården holte nur 1. Das letzte Duell (2026) endete 2:4 (BK Hacken – Djurgardens IF). Das Modell erwartet eher wenige Tore (xG 1,2:1,2; über 2,5 Tore: 44 %, beide Teams treffen zu 49 %). Gefährlichste Torschützen: bei Djurgården Kristian Stromland Lien (16 Tore) und bei BK Häcken Gustav Lindgren (14 Tore). Personal: Djurgården fehlen 6 Spieler (u.a. M. Anderson); BK Häcken fehlen 6 Spieler (u.a. E. Berisha).",
-     "injuriesHome": [
-      {
-       "name": "M. Anderson",
-       "reason": "Inactive"
-      },
-      {
-       "name": "S. Haarala",
-       "reason": "Inactive"
-      },
-      {
-       "name": "M. Nilsson",
-       "reason": "Elbow Injury"
-      },
-      {
-       "name": "A. Stahl",
-       "reason": "Inactive"
-      },
-      {
-       "name": "N. Zugelj",
-       "reason": "Inactive"
-      },
-      {
-       "name": "D. Stensson",
-       "reason": "Inactive"
-      }
-     ],
-     "injuriesAway": [
-      {
-       "name": "E. Berisha",
-       "reason": "Inactive"
-      },
-      {
-       "name": "S. Kondo",
-       "reason": "Inactive"
-      },
-      {
-       "name": "J. Laursen",
-       "reason": "Knee Injury"
-      },
-      {
-       "name": "L. Vaisanen",
-       "reason": "Knee Injury"
-      },
-      {
-       "name": "D. Seger",
-       "reason": "Inactive"
-      },
-      {
-       "name": "A. Linde",
-       "reason": "Injury"
-      }
-     ],
-     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Tabelle, Verletztenliste, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
-    },
-    {
-     "kickoff": "2026-11-29T15:00:00+01:00",
-     "home": "Halmstads BK",
-     "away": "Mjällby AIF",
-     "homeIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/3017.png",
-     "awayIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/20301.png",
-     "matchday": null,
-     "roundName": null,
-     "formHome": [
-      "S",
-      "N",
-      "N",
-      "S",
-      "S"
-     ],
-     "formAway": [
-      "U",
-      "S",
-      "U",
-      "U",
-      "N"
-     ],
-     "formHomeH": [],
-     "formAwayA": [],
-     "load14Home": 0,
-     "load14Away": 0,
-     "posHome": 15,
-     "posAway": 12,
-     "nTeams": null,
-     "h2h": [
-      {
-       "date": "24.06.2026",
-       "home": "Mjallby AIF",
-       "away": "Halmstad",
-       "score": "3:3"
-      },
-      {
-       "date": "27.04.2026",
-       "home": "Mjallby AIF",
-       "away": "Halmstad",
-       "score": "2:0"
-      },
-      {
-       "date": "30.08.2025",
-       "home": "Mjallby AIF",
-       "away": "Halmstad",
-       "score": "1:0"
-      },
-      {
-       "date": "23.04.2025",
-       "home": "Halmstad",
-       "away": "Mjallby AIF",
-       "score": "1:3"
-      }
-     ],
-     "prediction": {
-      "pHome": 0.3638,
-      "pDraw": 0.2981,
-      "pAway": 0.338,
-      "pOver25": 0.3545,
-      "pBtts": 0.4258,
-      "xgHome": 1.08,
-      "xgAway": 1.03,
-      "tipScore": "1:1",
-      "confidence": "mittel"
-     },
-     "pBtts": 0.4258,
-     "odds": {
-      "h": 1.57,
-      "d": 4.0,
-      "a": 4.8,
-      "src": "William Hill"
-     },
-     "value": null,
-     "scorersHome": [],
-     "scorersAway": [
-      {
-       "name": "Jacob Bergstrom",
-       "goals": 10
-      }
-     ],
-     "scorersPeriod": "Saison",
-     "analysis": "Zwischen Halmstads BK und Mjällby AIF deutet das Modell auf ein Duell auf Augenhöhe hin (Sieg Halmstads BK 36 %, Unentschieden 30 %, Sieg Mjällby AIF 34 %). In der Tabelle stehen sich Platz 15 und Platz 12 gegenüber. Die Form spricht für Halmstads BK: 3 Siege aus den letzten 5 Spielen, Mjällby AIF holte nur 1. Das letzte Duell (2026) endete 3:3 (Mjallby AIF – Halmstad). Das Modell erwartet eher wenige Tore (xG 1,1:1,0; über 2,5 Tore: 35 %, beide Teams treffen zu 43 %). Gefährlichste Torschützen: bei Mjällby AIF Jacob Bergstrom (10 Tore). Personal: Halmstads BK fehlen 5 Spieler (u.a. P. Gregor); Mjällby AIF fehlen 6 Spieler (u.a. A. Samuelsen).",
-     "injuriesHome": [
-      {
-       "name": "P. Gregor",
-       "reason": "Suspended"
-      },
-      {
-       "name": "R. Kaib",
-       "reason": "Yellow Cards"
-      },
-      {
-       "name": "A. Boman",
-       "reason": "Red Card"
-      },
-      {
-       "name": "R. Ascone",
-       "reason": "Yellow Cards"
-      },
-      {
-       "name": "T. Trybull",
-       "reason": "Yellow Cards"
-      }
-     ],
-     "injuriesAway": [
-      {
-       "name": "A. Samuelsen",
-       "reason": "Injury"
-      },
-      {
-       "name": "V. Gustafson",
-       "reason": "Suspended"
-      },
-      {
-       "name": "A. Noren",
-       "reason": "Red Card"
-      },
-      {
-       "name": "T. Miettinen",
-       "reason": "Yellow Cards"
-      },
-      {
-       "name": "E. Stroud",
-       "reason": "Injury"
-      },
-      {
-       "name": "A. Iqbal",
-       "reason": "Yellow Cards"
-      }
-     ],
-     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Tabelle, Verletztenliste, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
-    },
-    {
-     "kickoff": "2026-11-29T15:00:00+01:00",
-     "home": "IF Elfsborg",
-     "away": "GAIS",
-     "homeIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/529.png",
-     "awayIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/8222.png",
-     "matchday": null,
-     "roundName": null,
-     "formHome": [
-      "U",
-      "U",
-      "S",
-      "N",
-      "N"
-     ],
-     "formAway": [
-      "U",
-      "S",
-      "S",
-      "S",
-      "S"
-     ],
-     "formHomeH": [],
-     "formAwayA": [],
-     "load14Home": 0,
-     "load14Away": 0,
-     "posHome": 5,
-     "posAway": 7,
-     "nTeams": null,
-     "h2h": [
-      {
-       "date": "12.07.2026",
-       "home": "Gais",
-       "away": "IF Elfsborg",
-       "score": "1:0"
-      },
-      {
-       "date": "14.02.2026",
-       "home": "Gais",
-       "away": "IF Elfsborg",
-       "score": "2:0"
-      },
-      {
-       "date": "20.09.2025",
-       "home": "Gais",
-       "away": "IF Elfsborg",
-       "score": "2:0"
-      },
-      {
-       "date": "05.05.2025",
-       "home": "IF Elfsborg",
-       "away": "Gais",
-       "score": "2:0"
-      },
-      {
-       "date": "20.03.2025",
-       "home": "IF Elfsborg",
-       "away": "Gais",
-       "score": "1:2"
-      }
-     ],
-     "prediction": {
-      "pHome": 0.3502,
-      "pDraw": 0.2503,
-      "pAway": 0.3995,
-      "pOver25": 0.5401,
-      "pBtts": 0.5743,
-      "xgHome": 1.37,
-      "xgAway": 1.47,
-      "tipScore": "1:1",
-      "confidence": "mittel"
-     },
-     "pBtts": 0.5743,
-     "odds": {
-      "h": 1.85,
-      "d": 3.75,
-      "a": 3.5,
-      "src": "William Hill"
-     },
-     "value": {
-      "outcome": "2",
-      "edge": 0.1381,
-      "modelP": 0.3995,
-      "odds": 3.5
-     },
-     "scorersHome": [
-      {
-       "name": "Leo Östman",
-       "goals": 11
-      }
-     ],
-     "scorersAway": [],
-     "scorersPeriod": "Saison",
-     "analysis": "Zwischen IF Elfsborg und GAIS deutet das Modell auf ein Duell auf Augenhöhe hin (Sieg IF Elfsborg 35 %, Unentschieden 25 %, Sieg GAIS 40 %). In der Tabelle stehen sich Platz 5 und Platz 7 gegenüber. Die Form spricht für GAIS: 4 Siege aus den letzten 5 Spielen, IF Elfsborg holte nur 1. Das letzte Duell (2026) endete 1:0 (Gais – IF Elfsborg). Das Modell erwartet eine offene Tor-Ausbeute (xG 1,4:1,5; über 2,5 Tore: 54 %, beide Teams treffen zu 57 %). Gefährlichste Torschützen: bei IF Elfsborg Leo Östman (11 Tore). Quoten-Hinweis: Das Modell hält Tipp 2 (Quote 3,50) für 14 Prozentpunkte wahrscheinlicher als der Markt. Personal: IF Elfsborg fehlen 6 Spieler (u.a. J. Beck); GAIS fehlen 6 Spieler (u.a. F. Beckman).",
-     "injuriesHome": [
-      {
-       "name": "J. Beck",
-       "reason": "Thigh Injury"
-      },
-      {
-       "name": "P. Frick",
-       "reason": "Broken ankle"
-      },
-      {
-       "name": "A. Zeneli",
-       "reason": "Thigh Injury"
-      },
-      {
-       "name": "L. Hagg",
-       "reason": "Inactive"
-      },
-      {
-       "name": "L. Richtner",
-       "reason": "Elbow Injury"
-      },
-      {
-       "name": "R. Wikstrom",
-       "reason": "Injury"
-      }
-     ],
-     "injuriesAway": [
-      {
-       "name": "F. Beckman",
-       "reason": "Illness"
-      },
-      {
-       "name": "L. Hedlund",
-       "reason": "Inactive"
-      },
-      {
-       "name": "M. Krasniqi",
-       "reason": "Injury"
-      },
-      {
-       "name": "K. Holmen",
-       "reason": "Injury"
-      },
-      {
-       "name": "G. Lundgren",
-       "reason": "Injury"
-      },
-      {
-       "name": "D. Bengtsson",
-       "reason": "Inactive"
-      }
-     ],
-     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Tabelle, Verletztenliste, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
-    },
-    {
-     "kickoff": "2026-11-29T15:00:00+01:00",
-     "home": "IFK Göteborg",
-     "away": "IK Sirius",
-     "homeIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/2556.png",
-     "awayIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/8547.png",
-     "matchday": null,
-     "roundName": null,
-     "formHome": [
-      "U",
-      "N",
-      "U",
-      "N",
-      "N"
-     ],
-     "formAway": [
-      "N",
-      "N",
-      "S",
-      "N",
-      "S"
-     ],
-     "formHomeH": [],
-     "formAwayA": [],
-     "load14Home": 0,
-     "load14Away": 0,
-     "posHome": 10,
-     "posAway": 2,
-     "nTeams": null,
-     "h2h": [
-      {
-       "date": "26.07.2026",
-       "home": "Sirius",
-       "away": "IFK Goteborg",
-       "score": "4:1"
-      },
-      {
-       "date": "15.03.2026",
-       "home": "Sirius",
-       "away": "IFK Goteborg",
-       "score": "1:0"
-      },
-      {
-       "date": "20.07.2025",
-       "home": "Sirius",
-       "away": "IFK Goteborg",
-       "score": "0:1"
-      },
-      {
-       "date": "06.07.2025",
-       "home": "IFK Goteborg",
-       "away": "Sirius",
-       "score": "3:1"
-      },
-      {
-       "date": "17.08.2024",
-       "home": "IFK Goteborg",
-       "away": "Sirius",
-       "score": "1:1"
-      }
-     ],
-     "prediction": {
-      "pHome": 0.3634,
-      "pDraw": 0.2823,
-      "pAway": 0.3542,
-      "pOver25": 0.4088,
-      "pBtts": 0.4709,
-      "xgHome": 1.17,
-      "xgAway": 1.15,
-      "tipScore": "1:1",
-      "confidence": "mittel"
-     },
-     "pBtts": 0.4709,
-     "odds": {
-      "h": 3.7,
-      "d": 3.6,
-      "a": 1.85,
-      "src": "William Hill"
-     },
-     "value": {
-      "outcome": "1",
-      "edge": 0.1151,
-      "modelP": 0.3634,
-      "odds": 3.7
-     },
-     "scorersHome": [
-      {
-       "name": "S. Larsson",
-       "goals": 8
-      }
-     ],
-     "scorersAway": [
-      {
-       "name": "Isak Bjerkebo",
-       "goals": 15
-      },
-      {
-       "name": "Robbie Ure",
-       "goals": 15
-      }
-     ],
-     "scorersPeriod": "Saison",
-     "analysis": "Zwischen IFK Göteborg und IK Sirius deutet das Modell auf ein Duell auf Augenhöhe hin (Sieg IFK Göteborg 37 %, Unentschieden 28 %, Sieg IK Sirius 35 %). In der Tabelle stehen sich Platz 10 und Platz 2 gegenüber. Die Form spricht für IK Sirius: 2 Siege aus den letzten 5 Spielen, IFK Göteborg holte nur 0. Das letzte Duell (2026) endete 4:1 (Sirius – IFK Goteborg). Das Modell erwartet eher wenige Tore (xG 1,2:1,1; über 2,5 Tore: 41 %, beide Teams treffen zu 47 %). Gefährlichste Torschützen: bei IFK Göteborg S. Larsson (8 Tore) und bei IK Sirius Isak Bjerkebo (15 Tore). Quoten-Hinweis: Das Modell hält Tipp 1 (Quote 3,70) für 12 Prozentpunkte wahrscheinlicher als der Markt. Personal: IFK Göteborg fehlen 6 Spieler (u.a. V. Andersson); IK Sirius fehlen 6 Spieler (u.a. N. Milleskog).",
-     "injuriesHome": [
-      {
-       "name": "V. Andersson",
-       "reason": "Inactive"
-      },
-      {
-       "name": "L. Kahed",
-       "reason": "Hip Injury"
-      },
-      {
-       "name": "R. Lundqvist",
-       "reason": "Health problems"
-      },
-      {
-       "name": "A. Mucolli",
-       "reason": "Knee Injury"
-      },
-      {
-       "name": "J. Rasheed",
-       "reason": "Inactive"
-      },
-      {
-       "name": "N. Tolf",
-       "reason": "Inactive"
-      }
-     ],
-     "injuriesAway": [
-      {
-       "name": "N. Milleskog",
-       "reason": "Inactive"
-      },
-      {
-       "name": "S. Sandberg",
-       "reason": "Inactive"
-      },
-      {
-       "name": "H. Castegren",
-       "reason": "Suspended"
-      },
-      {
-       "name": "J. Persson",
-       "reason": "Injury"
-      },
-      {
-       "name": "M. Soumah",
-       "reason": "Red Card"
-      },
-      {
-       "name": "T. Anker",
-       "reason": "Inactive"
-      }
-     ],
-     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Tabelle, Verletztenliste, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
-    },
-    {
-     "kickoff": "2026-11-29T15:00:00+01:00",
-     "home": "Kalmar FF",
-     "away": "AIK",
-     "homeIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/3052.png",
-     "awayIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/994.png",
-     "matchday": null,
-     "roundName": null,
-     "formHome": [],
-     "formAway": [],
-     "formHomeH": [],
-     "formAwayA": [],
-     "load14Home": 0,
-     "load14Away": 0,
-     "posHome": 13,
-     "posAway": null,
-     "nTeams": null,
-     "h2h": [],
-     "prediction": null,
-     "pBtts": null,
-     "odds": null,
-     "value": null,
-     "scorersHome": [],
-     "scorersAway": [
-      {
-       "name": "Johan Hove",
-       "goals": 11
-      }
-     ],
-     "scorersPeriod": "Saison",
-     "analysis": "Gefährlichste Torschützen: bei AIK Johan Hove (11 Tore). Personal: Kalmar FF fehlen 13 Spieler (u.a. A. Keita).",
-     "injuriesHome": [
-      {
-       "name": "A. Keita",
-       "reason": "Achilles Tendon Injury"
-      },
-      {
-       "name": "S. Lawal",
-       "reason": "Inactive"
-      },
-      {
-       "name": "A. Magashy",
-       "reason": "Inactive"
-      },
-      {
-       "name": "M. Stolt",
-       "reason": "Inactive"
-      },
-      {
-       "name": "C. Gustafsson",
-       "reason": "Inactive"
-      },
-      {
-       "name": "A. Sabriye",
-       "reason": "Inactive"
-      }
-     ],
-     "basis": "Datenbasis: Tabelle, Verletztenliste. Nicht in den Zahlen enthalten: Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
-    },
-    {
-     "kickoff": "2026-11-29T15:00:00+01:00",
-     "home": "Malmö FF",
-     "away": "IF Brommapojkarna",
-     "homeIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/2720.png",
-     "awayIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/8221.png",
-     "matchday": null,
-     "roundName": null,
-     "formHome": [
-      "U",
-      "S",
-      "N",
-      "U",
-      "U"
-     ],
-     "formAway": [
-      "U",
-      "N",
-      "U",
-      "U",
-      "N"
-     ],
-     "formHomeH": [],
-     "formAwayA": [],
-     "load14Home": 0,
-     "load14Away": 0,
-     "posHome": 8,
-     "posAway": 11,
-     "nTeams": null,
-     "h2h": [
-      {
-       "date": "02.08.2026",
-       "home": "IF Brommapojkarna",
-       "away": "Malmo FF",
-       "score": "1:2"
-      },
-      {
-       "date": "26.07.2025",
-       "home": "IF Brommapojkarna",
-       "away": "Malmo FF",
-       "score": "2:3"
-      },
-      {
-       "date": "05.05.2025",
-       "home": "Malmo FF",
-       "away": "IF Brommapojkarna",
-       "score": "1:2"
-      },
-      {
-       "date": "10.11.2024",
-       "home": "Malmo FF",
-       "away": "IF Brommapojkarna",
-       "score": "2:1"
-      },
-      {
-       "date": "01.06.2024",
-       "home": "IF Brommapojkarna",
-       "away": "Malmo FF",
-       "score": "2:2"
-      }
-     ],
-     "prediction": {
-      "pHome": 0.5515,
-      "pDraw": 0.2578,
-      "pAway": 0.1906,
-      "pOver25": 0.4075,
-      "pBtts": 0.425,
-      "xgHome": 1.53,
-      "xgAway": 0.78,
-      "tipScore": "1:0",
-      "confidence": "mittel"
-     },
-     "pBtts": 0.425,
-     "odds": {
-      "h": 1.44,
-      "d": 4.4,
-      "a": 5.5,
-      "src": "William Hill"
-     },
-     "value": null,
-     "scorersHome": [
-      {
-       "name": "E. Botheim",
-       "goals": 10
-      }
-     ],
-     "scorersAway": [
-      {
-       "name": "M. Hansen",
-       "goals": 8
-      }
-     ],
-     "scorersPeriod": "Saison",
-     "analysis": "Malmö FF geht als klarer Favorit (55 %) in das Heimspiel gegen IF Brommapojkarna. In der Tabelle stehen sich Platz 8 und Platz 11 gegenüber. Das letzte Duell (2026) endete 1:2 (IF Brommapojkarna – Malmo FF). Das Modell erwartet eher wenige Tore (xG 1,5:0,8; über 2,5 Tore: 41 %, beide Teams treffen zu 42 %). Gefährlichste Torschützen: bei Malmö FF E. Botheim (10 Tore) und bei IF Brommapojkarna M. Hansen (8 Tore). Personal: Malmö FF fehlen 6 Spieler (u.a. Busanello); IF Brommapojkarna fehlen 6 Spieler (u.a. D. E. Hedstrom J.).",
-     "injuriesHome": [
-      {
-       "name": "Busanello",
-       "reason": "Inactive"
-      },
-      {
-       "name": "E. Ekong",
-       "reason": "Inactive"
-      },
-      {
-       "name": "M. Palsson",
-       "reason": "Inactive"
-      },
-      {
-       "name": "A. Christiansen",
-       "reason": "Inactive"
-      },
-      {
-       "name": "P. Jansson",
-       "reason": "Injury"
-      },
-      {
-       "name": "R. Olsen",
-       "reason": "Inactive"
-      }
-     ],
-     "injuriesAway": [
-      {
-       "name": "D. E. Hedstrom J.",
-       "reason": "Inactive"
-      },
-      {
-       "name": "A. Kurochkin",
-       "reason": "Inactive"
-      },
-      {
-       "name": "S. Ngouali",
-       "reason": "Inactive"
-      },
-      {
-       "name": "O. Okeke",
-       "reason": "Injury"
-      },
-      {
-       "name": "J. Simpson",
-       "reason": "Inactive"
-      },
-      {
-       "name": "M. Hansen",
-       "reason": "Red Card"
-      }
-     ],
-     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Tabelle, Verletztenliste, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
-    },
-    {
-     "kickoff": "2026-11-29T15:00:00+01:00",
-     "home": "Västerås SK",
-     "away": "Hammarby IF",
-     "homeIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/22163.png",
-     "awayIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/2495.png",
-     "matchday": null,
-     "roundName": null,
-     "formHome": [
-      "S",
-      "S",
-      "U",
-      "U",
-      "N"
-     ],
-     "formAway": [
-      "S",
-      "S",
-      "S",
-      "S",
-      "S"
-     ],
-     "formHomeH": [],
-     "formAwayA": [],
-     "load14Home": 0,
-     "load14Away": 0,
-     "posHome": 6,
-     "posAway": 1,
-     "nTeams": null,
-     "h2h": [
-      {
-       "date": "03.10.2026",
-       "home": "Hammarby FF",
-       "away": "Vasteras SK FK",
-       "score": "1:0"
-      },
-      {
-       "date": "03.05.2026",
-       "home": "Hammarby FF",
-       "away": "Vasteras SK FK",
-       "score": "3:0"
-      },
-      {
-       "date": "10.11.2024",
-       "home": "Vasteras SK FK",
-       "away": "Hammarby FF",
-       "score": "1:0"
-      },
-      {
-       "date": "29.04.2024",
-       "home": "Hammarby FF",
-       "away": "Vasteras SK FK",
-       "score": "2:1"
-      },
-      {
-       "date": "17.02.2024",
-       "home": "Hammarby FF",
-       "away": "Vasteras SK FK",
-       "score": "1:2"
-      }
-     ],
-     "prediction": {
-      "pHome": 0.3329,
-      "pDraw": 0.286,
-      "pAway": 0.3811,
-      "pOver25": 0.3941,
-      "pBtts": 0.4581,
-      "xgHome": 1.08,
-      "xgAway": 1.18,
-      "tipScore": "1:1",
-      "confidence": "mittel"
-     },
-     "pBtts": 0.4581,
-     "odds": {
-      "h": 9.0,
-      "d": 5.5,
-      "a": 1.25,
-      "src": "William Hill"
-     },
-     "value": null,
-     "scorersHome": [
-      {
-       "name": "A. Taonsa",
-       "goals": 10
-      },
-      {
-       "name": "M. Ladefoged",
-       "goals": 9
-      }
-     ],
-     "scorersAway": [
-      {
-       "name": "Paulos Abraham",
-       "goals": 18
-      },
-      {
-       "name": "Victor Lind",
-       "goals": 11
-      }
-     ],
-     "scorersPeriod": "Saison",
-     "analysis": "Zwischen Västerås SK und Hammarby IF deutet das Modell auf ein Duell auf Augenhöhe hin (Sieg Västerås SK 33 %, Unentschieden 29 %, Sieg Hammarby IF 38 %). In der Tabelle stehen sich Platz 6 und Platz 1 gegenüber. Die Form spricht für Hammarby IF: 5 Siege aus den letzten 5 Spielen, Västerås SK holte nur 2. Das letzte Duell (2026) endete 1:0 (Hammarby FF – Vasteras SK FK). Das Modell erwartet eher wenige Tore (xG 1,1:1,2; über 2,5 Tore: 39 %, beide Teams treffen zu 46 %). Gefährlichste Torschützen: bei Västerås SK A. Taonsa (10 Tore) und bei Hammarby IF Paulos Abraham (18 Tore). Personal: Västerås SK fehlen 6 Spieler (u.a. M. Diallo); Hammarby IF fehlen 6 Spieler (u.a. D. Collander).",
-     "injuriesHome": [
-      {
-       "name": "M. Diallo",
-       "reason": "Injury"
-      },
-      {
-       "name": "J. Ring",
-       "reason": "Red Card"
-      },
-      {
-       "name": "M. Baggesen",
-       "reason": "Inactive"
-      },
-      {
-       "name": "I. Lushaku",
-       "reason": "Inactive"
-      },
-      {
-       "name": "A. Boudah",
-       "reason": "Lacking Match Fitness"
-      },
-      {
-       "name": "J. Tagesson",
-       "reason": "Inactive"
-      }
-     ],
-     "injuriesAway": [
-      {
-       "name": "D. Collander",
-       "reason": "Knee Injury"
-      },
-      {
-       "name": "T. Tekie",
-       "reason": "Inactive"
-      },
-      {
-       "name": "S. Kone",
-       "reason": "Knee Injury"
-      },
-      {
-       "name": "H. Skoglund",
-       "reason": "Red Card"
-      },
-      {
-       "name": "V. Eriksson",
-       "reason": "Yellow Cards"
-      },
-      {
-       "name": "F. Adjei",
-       "reason": "Yellow Cards"
-      }
-     ],
-     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Tabelle, Verletztenliste, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
-    }
-   ],
+   "matches": [],
    "seasonHasStarted": false,
    "isCup": false
   },
@@ -9471,516 +5868,6 @@
    "flag": "🇩🇰",
    "espn": "den.1",
    "matches": [
-    {
-     "kickoff": "2026-11-29T14:00:00+01:00",
-     "home": "Lyngby Boldklub",
-     "away": "Viborg FF",
-     "homeIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/7860.png",
-     "awayIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/3153.png",
-     "matchday": null,
-     "roundName": null,
-     "formHome": [
-      "N",
-      "S",
-      "S",
-      "N",
-      "N"
-     ],
-     "formAway": [
-      "N",
-      "N",
-      "S",
-      "S",
-      "U"
-     ],
-     "formHomeH": [],
-     "formAwayA": [],
-     "load14Home": 0,
-     "load14Away": 0,
-     "posHome": 11,
-     "posAway": 3,
-     "nTeams": null,
-     "h2h": [
-      {
-       "date": "04.09.2026",
-       "home": "Viborg",
-       "away": "Lyngby",
-       "score": "0:2"
-      },
-      {
-       "date": "04.05.2025",
-       "home": "Lyngby",
-       "away": "Viborg",
-       "score": "0:0"
-      },
-      {
-       "date": "21.04.2025",
-       "home": "Viborg",
-       "away": "Lyngby",
-       "score": "1:1"
-      },
-      {
-       "date": "20.10.2024",
-       "home": "Lyngby",
-       "away": "Viborg",
-       "score": "0:0"
-      },
-      {
-       "date": "26.08.2024",
-       "home": "Viborg",
-       "away": "Lyngby",
-       "score": "1:0"
-      }
-     ],
-     "prediction": {
-      "pHome": 0.4115,
-      "pDraw": 0.2354,
-      "pAway": 0.3531,
-      "pOver25": 0.6116,
-      "pBtts": 0.6295,
-      "xgHome": 1.65,
-      "xgAway": 1.51,
-      "tipScore": "1:1",
-      "confidence": "mittel"
-     },
-     "pBtts": 0.6295,
-     "odds": {
-      "h": 3.5,
-      "d": 3.6,
-      "a": 1.85,
-      "src": "William Hill"
-     },
-     "value": {
-      "outcome": "1",
-      "edge": 0.1527,
-      "modelP": 0.4115,
-      "odds": 3.5
-     },
-     "scorersHome": [
-      {
-       "name": "Simon Colyn",
-       "goals": 6
-      }
-     ],
-     "scorersAway": [
-      {
-       "name": "Dorian Hanza",
-       "goals": 6
-      }
-     ],
-     "scorersPeriod": "Saison",
-     "analysis": "Zwischen Lyngby Boldklub und Viborg FF deutet das Modell auf ein Duell auf Augenhöhe hin (Sieg Lyngby Boldklub 41 %, Unentschieden 24 %, Sieg Viborg FF 35 %). In der Tabelle stehen sich Platz 11 und Platz 3 gegenüber. Das letzte Duell (2026) endete 0:2 (Viborg – Lyngby). Das Modell erwartet ein torreiches Spiel (xG 1,6:1,5; über 2,5 Tore: 61 %, beide Teams treffen zu 63 %). Gefährlichste Torschützen: bei Lyngby Boldklub Simon Colyn (6 Tore) und bei Viborg FF Dorian Hanza (6 Tore). Quoten-Hinweis: Das Modell hält Tipp 1 (Quote 3,50) für 15 Prozentpunkte wahrscheinlicher als der Markt. Personal: Lyngby Boldklub fehlen 4 Spieler (u.a. O. Snorre); Viborg FF fehlen 6 Spieler (u.a. H. Bidstrup).",
-     "injuriesHome": [
-      {
-       "name": "O. Snorre",
-       "reason": "Knee Injury"
-      },
-      {
-       "name": "S. Colyn",
-       "reason": "Red Card"
-      },
-      {
-       "name": "I. Thorvaldsson",
-       "reason": "Yellow Cards"
-      },
-      {
-       "name": "M. Garananga",
-       "reason": "Knee Injury"
-      }
-     ],
-     "injuriesAway": [
-      {
-       "name": "H. Bidstrup",
-       "reason": "Injury"
-      },
-      {
-       "name": "T. Freriks",
-       "reason": "Knock"
-      },
-      {
-       "name": "Y. Njoh",
-       "reason": "Injury"
-      },
-      {
-       "name": "M. Riahi",
-       "reason": "Knee Injury"
-      },
-      {
-       "name": "M. Sondergaard",
-       "reason": "Foot Injury"
-      },
-      {
-       "name": "M. Hoedemakers",
-       "reason": "Inactive"
-      }
-     ],
-     "lineups": {
-      "home": {
-       "formation": "4-4-2",
-       "xi": [
-        "D. Kochen",
-        "O. Buur",
-        "M. Fischer",
-        "David Helgi Aronsson",
-        "R. Tytens",
-        "G. Fraulo",
-        "L. Sandgrav",
-        "J. Thomasen",
-        "S. Colyn",
-        "Í. Þorvaldsson",
-        "Z. Sertdemir"
-       ]
-      },
-      "away": {
-       "formation": "4-3-3",
-       "xi": [
-        "K. Kiilerich",
-        "Hjalte Bidstrup",
-        "L. Kirkegaard",
-        "Frederik Damkjer",
-        "O. Bundgaard",
-        "A. Beck",
-        "J. Grønning",
-        "M. Søndergaard",
-        "L. Coulibaly",
-        "Dorian Hanza",
-        "C. Nouck"
-       ]
-      }
-     },
-     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Tabelle, Verletztenliste, offizielle Aufstellungen, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
-    },
-    {
-     "kickoff": "2026-11-29T14:00:00+01:00",
-     "home": "Randers FC",
-     "away": "AC Horsens",
-     "homeIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/3132.png",
-     "awayIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/3585.png",
-     "matchday": null,
-     "roundName": null,
-     "formHome": [
-      "N",
-      "N",
-      "N",
-      "N",
-      "U"
-     ],
-     "formAway": [
-      "S",
-      "N",
-      "N",
-      "N",
-      "S"
-     ],
-     "formHomeH": [],
-     "formAwayA": [],
-     "load14Home": 0,
-     "load14Away": 0,
-     "posHome": 10,
-     "posAway": 7,
-     "nTeams": null,
-     "h2h": [
-      {
-       "date": "16.10.2026",
-       "home": "AC Horsens",
-       "away": "Randers FC",
-       "score": "0:0"
-      },
-      {
-       "date": "29.01.2025",
-       "home": "Randers FC",
-       "away": "AC Horsens",
-       "score": "3:4"
-      },
-      {
-       "date": "15.07.2023",
-       "home": "Randers FC",
-       "away": "AC Horsens",
-       "score": "1:0"
-      },
-      {
-       "date": "04.11.2022",
-       "home": "AC Horsens",
-       "away": "Randers FC",
-       "score": "5:1"
-      },
-      {
-       "date": "05.08.2022",
-       "home": "Randers FC",
-       "away": "AC Horsens",
-       "score": "1:0"
-      }
-     ],
-     "prediction": {
-      "pHome": 0.3275,
-      "pDraw": 0.2378,
-      "pAway": 0.4347,
-      "pOver25": 0.5927,
-      "pBtts": 0.6125,
-      "xgHome": 1.41,
-      "xgAway": 1.66,
-      "tipScore": "1:1",
-      "confidence": "mittel"
-     },
-     "pBtts": 0.6125,
-     "odds": {
-      "h": 2.1,
-      "d": 3.4,
-      "a": 3.1,
-      "src": "William Hill"
-     },
-     "value": {
-      "outcome": "2",
-      "edge": 0.1395,
-      "modelP": 0.4347,
-      "odds": 3.1
-     },
-     "scorersHome": [
-      {
-       "name": "Mike Themsen",
-       "goals": 5
-      }
-     ],
-     "scorersAway": [
-      {
-       "name": "K. Ehibhatiomhan",
-       "goals": 4
-      },
-      {
-       "name": "Y. Ouorou",
-       "goals": 3
-      }
-     ],
-     "scorersPeriod": "Saison",
-     "analysis": "AC Horsens ist bei Randers FC leicht favorisiert (43 % zu 33 %). In der Tabelle stehen sich Platz 10 und Platz 7 gegenüber. Die Form spricht für AC Horsens: 2 Siege aus den letzten 5 Spielen, Randers FC holte nur 0. Das letzte Duell (2026) endete 0:0 (AC Horsens – Randers FC). Das Modell erwartet ein torreiches Spiel (xG 1,4:1,7; über 2,5 Tore: 59 %, beide Teams treffen zu 61 %). Gefährlichste Torschützen: bei Randers FC Mike Themsen (5 Tore) und bei AC Horsens K. Ehibhatiomhan (4 Tore). Quoten-Hinweis: Das Modell hält Tipp 2 (Quote 3,10) für 14 Prozentpunkte wahrscheinlicher als der Markt. Personal: Randers FC fehlen 6 Spieler (u.a. W. Caddy); AC Horsens fehlen 4 Spieler (u.a. C. Vestergaard).",
-     "injuriesHome": [
-      {
-       "name": "W. Caddy",
-       "reason": "Injury"
-      },
-      {
-       "name": "P. Izzo",
-       "reason": "Transfer negotiations"
-      },
-      {
-       "name": "O. Seck",
-       "reason": "Inactive"
-      },
-      {
-       "name": "L. Lissens",
-       "reason": "Injury"
-      },
-      {
-       "name": "B. Orn",
-       "reason": "Injury"
-      },
-      {
-       "name": "J. Bjorkengren",
-       "reason": "Injury"
-      }
-     ],
-     "injuriesAway": [
-      {
-       "name": "C. Vestergaard",
-       "reason": "Knee Injury"
-      },
-      {
-       "name": "O. Kolskogen",
-       "reason": "Inactive"
-      },
-      {
-       "name": "A. Herdonsson",
-       "reason": "Yellow Cards"
-      },
-      {
-       "name": "A. Saine",
-       "reason": "Yellow Cards"
-      }
-     ],
-     "lineups": {
-      "home": {
-       "formation": "4-4-2",
-       "xi": [
-        "J. Storch",
-        "S. Hansen",
-        "N. Hopland",
-        "W. Dammers",
-        "N. Dyhr",
-        "E. Mahmoud",
-        "L. Pedersen",
-        "J. Björkengren",
-        "M. Greve",
-        "M. Sankoh",
-        "M. Themsen"
-       ]
-      },
-      "away": {
-       "formation": "4-2-3-1",
-       "xi": [
-        "M. Delač",
-        "V. Pálsson",
-        "M. Kupijbida",
-        "J. Bonde",
-        "A. Saine",
-        "A. Herdonsson",
-        "K. Lusavec",
-        "Kingsley Bimpong",
-        "J. Madsen",
-        "Y. Ouorou",
-        "J. Körkkö"
-       ]
-      }
-     },
-     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Tabelle, Verletztenliste, offizielle Aufstellungen, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
-    },
-    {
-     "kickoff": "2026-11-29T16:00:00+01:00",
-     "home": "F.C. København",
-     "away": "FC Midtjylland",
-     "homeIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/909.png",
-     "awayIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/572.png",
-     "matchday": null,
-     "roundName": null,
-     "formHome": [
-      "S",
-      "S",
-      "S",
-      "N",
-      "N"
-     ],
-     "formAway": [
-      "S",
-      "N",
-      "U",
-      "S",
-      "S"
-     ],
-     "formHomeH": [],
-     "formAwayA": [],
-     "load14Home": 0,
-     "load14Away": 0,
-     "posHome": 2,
-     "posAway": 1,
-     "nTeams": null,
-     "h2h": [
-      {
-       "date": "11.10.2026",
-       "home": "FC Midtjylland",
-       "away": "FC Copenhagen",
-       "score": "2:1"
-      },
-      {
-       "date": "14.05.2026",
-       "home": "FC Copenhagen",
-       "away": "FC Midtjylland",
-       "score": "0:1"
-      },
-      {
-       "date": "08.02.2026",
-       "home": "FC Midtjylland",
-       "away": "FC Copenhagen",
-       "score": "2:1"
-      },
-      {
-       "date": "05.10.2025",
-       "home": "FC Copenhagen",
-       "away": "FC Midtjylland",
-       "score": "1:1"
-      },
-      {
-       "date": "11.05.2025",
-       "home": "FC Copenhagen",
-       "away": "FC Midtjylland",
-       "score": "1:1"
-      }
-     ],
-     "prediction": {
-      "pHome": 0.4308,
-      "pDraw": 0.2428,
-      "pAway": 0.3264,
-      "pOver25": 0.5689,
-      "pBtts": 0.5943,
-      "xgHome": 1.6,
-      "xgAway": 1.36,
-      "tipScore": "1:1",
-      "confidence": "mittel"
-     },
-     "pBtts": 0.5943,
-     "odds": {
-      "h": 2.1,
-      "d": 3.25,
-      "a": 3.3,
-      "src": "William Hill"
-     },
-     "value": null,
-     "scorersHome": [
-      {
-       "name": "Mohamed Elyounoussi",
-       "goals": 7
-      }
-     ],
-     "scorersAway": [
-      {
-       "name": "Friday Etim",
-       "goals": 6
-      }
-     ],
-     "scorersPeriod": "Saison",
-     "analysis": "F.C. København ist gegen FC Midtjylland leicht favorisiert (43 % zu 33 %). In der Tabelle stehen sich Platz 2 und Platz 1 gegenüber. Das letzte Duell (2026) endete 2:1 (FC Midtjylland – FC Copenhagen). Das Modell erwartet ein torreiches Spiel (xG 1,6:1,4; über 2,5 Tore: 57 %, beide Teams treffen zu 59 %). Gefährlichste Torschützen: bei F.C. København Mohamed Elyounoussi (7 Tore) und bei FC Midtjylland Friday Etim (6 Tore). Personal: F.C. København fehlen 6 Spieler (u.a. V. Dadason); FC Midtjylland fehlen 6 Spieler (u.a. O. Diao).",
-     "injuriesHome": [
-      {
-       "name": "V. Dadason",
-       "reason": "Hamstring Injury"
-      },
-      {
-       "name": "R. Huescas",
-       "reason": "Knee Injury"
-      },
-      {
-       "name": "M. Mattsson",
-       "reason": "Knee Injury"
-      },
-      {
-       "name": "H. Nemeth",
-       "reason": "Injury"
-      },
-      {
-       "name": "D. Sarapata",
-       "reason": "Shoulder Injury"
-      },
-      {
-       "name": "A. Cornelius",
-       "reason": "Injury"
-      }
-     ],
-     "injuriesAway": [
-      {
-       "name": "O. Diao",
-       "reason": "Foot Injury"
-      },
-      {
-       "name": "M. Gogorza",
-       "reason": "Hip Injury"
-      },
-      {
-       "name": "Junior Brumado",
-       "reason": "Knee Injury"
-      },
-      {
-       "name": "Lee Han-Beom",
-       "reason": "Inactive"
-      },
-      {
-       "name": "V. Bak",
-       "reason": "Inactive"
-      },
-      {
-       "name": "E. Chilufya",
-       "reason": "Inactive"
-      }
-     ],
-     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Tabelle, Verletztenliste, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
-    },
     {
      "kickoff": "2026-11-29T18:00:00+01:00",
      "home": "Silkeborg IF",
@@ -10306,31 +6193,6 @@
  ],
  "tennis": [
   {
-   "start": "2026-11-29T15:00:00+01:00",
-   "tour": "WTA",
-   "tournament": "IEB+ Argentina Open",
-   "round": "Finale",
-   "surface": null,
-   "doubles": true,
-   "p1": {
-    "name": "Ayana Akli / Abigail Rencheli",
-    "rank": null,
-    "last7": 0,
-    "sets7": 0
-   },
-   "p2": {
-    "name": "Nuria Brancaccio / Ipek Oz",
-    "rank": null,
-    "last7": 0,
-    "sets7": 0
-   },
-   "pP1": null,
-   "h2h": [],
-   "analysis": "",
-   "unconfirmed": false,
-   "timeTBD": false
-  },
-  {
    "start": "2026-11-29T17:00:00+01:00",
    "tour": "WTA",
    "tournament": "IEB+ Argentina Open",
@@ -10373,7 +6235,217 @@
    "basis": "Datenbasis: Live-Weltrangliste, Match-Historie inkl. Belag & H2H (mehrere Saisons), Elo-Formmodell mit Gegnerstärke, Matchbelastung der letzten 7 Tage. Nicht in den Zahlen enthalten: Aufschlag-/Return-Detailstatistiken, Tagesform und Verletzungsstatus – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
   },
   {
-   "start": "2026-11-30T06:00:00+01:00",
+   "start": "2026-11-30T10:00:00+01:00",
+   "tour": "WTA",
+   "tournament": "Open Angers Loire Trélazé",
+   "round": "1. Runde",
+   "surface": null,
+   "p1": {
+    "name": "Valentina Ryser",
+    "rank": 242,
+    "form": [],
+    "elo": null,
+    "rankYearAgo": null,
+    "oppElo": null,
+    "onSurface": null,
+    "favSurface": null,
+    "last7": 0,
+    "sets7": 0
+   },
+   "p2": {
+    "name": "Elena Pridankina",
+    "rank": 186,
+    "form": [],
+    "elo": null,
+    "rankYearAgo": null,
+    "oppElo": null,
+    "onSurface": null,
+    "favSurface": null,
+    "last7": 0,
+    "sets7": 0
+   },
+   "pP1": 0.4443,
+   "model": {
+    "n1": 0,
+    "n2": 0,
+    "pRank": 0.4443
+   },
+   "h2h": [],
+   "analysis": "Valentina Ryser (Weltrangliste #242) trifft auf Elena Pridankina (#186). Ein früheres Aufeinandertreffen auf der Tour ist nicht verzeichnet – es ist das erste direkte Duell. Mangels ausreichender Match-Historie stützt sich die Einschätzung auf die Weltrangliste: Elena Pridankina mit 56 % vorn.",
+   "unconfirmed": false,
+   "timeTBD": false,
+   "basis": "Datenbasis: Live-Weltrangliste, Match-Historie inkl. Belag & H2H (mehrere Saisons), Elo-Formmodell mit Gegnerstärke. Nicht in den Zahlen enthalten: Aufschlag-/Return-Detailstatistiken, Tagesform und Verletzungsstatus – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
+  },
+  {
+   "start": "2026-11-30T11:30:00+01:00",
+   "tour": "WTA",
+   "tournament": "Open Angers Loire Trélazé",
+   "round": "1. Runde",
+   "surface": null,
+   "p1": {
+    "name": "Jenny Lim",
+    "rank": 324,
+    "form": [],
+    "elo": null,
+    "rankYearAgo": null,
+    "oppElo": null,
+    "onSurface": null,
+    "favSurface": null,
+    "last7": 0,
+    "sets7": 0
+   },
+   "p2": {
+    "name": "Sarah Iliev",
+    "rank": 620,
+    "form": [],
+    "elo": null,
+    "rankYearAgo": null,
+    "oppElo": null,
+    "onSurface": null,
+    "favSurface": null,
+    "last7": 0,
+    "sets7": 0
+   },
+   "pP1": 0.6345,
+   "model": {
+    "n1": 0,
+    "n2": 0,
+    "pRank": 0.6345
+   },
+   "h2h": [],
+   "analysis": "Jenny Lim (Weltrangliste #324) trifft auf Sarah Iliev (#620). Ein früheres Aufeinandertreffen auf der Tour ist nicht verzeichnet – es ist das erste direkte Duell. Mangels ausreichender Match-Historie stützt sich die Einschätzung auf die Weltrangliste: Jenny Lim mit 63 % vorn.",
+   "unconfirmed": false,
+   "timeTBD": false,
+   "basis": "Datenbasis: Live-Weltrangliste, Match-Historie inkl. Belag & H2H (mehrere Saisons), Elo-Formmodell mit Gegnerstärke. Nicht in den Zahlen enthalten: Aufschlag-/Return-Detailstatistiken, Tagesform und Verletzungsstatus – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
+  },
+  {
+   "start": "2026-11-30T13:00:00+01:00",
+   "tour": "WTA",
+   "tournament": "Open Angers Loire Trélazé",
+   "round": "1. Runde",
+   "surface": null,
+   "p1": {
+    "name": "Zhang Shuai",
+    "rank": 98,
+    "form": [],
+    "elo": null,
+    "rankYearAgo": null,
+    "oppElo": null,
+    "onSurface": null,
+    "favSurface": null,
+    "last7": 0,
+    "sets7": 0
+   },
+   "p2": {
+    "name": "Darya Astakhova",
+    "rank": 179,
+    "form": [],
+    "elo": null,
+    "rankYearAgo": null,
+    "oppElo": null,
+    "onSurface": null,
+    "favSurface": null,
+    "last7": 0,
+    "sets7": 0
+   },
+   "pP1": 0.6253,
+   "model": {
+    "n1": 0,
+    "n2": 0,
+    "pRank": 0.6253
+   },
+   "h2h": [],
+   "analysis": "Zhang Shuai (Weltrangliste #98) trifft auf Darya Astakhova (#179). Ein früheres Aufeinandertreffen auf der Tour ist nicht verzeichnet – es ist das erste direkte Duell. Mangels ausreichender Match-Historie stützt sich die Einschätzung auf die Weltrangliste: Zhang Shuai mit 63 % vorn.",
+   "unconfirmed": false,
+   "timeTBD": false,
+   "basis": "Datenbasis: Live-Weltrangliste, Match-Historie inkl. Belag & H2H (mehrere Saisons), Elo-Formmodell mit Gegnerstärke. Nicht in den Zahlen enthalten: Aufschlag-/Return-Detailstatistiken, Tagesform und Verletzungsstatus – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
+  },
+  {
+   "start": "2026-11-30T14:30:00+01:00",
+   "tour": "WTA",
+   "tournament": "Open Angers Loire Trélazé",
+   "round": "1. Runde",
+   "surface": null,
+   "p1": {
+    "name": "Lisa Pigato",
+    "rank": 117,
+    "form": [],
+    "elo": null,
+    "rankYearAgo": null,
+    "oppElo": null,
+    "onSurface": null,
+    "favSurface": null,
+    "last7": 0,
+    "sets7": 0
+   },
+   "p2": {
+    "name": "Anna-Lena Friedsam",
+    "rank": 252,
+    "form": [],
+    "elo": null,
+    "rankYearAgo": null,
+    "oppElo": null,
+    "onSurface": null,
+    "favSurface": null,
+    "last7": 0,
+    "sets7": 0
+   },
+   "pP1": 0.6575,
+   "model": {
+    "n1": 0,
+    "n2": 0,
+    "pRank": 0.6575
+   },
+   "h2h": [],
+   "analysis": "Lisa Pigato (Weltrangliste #117) trifft auf Anna-Lena Friedsam (#252). Ein früheres Aufeinandertreffen auf der Tour ist nicht verzeichnet – es ist das erste direkte Duell. Mangels ausreichender Match-Historie stützt sich die Einschätzung auf die Weltrangliste: Lisa Pigato mit 66 % vorn.",
+   "unconfirmed": false,
+   "timeTBD": false,
+   "basis": "Datenbasis: Live-Weltrangliste, Match-Historie inkl. Belag & H2H (mehrere Saisons), Elo-Formmodell mit Gegnerstärke. Nicht in den Zahlen enthalten: Aufschlag-/Return-Detailstatistiken, Tagesform und Verletzungsstatus – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
+  },
+  {
+   "start": "2026-11-30T16:00:00+01:00",
+   "tour": "WTA",
+   "tournament": "Open Angers Loire Trélazé",
+   "round": "1. Runde",
+   "surface": null,
+   "p1": {
+    "name": "Jessika Ponchet",
+    "rank": 286,
+    "form": [],
+    "elo": null,
+    "rankYearAgo": null,
+    "oppElo": null,
+    "onSurface": null,
+    "favSurface": null,
+    "last7": 0,
+    "sets7": 0
+   },
+   "p2": {
+    "name": "Darya Khamutsianskaya",
+    "rank": null,
+    "form": [],
+    "elo": null,
+    "rankYearAgo": null,
+    "oppElo": null,
+    "onSurface": null,
+    "favSurface": null,
+    "last7": 0,
+    "sets7": 0
+   },
+   "pP1": 0.4714,
+   "model": {
+    "n1": 0,
+    "n2": 0,
+    "pRank": 0.4714
+   },
+   "h2h": [],
+   "analysis": "Jessika Ponchet (#286) trifft auf Darya Khamutsianskaya, der/die aktuell außerhalb der Top-Platzierungen geführt wird. Ein früheres Aufeinandertreffen auf der Tour ist nicht verzeichnet – es ist das erste direkte Duell. Mangels ausreichender Match-Historie stützt sich die Einschätzung auf die Weltrangliste: Darya Khamutsianskaya mit 53 % vorn.",
+   "unconfirmed": false,
+   "timeTBD": false,
+   "basis": "Datenbasis: Live-Weltrangliste, Match-Historie inkl. Belag & H2H (mehrere Saisons), Elo-Formmodell mit Gegnerstärke. Nicht in den Zahlen enthalten: Aufschlag-/Return-Detailstatistiken, Tagesform und Verletzungsstatus – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
+  },
+  {
+   "start": "2026-11-30T18:30:00+01:00",
    "tour": "WTA",
    "tournament": "Open Angers Loire Trélazé",
    "round": "1. Runde",
@@ -10411,18 +6483,18 @@
    "h2h": [],
    "analysis": "Barbora Palicova (Weltrangliste #196) trifft auf Sonay Kartal (#53). Ein früheres Aufeinandertreffen auf der Tour ist nicht verzeichnet – es ist das erste direkte Duell. Mangels ausreichender Match-Historie stützt sich die Einschätzung auf die Weltrangliste: Sonay Kartal mit 75 % vorn.",
    "unconfirmed": false,
-   "timeTBD": true,
+   "timeTBD": false,
    "basis": "Datenbasis: Live-Weltrangliste, Match-Historie inkl. Belag & H2H (mehrere Saisons), Elo-Formmodell mit Gegnerstärke. Nicht in den Zahlen enthalten: Aufschlag-/Return-Detailstatistiken, Tagesform und Verletzungsstatus – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
   },
   {
-   "start": "2026-11-30T06:00:00+01:00",
+   "start": "2026-11-30T20:00:00+01:00",
    "tour": "WTA",
    "tournament": "Open Angers Loire Trélazé",
    "round": "1. Runde",
    "surface": null,
    "p1": {
-    "name": "Oceane Dodin",
-    "rank": 257,
+    "name": "Teodora Kostovic",
+    "rank": 149,
     "form": [],
     "elo": null,
     "rankYearAgo": null,
@@ -10433,8 +6505,8 @@
     "sets7": 0
    },
    "p2": {
-    "name": "Alice Tubello",
-    "rank": 142,
+    "name": "Manon Leonard",
+    "rank": 335,
     "form": [],
     "elo": null,
     "rankYearAgo": null,
@@ -10444,62 +6516,20 @@
     "last7": 0,
     "sets7": 0
    },
-   "pP1": 0.3765,
+   "pP1": 0.6657,
    "model": {
     "n1": 0,
     "n2": 0,
-    "pRank": 0.3765
+    "pRank": 0.6657
    },
    "h2h": [],
-   "analysis": "Oceane Dodin (Weltrangliste #257) trifft auf Alice Tubello (#142). Ein früheres Aufeinandertreffen auf der Tour ist nicht verzeichnet – es ist das erste direkte Duell. Mangels ausreichender Match-Historie stützt sich die Einschätzung auf die Weltrangliste: Alice Tubello mit 62 % vorn.",
+   "analysis": "Teodora Kostovic (Weltrangliste #149) trifft auf Manon Leonard (#335). Ein früheres Aufeinandertreffen auf der Tour ist nicht verzeichnet – es ist das erste direkte Duell. Mangels ausreichender Match-Historie stützt sich die Einschätzung auf die Weltrangliste: Teodora Kostovic mit 67 % vorn.",
    "unconfirmed": false,
-   "timeTBD": true,
+   "timeTBD": false,
    "basis": "Datenbasis: Live-Weltrangliste, Match-Historie inkl. Belag & H2H (mehrere Saisons), Elo-Formmodell mit Gegnerstärke. Nicht in den Zahlen enthalten: Aufschlag-/Return-Detailstatistiken, Tagesform und Verletzungsstatus – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
   },
   {
-   "start": "2026-11-30T06:00:00+01:00",
-   "tour": "WTA",
-   "tournament": "Open Angers Loire Trélazé",
-   "round": "1. Runde",
-   "surface": null,
-   "p1": {
-    "name": "Mina Hodzic",
-    "rank": 304,
-    "form": [],
-    "elo": null,
-    "rankYearAgo": null,
-    "oppElo": null,
-    "onSurface": null,
-    "favSurface": null,
-    "last7": 0,
-    "sets7": 0
-   },
-   "p2": {
-    "name": "Samira De Stefano",
-    "rank": 209,
-    "form": [],
-    "elo": null,
-    "rankYearAgo": null,
-    "oppElo": null,
-    "onSurface": null,
-    "favSurface": null,
-    "last7": 0,
-    "sets7": 0
-   },
-   "pP1": 0.421,
-   "model": {
-    "n1": 0,
-    "n2": 0,
-    "pRank": 0.421
-   },
-   "h2h": [],
-   "analysis": "Mina Hodzic (Weltrangliste #304) trifft auf Samira De Stefano (#209). Ein früheres Aufeinandertreffen auf der Tour ist nicht verzeichnet – es ist das erste direkte Duell. Mangels ausreichender Match-Historie stützt sich die Einschätzung auf die Weltrangliste: Samira De Stefano mit 58 % vorn.",
-   "unconfirmed": false,
-   "timeTBD": true,
-   "basis": "Datenbasis: Live-Weltrangliste, Match-Historie inkl. Belag & H2H (mehrere Saisons), Elo-Formmodell mit Gegnerstärke. Nicht in den Zahlen enthalten: Aufschlag-/Return-Detailstatistiken, Tagesform und Verletzungsstatus – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
-  },
-  {
-   "start": "2026-11-30T06:00:00+01:00",
+   "start": "2026-12-01T06:00:00+01:00",
    "tour": "WTA",
    "tournament": "Open Angers Loire Trélazé",
    "round": "1. Runde",
@@ -10541,14 +6571,14 @@
    "basis": "Datenbasis: Live-Weltrangliste, Match-Historie inkl. Belag & H2H (mehrere Saisons), Elo-Formmodell mit Gegnerstärke. Nicht in den Zahlen enthalten: Aufschlag-/Return-Detailstatistiken, Tagesform und Verletzungsstatus – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
   },
   {
-   "start": "2026-11-30T06:00:00+01:00",
+   "start": "2026-12-01T06:00:00+01:00",
    "tour": "WTA",
    "tournament": "Open Angers Loire Trélazé",
    "round": "1. Runde",
    "surface": null,
    "p1": {
-    "name": "Jenny Lim",
-    "rank": 324,
+    "name": "Oceane Dodin",
+    "rank": 257,
     "form": [],
     "elo": null,
     "rankYearAgo": null,
@@ -10559,8 +6589,8 @@
     "sets7": 0
    },
    "p2": {
-    "name": "Sarah Iliev",
-    "rank": 620,
+    "name": "Alice Tubello",
+    "rank": 142,
     "form": [],
     "elo": null,
     "rankYearAgo": null,
@@ -10570,27 +6600,27 @@
     "last7": 0,
     "sets7": 0
    },
-   "pP1": 0.6345,
+   "pP1": 0.3765,
    "model": {
     "n1": 0,
     "n2": 0,
-    "pRank": 0.6345
+    "pRank": 0.3765
    },
    "h2h": [],
-   "analysis": "Jenny Lim (Weltrangliste #324) trifft auf Sarah Iliev (#620). Ein früheres Aufeinandertreffen auf der Tour ist nicht verzeichnet – es ist das erste direkte Duell. Mangels ausreichender Match-Historie stützt sich die Einschätzung auf die Weltrangliste: Jenny Lim mit 63 % vorn.",
+   "analysis": "Oceane Dodin (Weltrangliste #257) trifft auf Alice Tubello (#142). Ein früheres Aufeinandertreffen auf der Tour ist nicht verzeichnet – es ist das erste direkte Duell. Mangels ausreichender Match-Historie stützt sich die Einschätzung auf die Weltrangliste: Alice Tubello mit 62 % vorn.",
    "unconfirmed": false,
    "timeTBD": true,
    "basis": "Datenbasis: Live-Weltrangliste, Match-Historie inkl. Belag & H2H (mehrere Saisons), Elo-Formmodell mit Gegnerstärke. Nicht in den Zahlen enthalten: Aufschlag-/Return-Detailstatistiken, Tagesform und Verletzungsstatus – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
   },
   {
-   "start": "2026-11-30T06:00:00+01:00",
+   "start": "2026-12-01T06:00:00+01:00",
    "tour": "WTA",
    "tournament": "Open Angers Loire Trélazé",
    "round": "1. Runde",
    "surface": null,
    "p1": {
-    "name": "Clara Burel",
-    "rank": 151,
+    "name": "Mina Hodzic",
+    "rank": 304,
     "form": [],
     "elo": null,
     "rankYearAgo": null,
@@ -10601,8 +6631,8 @@
     "sets7": 0
    },
    "p2": {
-    "name": "Clervie Ngounoue",
-    "rank": 589,
+    "name": "Samira De Stefano",
+    "rank": 209,
     "form": [],
     "elo": null,
     "rankYearAgo": null,
@@ -10612,230 +6642,20 @@
     "last7": 0,
     "sets7": 0
    },
-   "pP1": 0.7608,
+   "pP1": 0.421,
    "model": {
     "n1": 0,
     "n2": 0,
-    "pRank": 0.7608
+    "pRank": 0.421
    },
    "h2h": [],
-   "analysis": "Clara Burel (Weltrangliste #151) trifft auf Clervie Ngounoue (#589). Ein früheres Aufeinandertreffen auf der Tour ist nicht verzeichnet – es ist das erste direkte Duell. Mangels ausreichender Match-Historie stützt sich die Einschätzung auf die Weltrangliste: Clara Burel mit 76 % vorn.",
+   "analysis": "Mina Hodzic (Weltrangliste #304) trifft auf Samira De Stefano (#209). Ein früheres Aufeinandertreffen auf der Tour ist nicht verzeichnet – es ist das erste direkte Duell. Mangels ausreichender Match-Historie stützt sich die Einschätzung auf die Weltrangliste: Samira De Stefano mit 58 % vorn.",
    "unconfirmed": false,
    "timeTBD": true,
    "basis": "Datenbasis: Live-Weltrangliste, Match-Historie inkl. Belag & H2H (mehrere Saisons), Elo-Formmodell mit Gegnerstärke. Nicht in den Zahlen enthalten: Aufschlag-/Return-Detailstatistiken, Tagesform und Verletzungsstatus – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
   },
   {
-   "start": "2026-11-30T06:00:00+01:00",
-   "tour": "WTA",
-   "tournament": "Open Angers Loire Trélazé",
-   "round": "1. Runde",
-   "surface": null,
-   "p1": {
-    "name": "Zhang Shuai",
-    "rank": 98,
-    "form": [],
-    "elo": null,
-    "rankYearAgo": null,
-    "oppElo": null,
-    "onSurface": null,
-    "favSurface": null,
-    "last7": 0,
-    "sets7": 0
-   },
-   "p2": {
-    "name": "Darya Astakhova",
-    "rank": 179,
-    "form": [],
-    "elo": null,
-    "rankYearAgo": null,
-    "oppElo": null,
-    "onSurface": null,
-    "favSurface": null,
-    "last7": 0,
-    "sets7": 0
-   },
-   "pP1": 0.6253,
-   "model": {
-    "n1": 0,
-    "n2": 0,
-    "pRank": 0.6253
-   },
-   "h2h": [],
-   "analysis": "Zhang Shuai (Weltrangliste #98) trifft auf Darya Astakhova (#179). Ein früheres Aufeinandertreffen auf der Tour ist nicht verzeichnet – es ist das erste direkte Duell. Mangels ausreichender Match-Historie stützt sich die Einschätzung auf die Weltrangliste: Zhang Shuai mit 63 % vorn.",
-   "unconfirmed": false,
-   "timeTBD": true,
-   "basis": "Datenbasis: Live-Weltrangliste, Match-Historie inkl. Belag & H2H (mehrere Saisons), Elo-Formmodell mit Gegnerstärke. Nicht in den Zahlen enthalten: Aufschlag-/Return-Detailstatistiken, Tagesform und Verletzungsstatus – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
-  },
-  {
-   "start": "2026-11-30T06:00:00+01:00",
-   "tour": "WTA",
-   "tournament": "Open Angers Loire Trélazé",
-   "round": "1. Runde",
-   "surface": null,
-   "p1": {
-    "name": "Mariam Bolkvadze",
-    "rank": 293,
-    "form": [],
-    "elo": null,
-    "rankYearAgo": null,
-    "oppElo": null,
-    "onSurface": null,
-    "favSurface": null,
-    "last7": 0,
-    "sets7": 0
-   },
-   "p2": {
-    "name": "Veronika Podrez",
-    "rank": 120,
-    "form": [],
-    "elo": null,
-    "rankYearAgo": null,
-    "oppElo": null,
-    "onSurface": null,
-    "favSurface": null,
-    "last7": 0,
-    "sets7": 0
-   },
-   "pP1": 0.3189,
-   "model": {
-    "n1": 0,
-    "n2": 0,
-    "pRank": 0.3189
-   },
-   "h2h": [],
-   "analysis": "Mariam Bolkvadze (Weltrangliste #293) trifft auf Veronika Podrez (#120). Ein früheres Aufeinandertreffen auf der Tour ist nicht verzeichnet – es ist das erste direkte Duell. Mangels ausreichender Match-Historie stützt sich die Einschätzung auf die Weltrangliste: Veronika Podrez mit 68 % vorn.",
-   "unconfirmed": false,
-   "timeTBD": true,
-   "basis": "Datenbasis: Live-Weltrangliste, Match-Historie inkl. Belag & H2H (mehrere Saisons), Elo-Formmodell mit Gegnerstärke. Nicht in den Zahlen enthalten: Aufschlag-/Return-Detailstatistiken, Tagesform und Verletzungsstatus – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
-  },
-  {
-   "start": "2026-11-30T06:00:00+01:00",
-   "tour": "WTA",
-   "tournament": "Open Angers Loire Trélazé",
-   "round": "1. Runde",
-   "surface": null,
-   "p1": {
-    "name": "Weronika Falkowska",
-    "rank": 256,
-    "form": [],
-    "elo": null,
-    "rankYearAgo": null,
-    "oppElo": null,
-    "onSurface": null,
-    "favSurface": null,
-    "last7": 0,
-    "sets7": 0
-   },
-   "p2": {
-    "name": "Rositsa Dencheva",
-    "rank": 201,
-    "form": [],
-    "elo": null,
-    "rankYearAgo": null,
-    "oppElo": null,
-    "onSurface": null,
-    "favSurface": null,
-    "last7": 0,
-    "sets7": 0
-   },
-   "pP1": 0.4488,
-   "model": {
-    "n1": 0,
-    "n2": 0,
-    "pRank": 0.4488
-   },
-   "h2h": [],
-   "analysis": "Weronika Falkowska (Weltrangliste #256) trifft auf Rositsa Dencheva (#201). Ein früheres Aufeinandertreffen auf der Tour ist nicht verzeichnet – es ist das erste direkte Duell. Mangels ausreichender Match-Historie stützt sich die Einschätzung auf die Weltrangliste: Rositsa Dencheva mit 55 % vorn.",
-   "unconfirmed": false,
-   "timeTBD": true,
-   "basis": "Datenbasis: Live-Weltrangliste, Match-Historie inkl. Belag & H2H (mehrere Saisons), Elo-Formmodell mit Gegnerstärke. Nicht in den Zahlen enthalten: Aufschlag-/Return-Detailstatistiken, Tagesform und Verletzungsstatus – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
-  },
-  {
-   "start": "2026-11-30T06:00:00+01:00",
-   "tour": "WTA",
-   "tournament": "Open Angers Loire Trélazé",
-   "round": "1. Runde",
-   "surface": null,
-   "p1": {
-    "name": "Jessika Ponchet",
-    "rank": 286,
-    "form": [],
-    "elo": null,
-    "rankYearAgo": null,
-    "oppElo": null,
-    "onSurface": null,
-    "favSurface": null,
-    "last7": 0,
-    "sets7": 0
-   },
-   "p2": {
-    "name": "Darya Khamutsianskaya",
-    "rank": null,
-    "form": [],
-    "elo": null,
-    "rankYearAgo": null,
-    "oppElo": null,
-    "onSurface": null,
-    "favSurface": null,
-    "last7": 0,
-    "sets7": 0
-   },
-   "pP1": 0.4714,
-   "model": {
-    "n1": 0,
-    "n2": 0,
-    "pRank": 0.4714
-   },
-   "h2h": [],
-   "analysis": "Jessika Ponchet (#286) trifft auf Darya Khamutsianskaya, der/die aktuell außerhalb der Top-Platzierungen geführt wird. Ein früheres Aufeinandertreffen auf der Tour ist nicht verzeichnet – es ist das erste direkte Duell. Mangels ausreichender Match-Historie stützt sich die Einschätzung auf die Weltrangliste: Darya Khamutsianskaya mit 53 % vorn.",
-   "unconfirmed": false,
-   "timeTBD": true,
-   "basis": "Datenbasis: Live-Weltrangliste, Match-Historie inkl. Belag & H2H (mehrere Saisons), Elo-Formmodell mit Gegnerstärke. Nicht in den Zahlen enthalten: Aufschlag-/Return-Detailstatistiken, Tagesform und Verletzungsstatus – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
-  },
-  {
-   "start": "2026-11-30T06:00:00+01:00",
-   "tour": "WTA",
-   "tournament": "Open Angers Loire Trélazé",
-   "round": "1. Runde",
-   "surface": null,
-   "p1": {
-    "name": "Teodora Kostovic",
-    "rank": 149,
-    "form": [],
-    "elo": null,
-    "rankYearAgo": null,
-    "oppElo": null,
-    "onSurface": null,
-    "favSurface": null,
-    "last7": 0,
-    "sets7": 0
-   },
-   "p2": {
-    "name": "Manon Leonard",
-    "rank": 335,
-    "form": [],
-    "elo": null,
-    "rankYearAgo": null,
-    "oppElo": null,
-    "onSurface": null,
-    "favSurface": null,
-    "last7": 0,
-    "sets7": 0
-   },
-   "pP1": 0.6657,
-   "model": {
-    "n1": 0,
-    "n2": 0,
-    "pRank": 0.6657
-   },
-   "h2h": [],
-   "analysis": "Teodora Kostovic (Weltrangliste #149) trifft auf Manon Leonard (#335). Ein früheres Aufeinandertreffen auf der Tour ist nicht verzeichnet – es ist das erste direkte Duell. Mangels ausreichender Match-Historie stützt sich die Einschätzung auf die Weltrangliste: Teodora Kostovic mit 67 % vorn.",
-   "unconfirmed": false,
-   "timeTBD": true,
-   "basis": "Datenbasis: Live-Weltrangliste, Match-Historie inkl. Belag & H2H (mehrere Saisons), Elo-Formmodell mit Gegnerstärke. Nicht in den Zahlen enthalten: Aufschlag-/Return-Detailstatistiken, Tagesform und Verletzungsstatus – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
-  },
-  {
-   "start": "2026-11-30T06:00:00+01:00",
+   "start": "2026-12-01T06:00:00+01:00",
    "tour": "WTA",
    "tournament": "Open Angers Loire Trélazé",
    "round": "1. Runde",
@@ -10877,7 +6697,91 @@
    "basis": "Datenbasis: Live-Weltrangliste, Match-Historie inkl. Belag & H2H (mehrere Saisons), Elo-Formmodell mit Gegnerstärke. Nicht in den Zahlen enthalten: Aufschlag-/Return-Detailstatistiken, Tagesform und Verletzungsstatus – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
   },
   {
-   "start": "2026-11-30T06:00:00+01:00",
+   "start": "2026-12-01T06:00:00+01:00",
+   "tour": "WTA",
+   "tournament": "Open Angers Loire Trélazé",
+   "round": "1. Runde",
+   "surface": null,
+   "p1": {
+    "name": "Clara Burel",
+    "rank": 151,
+    "form": [],
+    "elo": null,
+    "rankYearAgo": null,
+    "oppElo": null,
+    "onSurface": null,
+    "favSurface": null,
+    "last7": 0,
+    "sets7": 0
+   },
+   "p2": {
+    "name": "Clervie Ngounoue",
+    "rank": 589,
+    "form": [],
+    "elo": null,
+    "rankYearAgo": null,
+    "oppElo": null,
+    "onSurface": null,
+    "favSurface": null,
+    "last7": 0,
+    "sets7": 0
+   },
+   "pP1": 0.7608,
+   "model": {
+    "n1": 0,
+    "n2": 0,
+    "pRank": 0.7608
+   },
+   "h2h": [],
+   "analysis": "Clara Burel (Weltrangliste #151) trifft auf Clervie Ngounoue (#589). Ein früheres Aufeinandertreffen auf der Tour ist nicht verzeichnet – es ist das erste direkte Duell. Mangels ausreichender Match-Historie stützt sich die Einschätzung auf die Weltrangliste: Clara Burel mit 76 % vorn.",
+   "unconfirmed": false,
+   "timeTBD": true,
+   "basis": "Datenbasis: Live-Weltrangliste, Match-Historie inkl. Belag & H2H (mehrere Saisons), Elo-Formmodell mit Gegnerstärke. Nicht in den Zahlen enthalten: Aufschlag-/Return-Detailstatistiken, Tagesform und Verletzungsstatus – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
+  },
+  {
+   "start": "2026-12-01T06:00:00+01:00",
+   "tour": "WTA",
+   "tournament": "Open Angers Loire Trélazé",
+   "round": "1. Runde",
+   "surface": null,
+   "p1": {
+    "name": "Mariam Bolkvadze",
+    "rank": 293,
+    "form": [],
+    "elo": null,
+    "rankYearAgo": null,
+    "oppElo": null,
+    "onSurface": null,
+    "favSurface": null,
+    "last7": 0,
+    "sets7": 0
+   },
+   "p2": {
+    "name": "Veronika Podrez",
+    "rank": 120,
+    "form": [],
+    "elo": null,
+    "rankYearAgo": null,
+    "oppElo": null,
+    "onSurface": null,
+    "favSurface": null,
+    "last7": 0,
+    "sets7": 0
+   },
+   "pP1": 0.3189,
+   "model": {
+    "n1": 0,
+    "n2": 0,
+    "pRank": 0.3189
+   },
+   "h2h": [],
+   "analysis": "Mariam Bolkvadze (Weltrangliste #293) trifft auf Veronika Podrez (#120). Ein früheres Aufeinandertreffen auf der Tour ist nicht verzeichnet – es ist das erste direkte Duell. Mangels ausreichender Match-Historie stützt sich die Einschätzung auf die Weltrangliste: Veronika Podrez mit 68 % vorn.",
+   "unconfirmed": false,
+   "timeTBD": true,
+   "basis": "Datenbasis: Live-Weltrangliste, Match-Historie inkl. Belag & H2H (mehrere Saisons), Elo-Formmodell mit Gegnerstärke. Nicht in den Zahlen enthalten: Aufschlag-/Return-Detailstatistiken, Tagesform und Verletzungsstatus – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
+  },
+  {
+   "start": "2026-12-01T06:00:00+01:00",
    "tour": "WTA",
    "tournament": "Open Angers Loire Trélazé",
    "round": "1. Runde",
@@ -10919,49 +6823,7 @@
    "basis": "Datenbasis: Live-Weltrangliste, Match-Historie inkl. Belag & H2H (mehrere Saisons), Elo-Formmodell mit Gegnerstärke. Nicht in den Zahlen enthalten: Aufschlag-/Return-Detailstatistiken, Tagesform und Verletzungsstatus – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
   },
   {
-   "start": "2026-11-30T06:00:00+01:00",
-   "tour": "WTA",
-   "tournament": "Open Angers Loire Trélazé",
-   "round": "1. Runde",
-   "surface": null,
-   "p1": {
-    "name": "Lisa Pigato",
-    "rank": 117,
-    "form": [],
-    "elo": null,
-    "rankYearAgo": null,
-    "oppElo": null,
-    "onSurface": null,
-    "favSurface": null,
-    "last7": 0,
-    "sets7": 0
-   },
-   "p2": {
-    "name": "Anna-Lena Friedsam",
-    "rank": 252,
-    "form": [],
-    "elo": null,
-    "rankYearAgo": null,
-    "oppElo": null,
-    "onSurface": null,
-    "favSurface": null,
-    "last7": 0,
-    "sets7": 0
-   },
-   "pP1": 0.6575,
-   "model": {
-    "n1": 0,
-    "n2": 0,
-    "pRank": 0.6575
-   },
-   "h2h": [],
-   "analysis": "Lisa Pigato (Weltrangliste #117) trifft auf Anna-Lena Friedsam (#252). Ein früheres Aufeinandertreffen auf der Tour ist nicht verzeichnet – es ist das erste direkte Duell. Mangels ausreichender Match-Historie stützt sich die Einschätzung auf die Weltrangliste: Lisa Pigato mit 66 % vorn.",
-   "unconfirmed": false,
-   "timeTBD": true,
-   "basis": "Datenbasis: Live-Weltrangliste, Match-Historie inkl. Belag & H2H (mehrere Saisons), Elo-Formmodell mit Gegnerstärke. Nicht in den Zahlen enthalten: Aufschlag-/Return-Detailstatistiken, Tagesform und Verletzungsstatus – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
-  },
-  {
-   "start": "2026-11-30T06:00:00+01:00",
+   "start": "2026-12-01T06:00:00+01:00",
    "tour": "WTA",
    "tournament": "Open Angers Loire Trélazé",
    "round": "1. Runde",
@@ -11003,14 +6865,14 @@
    "basis": "Datenbasis: Live-Weltrangliste, Match-Historie inkl. Belag & H2H (mehrere Saisons), Elo-Formmodell mit Gegnerstärke. Nicht in den Zahlen enthalten: Aufschlag-/Return-Detailstatistiken, Tagesform und Verletzungsstatus – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
   },
   {
-   "start": "2026-11-30T06:00:00+01:00",
+   "start": "2026-12-01T06:00:00+01:00",
    "tour": "WTA",
    "tournament": "Open Angers Loire Trélazé",
    "round": "1. Runde",
    "surface": null,
    "p1": {
-    "name": "Valentina Ryser",
-    "rank": 242,
+    "name": "Weronika Falkowska",
+    "rank": 256,
     "form": [],
     "elo": null,
     "rankYearAgo": null,
@@ -11021,8 +6883,8 @@
     "sets7": 0
    },
    "p2": {
-    "name": "Elena Pridankina",
-    "rank": 186,
+    "name": "Rositsa Dencheva",
+    "rank": 201,
     "form": [],
     "elo": null,
     "rankYearAgo": null,
@@ -11032,14 +6894,14 @@
     "last7": 0,
     "sets7": 0
    },
-   "pP1": 0.4443,
+   "pP1": 0.4488,
    "model": {
     "n1": 0,
     "n2": 0,
-    "pRank": 0.4443
+    "pRank": 0.4488
    },
    "h2h": [],
-   "analysis": "Valentina Ryser (Weltrangliste #242) trifft auf Elena Pridankina (#186). Ein früheres Aufeinandertreffen auf der Tour ist nicht verzeichnet – es ist das erste direkte Duell. Mangels ausreichender Match-Historie stützt sich die Einschätzung auf die Weltrangliste: Elena Pridankina mit 56 % vorn.",
+   "analysis": "Weronika Falkowska (Weltrangliste #256) trifft auf Rositsa Dencheva (#201). Ein früheres Aufeinandertreffen auf der Tour ist nicht verzeichnet – es ist das erste direkte Duell. Mangels ausreichender Match-Historie stützt sich die Einschätzung auf die Weltrangliste: Rositsa Dencheva mit 55 % vorn.",
    "unconfirmed": false,
    "timeTBD": true,
    "basis": "Datenbasis: Live-Weltrangliste, Match-Historie inkl. Belag & H2H (mehrere Saisons), Elo-Formmodell mit Gegnerstärke. Nicht in den Zahlen enthalten: Aufschlag-/Return-Detailstatistiken, Tagesform und Verletzungsstatus – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
@@ -11064,14 +6926,14 @@
  "tennisFinished": [],
  "stats": {
   "overall": {
-   "n": 4937,
-   "correct": 2952,
-   "pct": 0.5979
+   "n": 4940,
+   "correct": 2953,
+   "pct": 0.5978
   },
   "football": {
-   "n": 1414,
-   "correct": 726,
-   "pct": 0.5134
+   "n": 1417,
+   "correct": 727,
+   "pct": 0.5131
   },
   "tennis": {
    "n": 3523,
@@ -11079,17 +6941,50 @@
    "pct": 0.6318
   },
   "exact": {
-   "n": 1414,
+   "n": 1417,
    "correct": 156
   },
-  "open": 329,
+  "open": 335,
   "value": {
-   "n": 207,
-   "correct": 83,
-   "units": -2.71,
+   "n": 209,
+   "correct": 84,
+   "units": -3.09,
    "avgOdds": 2.72
   },
   "recent": [
+   {
+    "date": "2026-11-29",
+    "comp": "2. Bundesliga",
+    "label": "1. FC Magdeburg – Energie Cottbus",
+    "tipName": "1. FC Magdeburg",
+    "tip": "1",
+    "prob": 0.7372,
+    "result": "2:1",
+    "correct": true,
+    "sport": "fb"
+   },
+   {
+    "date": "2026-11-29",
+    "comp": "2. Bundesliga",
+    "label": "Eintracht Braunschweig – VfL Wolfsburg",
+    "tipName": "VfL Wolfsburg",
+    "tip": "2",
+    "prob": 0.571,
+    "result": "1:1",
+    "correct": false,
+    "sport": "fb"
+   },
+   {
+    "date": "2026-11-29",
+    "comp": "2. Bundesliga",
+    "label": "SpVgg Greuther Fürth – DSC Arminia Bielefeld",
+    "tipName": "DSC Arminia Bielefeld",
+    "tip": "2",
+    "prob": 0.3985,
+    "result": "0:0",
+    "correct": false,
+    "sport": "fb"
+   },
    {
     "date": "2026-11-28",
     "comp": "1. Bundesliga",
@@ -11329,39 +7224,6 @@
     "tip": "P1",
     "prob": 0.5615,
     "result": "Sieger: P1",
-    "correct": true,
-    "sport": "tn"
-   },
-   {
-    "date": "2026-11-27",
-    "comp": "WTA · IEB+ Argentina Open",
-    "label": "Julia Riera – Alicia Herrero Linana",
-    "tipName": "Julia Riera",
-    "tip": "P1",
-    "prob": 0.6036,
-    "result": "Sieger: P1",
-    "correct": true,
-    "sport": "tn"
-   },
-   {
-    "date": "2026-11-27",
-    "comp": "WTA · IEB+ Argentina Open",
-    "label": "Laura Samson – Varvara Lepchenko",
-    "tipName": "Laura Samson",
-    "tip": "P1",
-    "prob": 0.6414,
-    "result": "Sieger: P2",
-    "correct": false,
-    "sport": "tn"
-   },
-   {
-    "date": "2026-11-27",
-    "comp": "WTA · IEB+ Argentina Open",
-    "label": "Maria Lourdes Carle – Guiomar Maristany Zuleta De Reales",
-    "tipName": "Guiomar Maristany Zuleta De Reales",
-    "tip": "P2",
-    "prob": 0.6077,
-    "result": "Sieger: P2",
     "correct": true,
     "sport": "tn"
    }

@@ -118063,7 +118063,7 @@
    "awayKey": "fc augsburg",
    "tip": "1",
    "tipName": "TSG Hoffenheim",
-   "prob": 0.5835,
+   "prob": 0.5834,
    "tipScore": "2:1",
    "pOver25": 0.732,
    "status": "open",
@@ -118081,9 +118081,9 @@
    "awayKey": "bayer 04 leverkusen",
    "tip": "1",
    "tipName": "Borussia Dortmund",
-   "prob": 0.6197,
+   "prob": 0.6198,
    "tipScore": "2:0",
-   "pOver25": 0.583,
+   "pOver25": 0.5831,
    "status": "open",
    "result": null,
    "correct": null,
@@ -118091,8 +118091,8 @@
    "value": {
     "pick": "1",
     "odds": 2.14,
-    "edge": 0.1644,
-    "modelP": 0.6197,
+    "edge": 0.1645,
+    "modelP": 0.6198,
     "won": null
    }
   },
@@ -118109,16 +118109,16 @@
    "prob": 0.7372,
    "tipScore": "3:1",
    "pOver25": 0.7893,
-   "status": "open",
-   "result": null,
-   "correct": null,
-   "exact": null,
+   "status": "correct",
+   "result": "2:1",
+   "correct": true,
+   "exact": false,
    "value": {
     "pick": "1",
     "odds": 1.62,
     "edge": 0.1586,
     "modelP": 0.7372,
-    "won": null
+    "won": true
    }
   },
   "fb|bl2|2026-11-29|eintracht braunschweig|vfl wolfsburg": {
@@ -118134,10 +118134,10 @@
    "prob": 0.571,
    "tipScore": "1:2",
    "pOver25": 0.6663,
-   "status": "open",
-   "result": null,
-   "correct": null,
-   "exact": null
+   "status": "wrong",
+   "result": "1:1",
+   "correct": false,
+   "exact": false
   },
   "fb|bl2|2026-11-29|spvgg greuther furth|dsc arminia bielefeld": {
    "sport": "fb",
@@ -118152,16 +118152,16 @@
    "prob": 0.3985,
    "tipScore": "1:1",
    "pOver25": 0.6158,
-   "status": "open",
-   "result": null,
-   "correct": null,
-   "exact": null,
+   "status": "wrong",
+   "result": "0:0",
+   "correct": false,
+   "exact": false,
    "value": {
     "pick": "1",
     "odds": 3.15,
     "edge": 0.0699,
     "modelP": 0.3665,
-    "won": null
+    "won": false
    }
   },
   "fb|bl3|2026-11-29|viktoria koln|fortuna koln": {
@@ -118192,7 +118192,7 @@
    "awayKey": "sv meppen",
    "tip": "1",
    "tipName": "SV Wehen Wiesbaden",
-   "prob": 0.5018,
+   "prob": 0.5016,
    "tipScore": "1:1",
    "pOver25": 0.4967,
    "status": "open",
@@ -118210,7 +118210,7 @@
    "awayKey": "jahn regensburg",
    "tip": "1",
    "tipName": "FC Ingolstadt 04",
-   "prob": 0.4465,
+   "prob": 0.4464,
    "tipScore": "1:1",
    "pOver25": 0.6015,
    "status": "open",
@@ -119128,7 +119128,7 @@
    "value": {
     "pick": "1",
     "odds": 2.75,
-    "edge": 0.128,
+    "edge": 0.1253,
     "modelP": 0.4581,
     "won": null
    }
@@ -119975,6 +119975,132 @@
    "result": null,
    "correct": null,
    "exact": null
+  },
+  "tn|wta|2026-12-01|martynov d|zavatska k": {
+   "sport": "tn",
+   "comp": "WTA · Open Angers Loire Trélazé",
+   "date": "2026-12-01",
+   "label": "Diana Martynov – Katarina Zavatska",
+   "p1Key": "martynov d",
+   "p2Key": "zavatska k",
+   "tip": "P2",
+   "tipName": "Katarina Zavatska",
+   "prob": 0.5936,
+   "status": "open",
+   "result": null,
+   "correct": null
+  },
+  "tn|wta|2026-12-01|dodin o|tubello a": {
+   "sport": "tn",
+   "comp": "WTA · Open Angers Loire Trélazé",
+   "date": "2026-12-01",
+   "label": "Oceane Dodin – Alice Tubello",
+   "p1Key": "dodin o",
+   "p2Key": "tubello a",
+   "tip": "P2",
+   "tipName": "Alice Tubello",
+   "prob": 0.6235,
+   "status": "open",
+   "result": null,
+   "correct": null
+  },
+  "tn|wta|2026-12-01|de stefano s|hodzic m": {
+   "sport": "tn",
+   "comp": "WTA · Open Angers Loire Trélazé",
+   "date": "2026-12-01",
+   "label": "Mina Hodzic – Samira De Stefano",
+   "p1Key": "hodzic m",
+   "p2Key": "de stefano s",
+   "tip": "P2",
+   "tipName": "Samira De Stefano",
+   "prob": 0.579,
+   "status": "open",
+   "result": null,
+   "correct": null
+  },
+  "tn|wta|2026-12-01|encheva l|minnen g": {
+   "sport": "tn",
+   "comp": "WTA · Open Angers Loire Trélazé",
+   "date": "2026-12-01",
+   "label": "Greet Minnen – Lidia Encheva",
+   "p1Key": "minnen g",
+   "p2Key": "encheva l",
+   "tip": "P1",
+   "tipName": "Greet Minnen",
+   "prob": 0.5827,
+   "status": "open",
+   "result": null,
+   "correct": null
+  },
+  "tn|wta|2026-12-01|burel c|ngounoue c": {
+   "sport": "tn",
+   "comp": "WTA · Open Angers Loire Trélazé",
+   "date": "2026-12-01",
+   "label": "Clara Burel – Clervie Ngounoue",
+   "p1Key": "burel c",
+   "p2Key": "ngounoue c",
+   "tip": "P1",
+   "tipName": "Clara Burel",
+   "prob": 0.7608,
+   "status": "open",
+   "result": null,
+   "correct": null
+  },
+  "tn|wta|2026-12-01|bolkvadze m|podrez v": {
+   "sport": "tn",
+   "comp": "WTA · Open Angers Loire Trélazé",
+   "date": "2026-12-01",
+   "label": "Mariam Bolkvadze – Veronika Podrez",
+   "p1Key": "bolkvadze m",
+   "p2Key": "podrez v",
+   "tip": "P2",
+   "tipName": "Veronika Podrez",
+   "prob": 0.6811,
+   "status": "open",
+   "result": null,
+   "correct": null
+  },
+  "tn|wta|2026-12-01|boulard l|jacquemot e": {
+   "sport": "tn",
+   "comp": "WTA · Open Angers Loire Trélazé",
+   "date": "2026-12-01",
+   "label": "Liv Boulard – Elsa Jacquemot",
+   "p1Key": "boulard l",
+   "p2Key": "jacquemot e",
+   "tip": "P2",
+   "tipName": "Elsa Jacquemot",
+   "prob": 0.8099,
+   "status": "open",
+   "result": null,
+   "correct": null
+  },
+  "tn|wta|2026-12-01|falei a|soulie a": {
+   "sport": "tn",
+   "comp": "WTA · Open Angers Loire Trélazé",
+   "date": "2026-12-01",
+   "label": "Alice Soulie – Aliona Falei",
+   "p1Key": "soulie a",
+   "p2Key": "falei a",
+   "tip": "P2",
+   "tipName": "Aliona Falei",
+   "prob": 0.5483,
+   "status": "open",
+   "result": null,
+   "correct": null
+  },
+  "tn|wta|2026-12-01|dencheva r|falkowska w": {
+   "sport": "tn",
+   "comp": "WTA · Open Angers Loire Trélazé",
+   "date": "2026-12-01",
+   "label": "Weronika Falkowska – Rositsa Dencheva",
+   "p1Key": "falkowska w",
+   "p2Key": "dencheva r",
+   "tip": "P2",
+   "tipName": "Rositsa Dencheva",
+   "prob": 0.5512,
+   "status": "open",
+   "result": null,
+   "correct": null
   }
  }
 }
