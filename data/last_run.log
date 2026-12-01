@@ -59,8 +59,8 @@
 <!--[if IE 8]>    <html class="no-js ie8 oldie" lang="en-US"> <![endif]-->
 <!--[if gt IE 8]><!--> <html class="no-js" lang="en-US"> <!
 total 8
-drwxr-xr-x  2 runner runner 4096 Dec  1 07:49 .
-drwxrwxrwt 13 root   root   4096 Dec  1 07:49 ..
+drwxr-xr-x  2 runner runner 4096 Dec  1 09:13 .
+drwxrwxrwt 13 root   root   4096 Dec  1 09:13 ..
   WARN: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/scoreboard?dates=20250701-20250928&limit=1000 nicht erreichbar (HTTP Error 400: Bad Request)
   WARN: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/scoreboard?dates=20250929-20251227&limit=1000 nicht erreichbar (HTTP Error 400: Bad Request)
   WARN: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/scoreboard?dates=20251228-20260327&limit=1000 nicht erreichbar (HTTP Error 400: Bad Request)
@@ -194,7 +194,7 @@ drwxrwxrwt 13 root   root   4096 Dec  1 07:49 ..
   WARN: https://www.tennis-data.co.uk/2025w/2025.xlsx nicht erreichbar (binaer)
   WARN: https://www.tennis-data.co.uk/2026w/2026.xlsx nicht erreichbar (binaer)
   WARN premium: https://tennis-api-atp-wta-itf.p.rapidapi.com/tennis/v2/atp/fixtures/2026-12-01 -> HTTP 403: {"message":"You are not subscribed to this API."}
-  WARN premium: https://tennis-api-atp-wta-itf.p.rapidapi.com/tennis/v2/wta/fixtures/2026-12-01 -> HTTP 403: {"message":"You are not subscribed to this API."}
+  WARN premium: https://tennis-api-atp-wta-itf.p.rapidapi.com/tennis/v2/wta/fixtures/2026-12-01 -> HTTP 429: {"message":"Too many requests"}
 fixtures.csv: 175 Spiele mit Quoten
 == WM ==
   0 Ergebnisse geladen
@@ -251,10 +251,10 @@ fixtures.csv: 175 Spiele mit Quoten
   0 Ergebnisse geladen
   0 Spiele in den naechsten 3 Tagen
 == Primeira Liga (Portugal) ==
-  411 Ergebnisse geladen
+  413 Ergebnisse geladen
   0 Spiele in den naechsten 3 Tagen
 == Süper Lig (Türkei) ==
-  421 Ergebnisse geladen
+  423 Ergebnisse geladen
   0 Spiele in den naechsten 3 Tagen
 == Bundesliga (Österreich) ==
   0 Ergebnisse geladen
@@ -287,7 +287,7 @@ fixtures.csv: 175 Spiele mit Quoten
 == Premier Division (Irland) ==
   0 Ergebnisse geladen
   0 Spiele in den naechsten 3 Tagen
-  Kicker-News: 35 Schlagzeilen geladen
+  Kicker-News: 36 Schlagzeilen geladen
 == Tennis ==
   Rankings: ATP 150, WTA 150
   Tiefe Rankings (MatchStat): ATP 0, WTA 0
@@ -295,8 +295,8 @@ fixtures.csv: 175 Spiele mit Quoten
   Elo ATP: 0 Spieler bewertet
   Elo WTA: 0 Spieler bewertet
   Tennis-Quoten zugeordnet: 0
-  24 Tennis-Matches in den naechsten 3 Tagen
+  23 Tennis-Matches in den naechsten 3 Tagen
   0 Tennis-Matches heute bereits beendet
-  Tipp-Log: 7312 Eintraege, 5002 ausgewertet, 2986 richtig
+  Tipp-Log: 7312 Eintraege, 5003 ausgewertet, 2986 richtig
   Premium-Abrufe: Tennis 10, Fussball 157 (Tennis AKTIV, Fussball AKTIV)
 OK -> /home/runner/work/blsports.github.io/blsports.github.io/scripts/../data/data.json

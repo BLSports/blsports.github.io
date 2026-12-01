@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T08:49:28.952948+01:00",
+ "generatedAt": "2026-12-01T10:13:14.273934+01:00",
  "windowDays": 3,
  "days": [
   "2026-12-01",
@@ -4248,7 +4248,7 @@
    "espn": "swe.1",
    "matches": [
     {
-     "kickoff": "2026-12-03T14:00:00+01:00",
+     "kickoff": "2026-12-03T19:00:00+01:00",
      "home": "Varbergs BoIS FC",
      "away": "Orgryte IS",
      "homeIcon": null,
@@ -4393,44 +4393,6 @@
   }
  ],
  "tennis": [
-  {
-   "start": "2026-12-01T10:00:00+01:00",
-   "tour": "WTA",
-   "tournament": "Open Angers Loire Trélazé",
-   "round": "1. Runde",
-   "surface": null,
-   "p1": {
-    "name": "Mina Hodzic",
-    "rank": null,
-    "form": [],
-    "elo": null,
-    "rankYearAgo": null,
-    "oppElo": null,
-    "onSurface": null,
-    "favSurface": null,
-    "last7": 0,
-    "sets7": 0
-   },
-   "p2": {
-    "name": "Samira De Stefano",
-    "rank": null,
-    "form": [],
-    "elo": null,
-    "rankYearAgo": null,
-    "oppElo": null,
-    "onSurface": null,
-    "favSurface": null,
-    "last7": 0,
-    "sets7": 0
-   },
-   "pP1": null,
-   "model": {},
-   "h2h": [],
-   "analysis": "Mina Hodzic trifft auf Samira De Stefano; für beide liegt kein aktuelles Top-Ranking vor. Ein früheres Aufeinandertreffen auf der Tour ist nicht verzeichnet – es ist das erste direkte Duell.",
-   "unconfirmed": false,
-   "timeTBD": false,
-   "basis": "Datenbasis: Live-Weltrangliste, Match-Historie inkl. Belag & H2H (mehrere Saisons), Elo-Formmodell mit Gegnerstärke. Nicht in den Zahlen enthalten: Aufschlag-/Return-Detailstatistiken, Tagesform und Verletzungsstatus – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
-  },
   {
    "start": "2026-12-01T11:30:00+01:00",
    "tour": "WTA",
@@ -5361,14 +5323,14 @@
  "tennisFinished": [],
  "stats": {
   "overall": {
-   "n": 5002,
+   "n": 5003,
    "correct": 2986,
-   "pct": 0.597
+   "pct": 0.5968
   },
   "football": {
-   "n": 1471,
+   "n": 1472,
    "correct": 755,
-   "pct": 0.5133
+   "pct": 0.5129
   },
   "tennis": {
    "n": 3531,
@@ -5376,10 +5338,10 @@
    "pct": 0.6318
   },
   "exact": {
-   "n": 1471,
-   "correct": 162
+   "n": 1472,
+   "correct": 163
   },
-  "open": 279,
+  "open": 278,
   "value": {
    "n": 225,
    "correct": 90,
@@ -5387,6 +5349,17 @@
    "avgOdds": 2.71
   },
   "recent": [
+   {
+    "date": "2026-11-30",
+    "comp": "Süper Lig (Türkei)",
+    "label": "Besiktas – Galatasaray",
+    "tipName": "Galatasaray",
+    "tip": "2",
+    "prob": 0.3871,
+    "result": "1:1",
+    "correct": false,
+    "sport": "fb"
+   },
    {
     "date": "2026-11-30",
     "comp": "WTA · Open Angers Loire Trélazé",
@@ -5648,17 +5621,6 @@
     "tip": "1",
     "prob": 0.8204,
     "result": "4:0",
-    "correct": true,
-    "sport": "fb"
-   },
-   {
-    "date": "2026-11-29",
-    "comp": "Serie A",
-    "label": "Como – Juventus",
-    "tipName": "Como",
-    "tip": "1",
-    "prob": 0.4482,
-    "result": "3:0",
     "correct": true,
     "sport": "fb"
    }
