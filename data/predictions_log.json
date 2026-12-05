@@ -121457,9 +121457,9 @@
    "awayKey": "sv werder bremen",
    "tip": "1",
    "tipName": "Eintracht Frankfurt",
-   "prob": 0.487,
+   "prob": 0.4868,
    "tipScore": "1:1",
-   "pOver25": 0.6761,
+   "pOver25": 0.6762,
    "status": "open",
    "result": null,
    "correct": null,
@@ -121478,10 +121478,10 @@
    "prob": 0.5742,
    "tipScore": "1:0",
    "pOver25": 0.4763,
-   "status": "open",
-   "result": null,
-   "correct": null,
-   "exact": null
+   "status": "correct",
+   "result": "3:2",
+   "correct": true,
+   "exact": false
   },
   "fb|bl2|2026-12-05|1 fc nurnberg|vfl bochum": {
    "sport": "fb",
@@ -121496,16 +121496,16 @@
    "prob": 0.5629,
    "tipScore": "1:0",
    "pOver25": 0.532,
-   "status": "open",
-   "result": null,
-   "correct": null,
-   "exact": null,
+   "status": "wrong",
+   "result": "1:3",
+   "correct": false,
+   "exact": false,
    "value": {
     "pick": "1",
     "odds": 2.05,
     "edge": 0.1067,
     "modelP": 0.5629,
-    "won": null
+    "won": false
    }
   },
   "fb|bl2|2026-12-05|karlsruher sc|holstein kiel": {
@@ -121521,10 +121521,10 @@
    "prob": 0.395,
    "tipScore": "1:1",
    "pOver25": 0.5659,
-   "status": "open",
-   "result": null,
-   "correct": null,
-   "exact": null
+   "status": "wrong",
+   "result": "0:1",
+   "correct": false,
+   "exact": false
   },
   "fb|bl2|2026-12-05|hannover 96|hertha bsc": {
    "sport": "fb",
@@ -121536,9 +121536,9 @@
    "awayKey": "hertha bsc",
    "tip": "2",
    "tipName": "Hertha BSC",
-   "prob": 0.429,
+   "prob": 0.4327,
    "tipScore": "1:1",
-   "pOver25": 0.5303,
+   "pOver25": 0.5293,
    "status": "open",
    "result": null,
    "correct": null,
@@ -121665,9 +121665,9 @@
    "awayKey": "sv wehen wiesbaden",
    "tip": "2",
    "tipName": "SV Wehen Wiesbaden",
-   "prob": 0.3888,
+   "prob": 0.3887,
    "tipScore": "1:1",
-   "pOver25": 0.4714,
+   "pOver25": 0.4712,
    "status": "open",
    "result": null,
    "correct": null,
@@ -121675,8 +121675,8 @@
    "value": {
     "pick": "2",
     "odds": 3.1,
-    "edge": 0.0877,
-    "modelP": 0.3888,
+    "edge": 0.0876,
+    "modelP": 0.3887,
     "won": null
    }
   },
@@ -122442,8 +122442,8 @@
    "exact": null,
    "value": {
     "pick": "1",
-    "odds": 1.75,
-    "edge": 0.1462,
+    "odds": 1.73,
+    "edge": 0.1353,
     "modelP": 0.6683,
     "won": null
    }
@@ -122510,8 +122510,8 @@
    "exact": null,
    "value": {
     "pick": "1",
-    "odds": 2.38,
-    "edge": 0.1145,
+    "odds": 2.5,
+    "edge": 0.1292,
     "modelP": 0.4972,
     "won": null
    }
@@ -122632,8 +122632,8 @@
    "exact": null,
    "value": {
     "pick": "1",
-    "odds": 4.2,
-    "edge": 0.1339,
+    "odds": 4.4,
+    "edge": 0.1424,
     "modelP": 0.3524,
     "won": null
    }
@@ -122772,9 +122772,9 @@
    "awayKey": "borussia dortmund",
    "tip": "2",
    "tipName": "Borussia Dortmund",
-   "prob": 0.721,
+   "prob": 0.7207,
    "tipScore": "0:1",
-   "pOver25": 0.3523,
+   "pOver25": 0.3521,
    "status": "open",
    "result": null,
    "correct": null,
@@ -122782,8 +122782,8 @@
    "value": {
     "pick": "2",
     "odds": 1.65,
-    "edge": 0.1252,
-    "modelP": 0.721,
+    "edge": 0.1249,
+    "modelP": 0.7207,
     "won": null
    }
   },
@@ -122797,7 +122797,7 @@
    "awayKey": "vfb stuttgart",
    "tip": "2",
    "tipName": "VfB Stuttgart",
-   "prob": 0.5199,
+   "prob": 0.5197,
    "tipScore": "1:2",
    "pOver25": 0.7194,
    "status": "open",
@@ -122815,20 +122815,13 @@
    "awayKey": "1 fc magdeburg",
    "tip": "1",
    "tipName": "VfL Wolfsburg",
-   "prob": 0.6399,
+   "prob": 0.6353,
    "tipScore": "2:1",
-   "pOver25": 0.7769,
+   "pOver25": 0.7748,
    "status": "open",
    "result": null,
    "correct": null,
-   "exact": null,
-   "value": {
-    "pick": "1",
-    "odds": 1.7,
-    "edge": 0.0852,
-    "modelP": 0.6399,
-    "won": null
-   }
+   "exact": null
   },
   "fb|bl2|2026-12-06|fc st pauli|1 fc heidenheim 1846": {
    "sport": "fb",
@@ -122840,9 +122833,9 @@
    "awayKey": "1 fc heidenheim 1846",
    "tip": "1",
    "tipName": "FC St. Pauli",
-   "prob": 0.4694,
+   "prob": 0.4651,
    "tipScore": "1:1",
-   "pOver25": 0.6201,
+   "pOver25": 0.6183,
    "status": "open",
    "result": null,
    "correct": null,
@@ -122858,9 +122851,9 @@
    "awayKey": "eintracht braunschweig",
    "tip": "1",
    "tipName": "SV Darmstadt 98",
-   "prob": 0.4872,
+   "prob": 0.4832,
    "tipScore": "1:1",
-   "pOver25": 0.5152,
+   "pOver25": 0.5133,
    "status": "open",
    "result": null,
    "correct": null,
@@ -122868,8 +122861,8 @@
    "value": {
     "pick": "1",
     "odds": 2.35,
-    "edge": 0.0859,
-    "modelP": 0.4872,
+    "edge": 0.0819,
+    "modelP": 0.4832,
     "won": null
    }
   },
@@ -122883,9 +122876,9 @@
    "awayKey": "preussen munster",
    "tip": "1",
    "tipName": "Jahn Regensburg",
-   "prob": 0.5841,
+   "prob": 0.5839,
    "tipScore": "2:1",
-   "pOver25": 0.6325,
+   "pOver25": 0.6327,
    "status": "open",
    "result": null,
    "correct": null,
@@ -122893,8 +122886,8 @@
    "value": {
     "pick": "1",
     "odds": 2.1,
-    "edge": 0.1344,
-    "modelP": 0.5841,
+    "edge": 0.1342,
+    "modelP": 0.5839,
     "won": null
    }
   },
@@ -122908,9 +122901,9 @@
    "awayKey": "1 fc saarbrucken",
    "tip": "1",
    "tipName": "TSG 1899 Hoffenheim II",
-   "prob": 0.4485,
+   "prob": 0.4486,
    "tipScore": "1:1",
-   "pOver25": 0.686,
+   "pOver25": 0.6862,
    "status": "open",
    "result": null,
    "correct": null,
@@ -122926,7 +122919,7 @@
    "awayKey": "tsv havelse",
    "tip": "1",
    "tipName": "Alemannia Aachen",
-   "prob": 0.7867,
+   "prob": 0.7868,
    "tipScore": "3:1",
    "pOver25": 0.7817,
    "status": "open",
@@ -123746,8 +123739,8 @@
    "exact": null,
    "value": {
     "pick": "2",
-    "odds": 2.62,
-    "edge": 0.118,
+    "odds": 2.7,
+    "edge": 0.1272,
     "modelP": 0.4636,
     "won": null
    }
@@ -124140,8 +124133,8 @@
    "exact": null,
    "value": {
     "pick": "1",
-    "odds": 3.7,
-    "edge": 0.1358,
+    "odds": 3.6,
+    "edge": 0.1307,
     "modelP": 0.3834,
     "won": null
    }
