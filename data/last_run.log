@@ -59,8 +59,8 @@
 <!--[if IE 8]>    <html class="no-js ie8 oldie" lang="en-US"> <![endif]-->
 <!--[if gt IE 8]><!--> <html class="no-js" lang="en-US"> <!
 total 8
-drwxr-xr-x  2 runner runner 4096 Dec  5 00:34 .
-drwxrwxrwt 12 root   root   4096 Dec  5 00:34 ..
+drwxr-xr-x  2 runner runner 4096 Dec  5 12:42 .
+drwxrwxrwt 12 root   root   4096 Dec  5 12:42 ..
   WARN: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/scoreboard?dates=20250701-20250928&limit=1000 nicht erreichbar (HTTP Error 400: Bad Request)
   WARN: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/scoreboard?dates=20250929-20251227&limit=1000 nicht erreichbar (HTTP Error 400: Bad Request)
   WARN: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/scoreboard?dates=20251228-20260327&limit=1000 nicht erreichbar (HTTP Error 400: Bad Request)
@@ -172,13 +172,13 @@ drwxrwxrwt 12 root   root   4096 Dec  5 00:34 ..
   WARN: https://site.api.espn.com/apis/site/v2/sports/soccer/irl.1/scoreboard?dates=20260924-20261205&limit=1000 nicht erreichbar (HTTP Error 400: Bad Request)
   WARN: https://site.api.espn.com/apis/site/v2/sports/soccer/irl.1/scoreboard?dates=20261205-20270404&limit=50 nicht erreichbar (HTTP Error 400: Bad Request)
   WARN premium: https://tennis-api-atp-wta-itf.p.rapidapi.com/tennis/v2/atp/ranking/singles -> HTTP 403: {"message":"You are not subscribed to this API."}
-  WARN premium: https://tennis-api-atp-wta-itf.p.rapidapi.com/tennis/v2/atp/rankings/singles -> HTTP 403: {"message":"You are not subscribed to this API."}
+  WARN premium: https://tennis-api-atp-wta-itf.p.rapidapi.com/tennis/v2/atp/rankings/singles -> HTTP 429: {"message":"Too many requests"}
   WARN premium: https://tennis-api-atp-wta-itf.p.rapidapi.com/tennis/v2/atp/ranking/singles -> HTTP 403: {"message":"You are not subscribed to this API."}
-  WARN premium: https://tennis-api-atp-wta-itf.p.rapidapi.com/tennis/v2/ms-api/atp/ranking/singles -> HTTP 403: {"message":"You are not subscribed to this API."}
+  WARN premium: https://tennis-api-atp-wta-itf.p.rapidapi.com/tennis/v2/ms-api/atp/ranking/singles -> HTTP 429: {"message":"Too many requests"}
   WARN premium: https://tennis-api-atp-wta-itf.p.rapidapi.com/tennis/v2/wta/ranking/singles -> HTTP 403: {"message":"You are not subscribed to this API."}
   WARN premium: https://tennis-api-atp-wta-itf.p.rapidapi.com/tennis/v2/wta/rankings/singles -> HTTP 403: {"message":"You are not subscribed to this API."}
-  WARN premium: https://tennis-api-atp-wta-itf.p.rapidapi.com/tennis/v2/wta/ranking/singles -> HTTP 403: {"message":"You are not subscribed to this API."}
-  WARN premium: https://tennis-api-atp-wta-itf.p.rapidapi.com/tennis/v2/ms-api/wta/ranking/singles -> HTTP 429: {"message":"Too many requests"}
+  WARN premium: https://tennis-api-atp-wta-itf.p.rapidapi.com/tennis/v2/wta/ranking/singles -> HTTP 429: {"message":"Too many requests"}
+  WARN premium: https://tennis-api-atp-wta-itf.p.rapidapi.com/tennis/v2/ms-api/wta/ranking/singles -> HTTP 403: {"message":"You are not subscribed to this API."}
   WARN: https://www.tennis-data.co.uk/2022/2022.xlsx nicht erreichbar (binaer)
   WARN: https://www.tennis-data.co.uk/2023/2023.xlsx nicht erreichbar (binaer)
   WARN: https://www.tennis-data.co.uk/2024/2024.xlsx nicht erreichbar (binaer)
@@ -218,7 +218,7 @@ fixtures.csv: 164 Spiele mit Quoten
   9 Spiele in den naechsten 3 Tagen
 == Premier League ==
   510 Ergebnisse geladen
-  10 Spiele in den naechsten 3 Tagen
+  9 Spiele in den naechsten 3 Tagen
 == Serie A ==
   510 Ergebnisse geladen
   9 Spiele in den naechsten 3 Tagen
@@ -255,7 +255,7 @@ fixtures.csv: 164 Spiele mit Quoten
   8 Spiele in den naechsten 3 Tagen
 == Süper Lig (Türkei) ==
   423 Ergebnisse geladen
-  8 Spiele in den naechsten 3 Tagen
+  7 Spiele in den naechsten 3 Tagen
   2 Prognosen via Team-Historie-Fallback erstellt
 == Bundesliga (Österreich) ==
   0 Ergebnisse geladen
@@ -291,7 +291,7 @@ fixtures.csv: 164 Spiele mit Quoten
 == Premier Division (Irland) ==
   0 Ergebnisse geladen
   0 Spiele in den naechsten 3 Tagen
-  Kicker-News: 31 Schlagzeilen geladen
+  Kicker-News: 33 Schlagzeilen geladen
 == Tennis ==
   Rankings: ATP 150, WTA 150
   Tiefe Rankings (MatchStat): ATP 0, WTA 0
@@ -299,8 +299,8 @@ fixtures.csv: 164 Spiele mit Quoten
   Elo ATP: 0 Spieler bewertet
   Elo WTA: 0 Spieler bewertet
   Tennis-Quoten zugeordnet: 0
-  7 Tennis-Matches in den naechsten 3 Tagen
+  5 Tennis-Matches in den naechsten 3 Tagen
   0 Tennis-Matches heute bereits beendet
   Tipp-Log: 7487 Eintraege, 5058 ausgewertet, 3020 richtig
-  Premium-Abrufe: Tennis 10, Fussball 379 (Tennis AKTIV, Fussball AKTIV)
+  Premium-Abrufe: Tennis 10, Fussball 423 (Tennis AKTIV, Fussball AKTIV)
 OK -> /home/runner/work/blsports.github.io/blsports.github.io/scripts/../data/data.json
