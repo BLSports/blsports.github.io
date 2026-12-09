@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T05:38:20.556084+01:00",
+ "generatedAt": "2026-12-09T18:26:25.298891+01:00",
  "windowDays": 3,
  "days": [
   "2026-12-09",
@@ -148,7 +148,47 @@
        "reason": "Off the roster"
       }
      ],
-     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Tabelle, Verletztenliste, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
+     "lineups": {
+      "home": {
+       "formation": "4-2-3-1",
+       "xi": [
+        "Álvaro Vallés",
+        "Aitor Ruibal",
+        "Diego Llorente",
+        "Natan",
+        "Fran García",
+        "F. Bernal",
+        "Dani Ceballos",
+        "Antony",
+        "Isco",
+        "A. Ezzalzouli",
+        "T. Parrott"
+       ]
+      },
+      "away": {
+       "formation": "4-2-3-1",
+       "xi": [
+        "J. Butez",
+        "Yan Couto",
+        "Jacobo Ramón Naveros",
+        "M. Kempf",
+        "Álex Valle",
+        "T. Chalobah",
+        "M. Perrone",
+        "L. da Cunha",
+        "N. Paz",
+        "M. Caqueret",
+        "Assane Diao"
+       ]
+      }
+     },
+     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Tabelle, Verletztenliste, offizielle Aufstellungen, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren.",
+     "news": [
+      {
+       "title": "LIVE! Como gastiert bei Real Betis - Donezk und Bratislava liefern sich Kellerduell",
+       "link": "https://www.kicker.de/live-como-gastiert-bei-real-betis-donezk-und-bratislava-liefern-sich-kellerduell-1278891/artikel#omrss"
+      }
+     ]
     },
     {
      "kickoff": "2026-12-09T18:45:00+01:00",
@@ -255,7 +295,41 @@
        "reason": "Off the roster"
       }
      ],
-     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Tabelle, Verletztenliste, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
+     "lineups": {
+      "home": {
+       "formation": "4-3-3",
+       "xi": [
+        "A. Popović",
+        "D. Matsuoka",
+        "K. Bajrič",
+        "S. Marković",
+        "Sandro Cruz",
+        "A. Gajdoš",
+        "P. Pokorný",
+        "R. Ibrahim",
+        "Suleiman Camara",
+        "A. Griger",
+        "N. Marcelli"
+       ]
+      },
+      "away": {
+       "formation": "4-1-4-1",
+       "xi": [
+        "D. Riznyk",
+        "Vinícius Tobias",
+        "A. Ghram",
+        "M. Matvienko",
+        "Pedrinho",
+        "E. Nazaryna",
+        "Alisson Santana",
+        "O. Ocheretko",
+        "Marlon Gomes",
+        "G. Mendoza",
+        "Luca Meirelles"
+       ]
+      }
+     },
+     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Tabelle, Verletztenliste, offizielle Aufstellungen, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
     },
     {
      "kickoff": "2026-12-09T21:00:00+01:00",
@@ -391,7 +465,13 @@
        "reason": "Knee Injury"
       }
      ],
-     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Tabelle, Verletztenliste, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
+     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Tabelle, Verletztenliste, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren.",
+     "news": [
+      {
+       "title": "City gegen Arsenal doppelt benachteiligt: Auch die Premier League gibt Fehler zu",
+       "link": "https://www.kicker.de/city-gegen-arsenal-doppelt-benachteiligt-auch-die-premier-league-gibt-fehler-zu-1279512/artikel#omrss"
+      }
+     ]
     },
     {
      "kickoff": "2026-12-09T21:00:00+01:00",
@@ -463,13 +543,13 @@
      "value": null,
      "scorersHome": [
       {
-       "name": "Serhou Guirassy",
+       "name": "S. Guirassy",
        "goals": 4
       }
      ],
      "scorersAway": [],
      "scorersPeriod": "Saison",
-     "analysis": "Zwischen Borussia Dortmund und Internazionale deutet das Modell auf ein Duell auf Augenhöhe hin (Sieg Borussia Dortmund 35 %, Unentschieden 24 %, Sieg Internazionale 41 %). In der Tabelle stehen sich Platz 11 und Platz 13 gegenüber. Das letzte Duell (2026) endete 0:2 (Borussia Dortmund – Inter). Das Modell erwartet ein torreiches Spiel (xG 1,5:1,6; über 2,5 Tore: 59 %, beide Teams treffen zu 62 %). Gefährlichste Torschützen: bei Borussia Dortmund Serhou Guirassy (4 Tore). Personal: Borussia Dortmund fehlen 6 Spieler (u.a. R. Bensebaini); Internazionale fehlen 6 Spieler (u.a. F. Dimarco).",
+     "analysis": "Zwischen Borussia Dortmund und Internazionale deutet das Modell auf ein Duell auf Augenhöhe hin (Sieg Borussia Dortmund 35 %, Unentschieden 24 %, Sieg Internazionale 41 %). In der Tabelle stehen sich Platz 11 und Platz 13 gegenüber. Das letzte Duell (2026) endete 0:2 (Borussia Dortmund – Inter). Das Modell erwartet ein torreiches Spiel (xG 1,5:1,6; über 2,5 Tore: 59 %, beide Teams treffen zu 62 %). Gefährlichste Torschützen: bei Borussia Dortmund S. Guirassy (4 Tore). Personal: Borussia Dortmund fehlen 6 Spieler (u.a. R. Bensebaini); Internazionale fehlen 6 Spieler (u.a. F. Dimarco).",
      "injuriesHome": [
       {
        "name": "R. Bensebaini",
@@ -2265,7 +2345,13 @@
        "reason": "Coach's decision"
       }
      ],
-     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Tabelle, Verletztenliste, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
+     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Tabelle, Verletztenliste, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren.",
+     "news": [
+      {
+       "title": "\"Angst ist der falsche Berater\": Langenekes Plan gegen Viktorias Rekordoffensive",
+       "link": "https://www.kicker.de/angst-ist-der-falsche-berater-langenekes-plan-gegen-viktorias-rekordoffensive-1279518/artikel#omrss"
+      }
+     ]
     },
     {
      "kickoff": "2026-12-10T21:00:00+01:00",
@@ -2380,16 +2466,16 @@
      "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Tabelle, Verletztenliste, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren.",
      "news": [
       {
-       "title": "3:5 gegen Slavia: Bayern und die Zahlen des Grauens",
-       "link": "https://www.kicker.de/3-5-gegen-slavia-bayern-und-die-zahlen-des-grauens-1279355/artikel#omrss"
+       "title": "Warum Schick nach Bayerns Slavia-Pleite warnt",
+       "link": "https://www.kicker.de/warum-schick-nach-bayerns-slavia-pleite-warnt-1279550/artikel#omrss"
       },
       {
-       "title": "Acht Punkte Vorsprung auf die Bayern und ein 4:0 zum Feiern",
-       "link": "https://www.kicker.de/acht-punkte-vorsprung-auf-die-bayern-und-ein-4-0-zum-feiern-1278814/video#omrss"
+       "title": "Legt Bayern nach? Hainer:\"Waren noch nie glücklich mit Wintertransfers\"",
+       "link": "https://www.kicker.de/legt-bayern-nach-hainer-waren-noch-nie-gluecklich-mit-wintertransfers-1279581/video#omrss"
       },
       {
-       "title": "Rettig offenbart Musiala-Vorfall während der WM und attackiert Bayern-Bosse",
-       "link": "https://www.kicker.de/rettig-offenbart-musiala-vorfall-waehrend-der-wm-und-attackiert-bayern-bosse-1278800/artikel#omrss"
+       "title": "Prag sechsmal unterboten: Die schlechtesten Bayern-Spiele nach kicker-Noten",
+       "link": "https://www.kicker.de/prag-sechsmal-unterboten-die-schlechtesten-bayern-spiele-nach-kicker-noten-1279457/slideshow#omrss"
       }
      ]
     },
@@ -2567,7 +2653,13 @@
        "reason": "Broken Leg"
       }
      ],
-     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Tabelle, Verletztenliste, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
+     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Tabelle, Verletztenliste, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren.",
+     "news": [
+      {
+       "title": "Prag sechsmal unterboten: Die schlechtesten Bayern-Spiele nach kicker-Noten",
+       "link": "https://www.kicker.de/prag-sechsmal-unterboten-die-schlechtesten-bayern-spiele-nach-kicker-noten-1279457/slideshow#omrss"
+      }
+     ]
     },
     {
      "kickoff": "2026-12-10T21:00:00+01:00",
@@ -3310,8 +3402,8 @@
      "basis": "Datenbasis: Tabelle, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: bestätigte Ausfälle, Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren.",
      "news": [
       {
-       "title": "SCP-Kapitän wieder wichtig: Götze empfiehlt sich für weitere Startelf-Einsätze",
-       "link": "https://www.kicker.de/scp-kapitaen-wieder-wichtig-goetze-empfiehlt-sich-fuer-weitere-startelf-einsaetze-1278874/artikel#omrss"
+       "title": "Weltmeister und Star-Coach: Der VfB erwartet den Bayern-Schreck",
+       "link": "https://www.kicker.de/weltmeister-und-star-coach-der-vfb-erwartet-den-bayern-schreck-1279236/artikel#omrss"
       }
      ]
     },
@@ -3561,13 +3653,7 @@
      ],
      "scorersPeriod": "Saison",
      "analysis": "Panathinaikos ist bei SC Freiburg leicht favorisiert (44 % zu 32 %). In der Tabelle stehen sich Platz 9 und Platz 5 gegenüber. Das Modell erwartet ein torreiches Spiel (xG 1,4:1,7; über 2,5 Tore: 58 %, beide Teams treffen zu 60 %). Gefährlichste Torschützen: bei Panathinaikos Cyriel Dessers (3 Tore). Quoten-Hinweis: Das Modell hält Tipp 2 (Quote 4,46) für 23 Prozentpunkte wahrscheinlicher als der Markt.",
-     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Tabelle, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: bestätigte Ausfälle, Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren.",
-     "news": [
-      {
-       "title": "Leihabbruch: Freiburg holt Ben Farhat vom KSC \"zurück\"",
-       "link": "https://www.kicker.de/leihabbruch-freiburg-holt-ben-farhat-vom-ksc-zurueck-1278991/artikel#omrss"
-      }
-     ]
+     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Tabelle, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: bestätigte Ausfälle, Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
     },
     {
      "kickoff": "2026-12-10T18:45:00+01:00",
@@ -4212,17 +4298,17 @@
      "nTeams": 18,
      "h2h": [],
      "prediction": {
-      "pHome": 0.6021,
+      "pHome": 0.6019,
       "pDraw": 0.2774,
-      "pAway": 0.1206,
-      "pOver25": 0.2763,
-      "pBtts": 0.2709,
+      "pAway": 0.1207,
+      "pOver25": 0.2764,
+      "pBtts": 0.2711,
       "xgHome": 1.38,
       "xgAway": 0.45,
       "tipScore": "1:0",
       "confidence": "hoch"
      },
-     "pBtts": 0.2709,
+     "pBtts": 0.2711,
      "odds": {
       "h": 2.34,
       "d": 3.59,
@@ -4231,8 +4317,8 @@
      },
      "value": {
       "outcome": "1",
-      "edge": 0.1874,
-      "modelP": 0.6021,
+      "edge": 0.1872,
+      "modelP": 0.6019,
       "odds": 2.34
      },
      "scorersHome": [
@@ -4317,7 +4403,13 @@
        "reason": "Red Card"
       }
      ],
-     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Verletztenliste, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
+     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Verletztenliste, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren.",
+     "news": [
+      {
+       "title": "An diesen neuen Strohhalm klammern sich die Schalker im Jahresendspurt",
+       "link": "https://www.kicker.de/an-diesen-neuen-strohhalm-klammern-sich-die-schalker-im-jahresendspurt-1279587/artikel#omrss"
+      }
+     ]
     }
    ],
    "seasonHasStarted": true,
@@ -4389,13 +4481,13 @@
       "pDraw": 0.2668,
       "pAway": 0.278,
       "pOver25": 0.446,
-      "pBtts": 0.4909,
+      "pBtts": 0.4908,
       "xgHome": 1.42,
       "xgAway": 1.04,
       "tipScore": "1:1",
       "confidence": "hoch"
      },
-     "pBtts": 0.4909,
+     "pBtts": 0.4908,
      "odds": {
       "h": 1.93,
       "d": 3.3,
@@ -4494,14 +4586,14 @@
       "pHome": 0.5596,
       "pDraw": 0.2031,
       "pAway": 0.2372,
-      "pOver25": 0.6949,
-      "pBtts": 0.667,
+      "pOver25": 0.6951,
+      "pBtts": 0.6671,
       "xgHome": 2.2,
       "xgAway": 1.39,
       "tipScore": "2:1",
       "confidence": "hoch"
      },
-     "pBtts": 0.667,
+     "pBtts": 0.6671,
      "odds": {
       "h": 1.89,
       "d": 3.6,
@@ -4543,7 +4635,7 @@
       }
      ],
      "scorersPeriod": "Saison",
-     "analysis": "1. FC Magdeburg geht als klarer Favorit (56 %) in das Heimspiel gegen 1. FC Nürnberg. In der Tabelle stehen sich Platz 2 und Platz 4 gegenüber. Die Form spricht für 1. FC Magdeburg: 4 Siege aus den letzten 5 Spielen, 1. FC Nürnberg holte nur 2. Heim-/Auswärtsbilanz: 1. FC Magdeburg gewann 5 der letzten 5 Heimspiele, 1. FC Nürnberg 2 der letzten 5 Auswärtsspiele. Das letzte Duell (2026) endete 1:0 (1. FC Nürnberg – 1. FC Magdeburg). Das Modell erwartet ein torreiches Spiel (xG 2,2:1,4; über 2,5 Tore: 69 %, beide Teams treffen zu 67 %). Gefährlichste Torschützen: bei 1. FC Magdeburg E. Iyoha (8 Tore) und bei 1. FC Nürnberg Mohamed Alì Zoma (7 Tore). Quoten-Hinweis: Das Modell hält Tipp 1 (Quote 1,89) für 9 Prozentpunkte wahrscheinlicher als der Markt.",
+     "analysis": "1. FC Magdeburg geht als klarer Favorit (56 %) in das Heimspiel gegen 1. FC Nürnberg. In der Tabelle stehen sich Platz 2 und Platz 4 gegenüber. Die Form spricht für 1. FC Magdeburg: 4 Siege aus den letzten 5 Spielen, 1. FC Nürnberg holte nur 2. Heim-/Auswärtsbilanz: 1. FC Magdeburg gewann 5 der letzten 5 Heimspiele, 1. FC Nürnberg 2 der letzten 5 Auswärtsspiele. Das letzte Duell (2026) endete 1:0 (1. FC Nürnberg – 1. FC Magdeburg). Das Modell erwartet ein torreiches Spiel (xG 2,2:1,4; über 2,5 Tore: 70 %, beide Teams treffen zu 67 %). Gefährlichste Torschützen: bei 1. FC Magdeburg E. Iyoha (8 Tore) und bei 1. FC Nürnberg Mohamed Alì Zoma (7 Tore). Quoten-Hinweis: Das Modell hält Tipp 1 (Quote 1,89) für 9 Prozentpunkte wahrscheinlicher als der Markt.",
      "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: bestätigte Ausfälle, Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
     }
    ],
@@ -4601,15 +4693,15 @@
      "prediction": {
       "pHome": 0.6243,
       "pDraw": 0.209,
-      "pAway": 0.1667,
-      "pOver25": 0.5616,
-      "pBtts": 0.5231,
+      "pAway": 0.1666,
+      "pOver25": 0.5615,
+      "pBtts": 0.523,
       "xgHome": 2.01,
       "xgAway": 0.93,
       "tipScore": "2:0",
       "confidence": "hoch"
      },
-     "pBtts": 0.5231,
+     "pBtts": 0.523,
      "odds": {
       "h": 1.65,
       "d": 4.3,
@@ -4647,7 +4739,13 @@
      ],
      "scorersPeriod": "Saison",
      "analysis": "Viktoria Köln geht als klarer Favorit (62 %) in das Heimspiel gegen Fortuna Düsseldorf. In der Tabelle stehen sich Platz 1 und Platz 12 gegenüber. Die Form spricht für Viktoria Köln: 5 Siege aus den letzten 5 Spielen, Fortuna Düsseldorf holte nur 1. Heim-/Auswärtsbilanz: Viktoria Köln gewann 4 der letzten 5 Heimspiele, Fortuna Düsseldorf 1 der letzten 5 Auswärtsspiele. Das Modell erwartet ein torreiches Spiel (xG 2,0:0,9; über 2,5 Tore: 56 %, beide Teams treffen zu 52 %). Gefährlichste Torschützen: bei Viktoria Köln D. Otto (10 Tore) und bei Fortuna Düsseldorf F. Gerezgiher (3 Tore).",
-     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: bestätigte Ausfälle, Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
+     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: bestätigte Ausfälle, Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren.",
+     "news": [
+      {
+       "title": "\"Angst ist der falsche Berater\": Langenekes Plan gegen Viktorias Rekordoffensive",
+       "link": "https://www.kicker.de/angst-ist-der-falsche-berater-langenekes-plan-gegen-viktorias-rekordoffensive-1279518/artikel#omrss"
+      }
+     ]
     }
    ],
    "seasonHasStarted": true,
@@ -4811,10 +4909,10 @@
      "kickoff": "2026-12-09T20:00:00+01:00",
      "home": "Rayo Vallecano",
      "away": "Athletic Club",
-     "homeIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
-     "awayIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
+     "homeIcon": null,
+     "awayIcon": null,
      "matchday": null,
-     "roundName": null,
+     "roundName": "Regular Season - 8",
      "formHome": [
       "S",
       "N",
@@ -4874,7 +4972,12 @@
       "confidence": "hoch"
      },
      "pBtts": 0.4758,
-     "odds": null,
+     "odds": {
+      "h": 2.88,
+      "d": 2.9,
+      "a": 2.5,
+      "src": "William Hill"
+     },
      "value": null,
      "scorersHome": [
       {
@@ -4884,7 +4987,7 @@
      ],
      "scorersAway": [],
      "scorersPeriod": "Saison",
-     "analysis": "Rayo Vallecano ist gegen Athletic Club leicht favorisiert (42 % zu 30 %). In der Tabelle stehen sich Platz 13 und Platz 8 gegenüber. Heim-/Auswärtsbilanz: Rayo Vallecano gewann 3 der letzten 5 Heimspiele, Athletic Club 2 der letzten 5 Auswärtsspiele. Das letzte Duell (2026) endete 1:1 (Vallecano – Ath Bilbao). Das Modell erwartet eher wenige Tore (xG 1,3:1,1; über 2,5 Tore: 42 %, beide Teams treffen zu 48 %). Gefährlichste Torschützen: bei Rayo Vallecano Sergio Camello (7 Tore). Personal: Rayo Vallecano fehlen 14 Spieler (u.a. M. Kumbulla); Athletic Club fehlen 14 Spieler (u.a. U. Egiluz).",
+     "analysis": "Rayo Vallecano ist gegen Athletic Club leicht favorisiert (42 % zu 30 %). In der Tabelle stehen sich Platz 13 und Platz 8 gegenüber. Heim-/Auswärtsbilanz: Rayo Vallecano gewann 3 der letzten 5 Heimspiele, Athletic Club 2 der letzten 5 Auswärtsspiele. Das letzte Duell (2026) endete 1:1 (Vallecano – Ath Bilbao). Das Modell erwartet eher wenige Tore (xG 1,3:1,1; über 2,5 Tore: 42 %, beide Teams treffen zu 48 %). Gefährlichste Torschützen: bei Rayo Vallecano Sergio Camello (7 Tore). Die Aufstellungen sind offiziell (4-3-3 gegen 4-2-3-1). Personal: Rayo Vallecano fehlen 14 Spieler (u.a. M. Kumbulla); Athletic Club fehlen 14 Spieler (u.a. U. Egiluz).",
      "injuriesHome": [
       {
        "name": "M. Kumbulla",
@@ -4937,7 +5040,41 @@
        "reason": "Hamstring Injury"
       }
      ],
-     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Verletztenliste. Nicht in den Zahlen enthalten: Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
+     "lineups": {
+      "home": {
+       "formation": "4-3-3",
+       "xi": [
+        "E. Audero",
+        "I. Balliu",
+        "F. Lejeune",
+        "Mujaid Sadick",
+        "Adrià Pedrosa",
+        "Pedro Díaz",
+        "P. Ciss",
+        "Unai López",
+        "Jorge de Frutos",
+        "Sergio Camello",
+        "Álvaro García"
+       ]
+      },
+      "away": {
+       "formation": "4-2-3-1",
+       "xi": [
+        "Unai Simón",
+        "Jesús Areso",
+        "Yeray",
+        "Aitor Paredes",
+        "Yuri",
+        "Beñat Gerenabarrena",
+        "Ruíz de Galarreta",
+        "Robert Navarro",
+        "Peio Canales",
+        "Álex Berenguer",
+        "I. Williams"
+       ]
+      }
+     },
+     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Verletztenliste, offizielle Aufstellungen, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
     },
     {
      "kickoff": "2026-12-11T21:00:00+01:00",
@@ -5532,7 +5669,7 @@
       }
      ],
      "scorersPeriod": "Saison",
-     "analysis": "Toulouse ist bei AJ Auxerre leicht favorisiert (43 % zu 31 %). In der Tabelle stehen sich Platz 15 und Platz 12 gegenüber. Die Form spricht für Toulouse: 2 Siege aus den letzten 5 Spielen, AJ Auxerre holte nur 0. Heim-/Auswärtsbilanz: AJ Auxerre gewann 2 der letzten 5 Heimspiele, Toulouse 1 der letzten 5 Auswärtsspiele. Das letzte Duell (2026) endete 0:0 (Toulouse – Auxerre). Das Modell erwartet eine offene Tor-Ausbeute (xG 1,2:1,5; über 2,5 Tore: 49 %, beide Teams treffen zu 53 %). Gefährlichste Torschützen: bei AJ Auxerre Cameron Archer (7 Tore) und bei Toulouse Casper Tengstedt (6 Tore). Quoten-Hinweis: Das Modell hält Tipp 1 (Quote 4,13) für 7 Prozentpunkte wahrscheinlicher als der Markt. Personal: AJ Auxerre fehlen 20 Spieler (u.a. T. Bair); Toulouse fehlen 14 Spieler (u.a. A. Francis).",
+     "analysis": "Toulouse ist bei AJ Auxerre leicht favorisiert (43 % zu 31 %). In der Tabelle stehen sich Platz 15 und Platz 12 gegenüber. Die Form spricht für Toulouse: 2 Siege aus den letzten 5 Spielen, AJ Auxerre holte nur 0. Heim-/Auswärtsbilanz: AJ Auxerre gewann 2 der letzten 5 Heimspiele, Toulouse 1 der letzten 5 Auswärtsspiele. Das letzte Duell (2026) endete 0:0 (Toulouse – Auxerre). Das Modell erwartet eine offene Tor-Ausbeute (xG 1,2:1,5; über 2,5 Tore: 49 %, beide Teams treffen zu 53 %). Gefährlichste Torschützen: bei AJ Auxerre Cameron Archer (7 Tore) und bei Toulouse Casper Tengstedt (6 Tore). Quoten-Hinweis: Das Modell hält Tipp 1 (Quote 4,13) für 7 Prozentpunkte wahrscheinlicher als der Markt. Personal: AJ Auxerre fehlen 20 Spieler (u.a. T. Bair); Toulouse fehlen 13 Spieler (u.a. A. Francis).",
      "injuriesHome": [
       {
        "name": "T. Bair",
@@ -7572,90 +7709,6 @@
  ],
  "tennis": [
   {
-   "start": "2026-12-09T14:00:00+01:00",
-   "tour": "ATP",
-   "tournament": "Next Gen ATP Finals",
-   "round": "Group Stage",
-   "surface": null,
-   "p1": {
-    "name": "Pierluigi Basile",
-    "rank": null,
-    "form": [],
-    "elo": null,
-    "rankYearAgo": null,
-    "oppElo": null,
-    "onSurface": null,
-    "favSurface": null,
-    "last7": 0,
-    "sets7": 0
-   },
-   "p2": {
-    "name": "Moise Kouame",
-    "rank": 135,
-    "form": [],
-    "elo": null,
-    "rankYearAgo": null,
-    "oppElo": null,
-    "onSurface": null,
-    "favSurface": null,
-    "last7": 0,
-    "sets7": 0
-   },
-   "pP1": 0.372,
-   "model": {
-    "n1": 0,
-    "n2": 0,
-    "pRank": 0.372
-   },
-   "h2h": [],
-   "analysis": "Pierluigi Basile – aktuell ohne Top-Ranking – trifft auf Moise Kouame (#135). Ein früheres Aufeinandertreffen auf der Tour ist nicht verzeichnet – es ist das erste direkte Duell. Mangels ausreichender Match-Historie stützt sich die Einschätzung auf die Weltrangliste: Moise Kouame mit 63 % vorn.",
-   "unconfirmed": false,
-   "timeTBD": false,
-   "basis": "Datenbasis: Live-Weltrangliste, Match-Historie inkl. Belag & H2H (mehrere Saisons), Elo-Formmodell mit Gegnerstärke. Nicht in den Zahlen enthalten: Aufschlag-/Return-Detailstatistiken, Tagesform und Verletzungsstatus – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
-  },
-  {
-   "start": "2026-12-09T15:30:00+01:00",
-   "tour": "ATP",
-   "tournament": "Next Gen ATP Finals",
-   "round": "Group Stage",
-   "surface": null,
-   "p1": {
-    "name": "Jan Kumstat",
-    "rank": null,
-    "form": [],
-    "elo": null,
-    "rankYearAgo": null,
-    "oppElo": null,
-    "onSurface": null,
-    "favSurface": null,
-    "last7": 0,
-    "sets7": 0
-   },
-   "p2": {
-    "name": "Rei Sakamoto",
-    "rank": 139,
-    "form": [],
-    "elo": null,
-    "rankYearAgo": null,
-    "oppElo": null,
-    "onSurface": null,
-    "favSurface": null,
-    "last7": 0,
-    "sets7": 0
-   },
-   "pP1": 0.3778,
-   "model": {
-    "n1": 0,
-    "n2": 0,
-    "pRank": 0.3778
-   },
-   "h2h": [],
-   "analysis": "Jan Kumstat – aktuell ohne Top-Ranking – trifft auf Rei Sakamoto (#139). Ein früheres Aufeinandertreffen auf der Tour ist nicht verzeichnet – es ist das erste direkte Duell. Mangels ausreichender Match-Historie stützt sich die Einschätzung auf die Weltrangliste: Rei Sakamoto mit 62 % vorn.",
-   "unconfirmed": false,
-   "timeTBD": false,
-   "basis": "Datenbasis: Live-Weltrangliste, Match-Historie inkl. Belag & H2H (mehrere Saisons), Elo-Formmodell mit Gegnerstärke. Nicht in den Zahlen enthalten: Aufschlag-/Return-Detailstatistiken, Tagesform und Verletzungsstatus – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
-  },
-  {
    "start": "2026-12-09T19:30:00+01:00",
    "tour": "ATP",
    "tournament": "Next Gen ATP Finals",
@@ -7922,8 +7975,8 @@
     "oppElo": null,
     "onSurface": null,
     "favSurface": null,
-    "last7": 0,
-    "sets7": 0
+    "last7": 1,
+    "sets7": 3
    },
    "p2": {
     "name": "Moise Kouame",
@@ -7934,8 +7987,8 @@
     "oppElo": null,
     "onSurface": null,
     "favSurface": null,
-    "last7": 0,
-    "sets7": 0
+    "last7": 1,
+    "sets7": 5
    },
    "pP1": 0.4938,
    "model": {
@@ -7947,7 +8000,7 @@
    "analysis": "Rei Sakamoto (Weltrangliste #139) trifft auf Moise Kouame (#135). Ein früheres Aufeinandertreffen auf der Tour ist nicht verzeichnet – es ist das erste direkte Duell. Mangels ausreichender Match-Historie stützt sich die Einschätzung auf die Weltrangliste: Moise Kouame mit 51 % vorn.",
    "unconfirmed": false,
    "timeTBD": true,
-   "basis": "Datenbasis: Live-Weltrangliste, Match-Historie inkl. Belag & H2H (mehrere Saisons), Elo-Formmodell mit Gegnerstärke. Nicht in den Zahlen enthalten: Aufschlag-/Return-Detailstatistiken, Tagesform und Verletzungsstatus – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
+   "basis": "Datenbasis: Live-Weltrangliste, Match-Historie inkl. Belag & H2H (mehrere Saisons), Elo-Formmodell mit Gegnerstärke, Matchbelastung der letzten 7 Tage. Nicht in den Zahlen enthalten: Aufschlag-/Return-Detailstatistiken, Tagesform und Verletzungsstatus – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
   },
   {
    "start": "2026-12-10T06:00:00+01:00",
@@ -7964,8 +8017,8 @@
     "oppElo": null,
     "onSurface": null,
     "favSurface": null,
-    "last7": 0,
-    "sets7": 0
+    "last7": 1,
+    "sets7": 3
    },
    "p2": {
     "name": "Moise Kouame",
@@ -7976,8 +8029,8 @@
     "oppElo": null,
     "onSurface": null,
     "favSurface": null,
-    "last7": 0,
-    "sets7": 0
+    "last7": 1,
+    "sets7": 5
    },
    "pP1": 0.372,
    "model": {
@@ -7989,7 +8042,7 @@
    "analysis": "Jan Kumstat – aktuell ohne Top-Ranking – trifft auf Moise Kouame (#135). Ein früheres Aufeinandertreffen auf der Tour ist nicht verzeichnet – es ist das erste direkte Duell. Mangels ausreichender Match-Historie stützt sich die Einschätzung auf die Weltrangliste: Moise Kouame mit 63 % vorn.",
    "unconfirmed": false,
    "timeTBD": true,
-   "basis": "Datenbasis: Live-Weltrangliste, Match-Historie inkl. Belag & H2H (mehrere Saisons), Elo-Formmodell mit Gegnerstärke. Nicht in den Zahlen enthalten: Aufschlag-/Return-Detailstatistiken, Tagesform und Verletzungsstatus – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
+   "basis": "Datenbasis: Live-Weltrangliste, Match-Historie inkl. Belag & H2H (mehrere Saisons), Elo-Formmodell mit Gegnerstärke, Matchbelastung der letzten 7 Tage. Nicht in den Zahlen enthalten: Aufschlag-/Return-Detailstatistiken, Tagesform und Verletzungsstatus – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
   },
   {
    "start": "2026-12-10T06:00:00+01:00",
@@ -8006,8 +8059,8 @@
     "oppElo": null,
     "onSurface": null,
     "favSurface": null,
-    "last7": 0,
-    "sets7": 0
+    "last7": 1,
+    "sets7": 5
    },
    "p2": {
     "name": "Rei Sakamoto",
@@ -8018,8 +8071,8 @@
     "oppElo": null,
     "onSurface": null,
     "favSurface": null,
-    "last7": 0,
-    "sets7": 0
+    "last7": 1,
+    "sets7": 3
    },
    "pP1": 0.3778,
    "model": {
@@ -8031,7 +8084,7 @@
    "analysis": "Pierluigi Basile – aktuell ohne Top-Ranking – trifft auf Rei Sakamoto (#139). Ein früheres Aufeinandertreffen auf der Tour ist nicht verzeichnet – es ist das erste direkte Duell. Mangels ausreichender Match-Historie stützt sich die Einschätzung auf die Weltrangliste: Rei Sakamoto mit 62 % vorn.",
    "unconfirmed": false,
    "timeTBD": true,
-   "basis": "Datenbasis: Live-Weltrangliste, Match-Historie inkl. Belag & H2H (mehrere Saisons), Elo-Formmodell mit Gegnerstärke. Nicht in den Zahlen enthalten: Aufschlag-/Return-Detailstatistiken, Tagesform und Verletzungsstatus – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
+   "basis": "Datenbasis: Live-Weltrangliste, Match-Historie inkl. Belag & H2H (mehrere Saisons), Elo-Formmodell mit Gegnerstärke, Matchbelastung der letzten 7 Tage. Nicht in den Zahlen enthalten: Aufschlag-/Return-Detailstatistiken, Tagesform und Verletzungsstatus – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
   },
   {
    "start": "2026-12-10T06:00:00+01:00",
@@ -8048,8 +8101,8 @@
     "oppElo": null,
     "onSurface": null,
     "favSurface": null,
-    "last7": 0,
-    "sets7": 0
+    "last7": 1,
+    "sets7": 5
    },
    "p2": {
     "name": "Jan Kumstat",
@@ -8060,8 +8113,8 @@
     "oppElo": null,
     "onSurface": null,
     "favSurface": null,
-    "last7": 0,
-    "sets7": 0
+    "last7": 1,
+    "sets7": 3
    },
    "pP1": null,
    "model": {},
@@ -8069,7 +8122,7 @@
    "analysis": "Pierluigi Basile trifft auf Jan Kumstat; für beide liegt kein aktuelles Top-Ranking vor. Ein früheres Aufeinandertreffen auf der Tour ist nicht verzeichnet – es ist das erste direkte Duell.",
    "unconfirmed": false,
    "timeTBD": true,
-   "basis": "Datenbasis: Live-Weltrangliste, Match-Historie inkl. Belag & H2H (mehrere Saisons), Elo-Formmodell mit Gegnerstärke. Nicht in den Zahlen enthalten: Aufschlag-/Return-Detailstatistiken, Tagesform und Verletzungsstatus – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
+   "basis": "Datenbasis: Live-Weltrangliste, Match-Historie inkl. Belag & H2H (mehrere Saisons), Elo-Formmodell mit Gegnerstärke, Matchbelastung der letzten 7 Tage. Nicht in den Zahlen enthalten: Aufschlag-/Return-Detailstatistiken, Tagesform und Verletzungsstatus – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
   }
  ],
  "meta": {
@@ -8088,11 +8141,28 @@
    "wta": 0
   }
  },
- "tennisFinished": [],
+ "tennisFinished": [
+  {
+   "tour": "ATP",
+   "tournament": "Next Gen ATP Finals",
+   "p1": "Pierluigi Basile",
+   "p2": "Moise Kouame",
+   "winner": "Moise Kouame",
+   "score": "4:2 4:2 1:4 3:4 3:4"
+  },
+  {
+   "tour": "ATP",
+   "tournament": "Next Gen ATP Finals",
+   "p1": "Jan Kumstat",
+   "p2": "Rei Sakamoto",
+   "winner": "Jan Kumstat",
+   "score": "4:1 4:1 4:1"
+  }
+ ],
  "stats": {
   "overall": {
-   "n": 5135,
-   "correct": 3054,
+   "n": 5137,
+   "correct": 3055,
    "pct": 0.5947
   },
   "football": {
@@ -8101,15 +8171,15 @@
    "pct": 0.5124
   },
   "tennis": {
-   "n": 3566,
-   "correct": 2250,
-   "pct": 0.631
+   "n": 3568,
+   "correct": 2251,
+   "pct": 0.6309
   },
   "exact": {
    "n": 1569,
    "correct": 173
   },
-  "open": 238,
+  "open": 236,
   "value": {
    "n": 253,
    "correct": 102,
@@ -8117,6 +8187,28 @@
    "avgOdds": 2.7
   },
   "recent": [
+   {
+    "date": "2026-12-09",
+    "comp": "ATP · Next Gen ATP Finals",
+    "label": "Pierluigi Basile – Moise Kouame",
+    "tipName": "Moise Kouame",
+    "tip": "P2",
+    "prob": 0.628,
+    "result": "Sieger: P2",
+    "correct": true,
+    "sport": "tn"
+   },
+   {
+    "date": "2026-12-09",
+    "comp": "ATP · Next Gen ATP Finals",
+    "label": "Jan Kumstat – Rei Sakamoto",
+    "tipName": "Rei Sakamoto",
+    "tip": "P2",
+    "prob": 0.6222,
+    "result": "Sieger: P1",
+    "correct": false,
+    "sport": "tn"
+   },
    {
     "date": "2026-12-07",
     "comp": "Serie A",
@@ -8368,28 +8460,6 @@
     "prob": 0.4175,
     "result": "2:0",
     "correct": true,
-    "sport": "fb"
-   },
-   {
-    "date": "2026-12-06",
-    "comp": "La Liga",
-    "label": "Athletic Club – Real Madrid",
-    "tipName": "Real Madrid",
-    "tip": "2",
-    "prob": 0.6215,
-    "result": "1:1",
-    "correct": false,
-    "sport": "fb"
-   },
-   {
-    "date": "2026-12-06",
-    "comp": "La Liga",
-    "label": "Getafe – Valencia",
-    "tipName": "Unentschieden",
-    "tip": "X",
-    "prob": 0.3514,
-    "result": "0:3",
-    "correct": false,
     "sport": "fb"
    }
   ]
