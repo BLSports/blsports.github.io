@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-11T23:48:19.759639+01:00",
+ "generatedAt": "2026-12-12T09:54:05.730765+01:00",
  "windowDays": 3,
  "days": [
-  "2026-12-11",
   "2026-12-12",
-  "2026-12-13"
+  "2026-12-13",
+  "2026-12-14"
  ],
  "football": [
   {
@@ -126,12 +126,17 @@
      },
      "pBtts": 0.5125,
      "odds": {
-      "h": 1.55,
-      "d": 4.94,
-      "a": 5.36,
+      "h": 1.68,
+      "d": 4.61,
+      "a": 4.5,
       "src": "Pinnacle"
      },
-     "value": null,
+     "value": {
+      "outcome": "1",
+      "edge": 0.1162,
+      "modelP": 0.6917,
+      "odds": 1.68
+     },
      "scorersHome": [
       {
        "name": "F. Nmecha",
@@ -161,7 +166,7 @@
       }
      ],
      "scorersPeriod": "Saison",
-     "analysis": "Borussia Dortmund geht als klarer Favorit (69 %) in das Heimspiel gegen FC Augsburg. In der Tabelle stehen sich Platz 1 und Platz 8 gegenüber. Heim-/Auswärtsbilanz: Borussia Dortmund gewann 3 der letzten 5 Heimspiele, FC Augsburg 2 der letzten 5 Auswärtsspiele. Das letzte Duell (2026) endete 2:0 (Borussia Dortmund – FC Augsburg). Das Modell erwartet ein torreiches Spiel (xG 2,3:0,8; über 2,5 Tore: 60 %, beide Teams treffen zu 51 %). Gefährlichste Torschützen: bei Borussia Dortmund F. Nmecha (6 Tore) und bei FC Augsburg M. Gregoritsch (7 Tore). Personal: Borussia Dortmund fehlen 19 Spieler (u.a. R. Bensebaini); FC Augsburg fehlen 14 Spieler (u.a. T. Breithaupt).",
+     "analysis": "Borussia Dortmund geht als klarer Favorit (69 %) in das Heimspiel gegen FC Augsburg. In der Tabelle stehen sich Platz 1 und Platz 8 gegenüber. Heim-/Auswärtsbilanz: Borussia Dortmund gewann 3 der letzten 5 Heimspiele, FC Augsburg 2 der letzten 5 Auswärtsspiele. Das letzte Duell (2026) endete 2:0 (Borussia Dortmund – FC Augsburg). Das Modell erwartet ein torreiches Spiel (xG 2,3:0,8; über 2,5 Tore: 60 %, beide Teams treffen zu 51 %). Gefährlichste Torschützen: bei Borussia Dortmund F. Nmecha (6 Tore) und bei FC Augsburg M. Gregoritsch (7 Tore). Quoten-Hinweis: Das Modell hält Tipp 1 (Quote 1,68) für 12 Prozentpunkte wahrscheinlicher als der Markt. Personal: Borussia Dortmund fehlen 19 Spieler (u.a. R. Bensebaini); FC Augsburg fehlen 14 Spieler (u.a. T. Breithaupt).",
      "injuriesHome": [
       {
        "name": "R. Bensebaini",
@@ -214,7 +219,13 @@
        "reason": "Muscle Injury"
       }
      ],
-     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Verletztenliste, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
+     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Verletztenliste, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren.",
+     "news": [
+      {
+       "title": "Nicht nur eine Frage des Tempos: Dortmund sucht die offensive Durchschlagskraft",
+       "link": "https://www.kicker.de/nicht-nur-eine-frage-des-tempos-dortmund-sucht-die-offensive-durchschlagskraft-1280106/artikel#omrss"
+      }
+     ]
     },
     {
      "kickoff": "2026-12-12T15:30:00+01:00",
@@ -284,9 +295,9 @@
      },
      "pBtts": 0.5664,
      "odds": {
-      "h": 1.41,
-      "d": 5.55,
-      "a": 6.95,
+      "h": 1.44,
+      "d": 5.32,
+      "a": 6.48,
       "src": "Pinnacle"
      },
      "value": null,
@@ -442,9 +453,9 @@
      },
      "pBtts": 0.6702,
      "odds": {
-      "h": 3.7,
-      "d": 4.24,
-      "a": 1.9,
+      "h": 3.91,
+      "d": 4.23,
+      "a": 1.85,
       "src": "Pinnacle"
      },
      "value": null,
@@ -587,16 +598,16 @@
      },
      "pBtts": 0.6568,
      "odds": {
-      "h": 2.35,
-      "d": 3.89,
-      "a": 2.87,
+      "h": 2.42,
+      "d": 3.8,
+      "a": 2.83,
       "src": "Pinnacle"
      },
      "value": {
       "outcome": "1",
-      "edge": 0.1442,
+      "edge": 0.1556,
       "modelP": 0.5569,
-      "odds": 2.35
+      "odds": 2.42
      },
      "scorersHome": [
       {
@@ -627,7 +638,7 @@
       }
      ],
      "scorersPeriod": "Saison",
-     "analysis": "SC Paderborn 07 geht als klarer Favorit (55 %) in das Heimspiel gegen SV 07 Elversberg. In der Tabelle stehen sich Platz 13 und Platz 10 gegenüber. Heim-/Auswärtsbilanz: SC Paderborn 07 gewann 3 der letzten 5 Heimspiele, SV 07 Elversberg 0 der letzten 5 Auswärtsspiele. Das Modell erwartet ein torreiches Spiel (xG 2,2:1,4; über 2,5 Tore: 68 %, beide Teams treffen zu 66 %). Gefährlichste Torschützen: bei SC Paderborn 07 S. Marino (5 Tore) und bei SV 07 Elversberg M. Krattenmacher (5 Tore). Quoten-Hinweis: Das Modell hält Tipp 1 (Quote 2,35) für 14 Prozentpunkte wahrscheinlicher als der Markt. Personal: SC Paderborn 07 fehlen 9 Spieler (u.a. N. Awortwie-Grant); SV 07 Elversberg fehlen 7 Spieler (u.a. L. Seifert).",
+     "analysis": "SC Paderborn 07 geht als klarer Favorit (55 %) in das Heimspiel gegen SV 07 Elversberg. In der Tabelle stehen sich Platz 13 und Platz 10 gegenüber. Heim-/Auswärtsbilanz: SC Paderborn 07 gewann 3 der letzten 5 Heimspiele, SV 07 Elversberg 0 der letzten 5 Auswärtsspiele. Das Modell erwartet ein torreiches Spiel (xG 2,2:1,4; über 2,5 Tore: 68 %, beide Teams treffen zu 66 %). Gefährlichste Torschützen: bei SC Paderborn 07 S. Marino (5 Tore) und bei SV 07 Elversberg M. Krattenmacher (5 Tore). Quoten-Hinweis: Das Modell hält Tipp 1 (Quote 2,42) für 16 Prozentpunkte wahrscheinlicher als der Markt. Personal: SC Paderborn 07 fehlen 9 Spieler (u.a. N. Awortwie-Grant); SV 07 Elversberg fehlen 7 Spieler (u.a. L. Seifert).",
      "injuriesHome": [
       {
        "name": "N. Awortwie-Grant",
@@ -750,16 +761,16 @@
      },
      "pBtts": 0.6727,
      "odds": {
-      "h": 2.99,
+      "h": 3.02,
       "d": 4.02,
-      "a": 2.23,
+      "a": 2.21,
       "src": "Pinnacle"
      },
      "value": {
       "outcome": "1",
-      "edge": 0.0511,
+      "edge": 0.0546,
       "modelP": 0.3753,
-      "odds": 2.99
+      "odds": 3.02
      },
      "scorersHome": [
       {
@@ -790,7 +801,7 @@
       }
      ],
      "scorersPeriod": "Saison",
-     "analysis": "Zwischen Borussia Mönchengladbach und Eintracht Frankfurt deutet das Modell auf ein Duell auf Augenhöhe hin (Sieg Borussia Mönchengladbach 38 %, Unentschieden 23 %, Sieg Eintracht Frankfurt 39 %). In der Tabelle stehen sich Platz 18 und Platz 7 gegenüber. Die Form spricht für Eintracht Frankfurt: 3 Siege aus den letzten 5 Spielen, Borussia Mönchengladbach holte nur 0. Heim-/Auswärtsbilanz: Borussia Mönchengladbach gewann 0 der letzten 5 Heimspiele, Eintracht Frankfurt 1 der letzten 5 Auswärtsspiele. Das letzte Duell (2026) endete 3:0 (Eintracht Frankfurt – Borussia Mönchengladbach). Das Modell erwartet ein torreiches Spiel (xG 1,7:1,8; über 2,5 Tore: 67 %, beide Teams treffen zu 67 %). Gefährlichste Torschützen: bei Borussia Mönchengladbach J. Scally (4 Tore) und bei Eintracht Frankfurt Younes Ebnoutalib (7 Tore). Quoten-Hinweis: Das Modell hält Tipp 1 (Quote 2,99) für 5 Prozentpunkte wahrscheinlicher als der Markt. Personal: Borussia Mönchengladbach fehlen 19 Spieler (u.a. J. Castrop); Eintracht Frankfurt fehlen 12 Spieler (u.a. N. Collins).",
+     "analysis": "Zwischen Borussia Mönchengladbach und Eintracht Frankfurt deutet das Modell auf ein Duell auf Augenhöhe hin (Sieg Borussia Mönchengladbach 38 %, Unentschieden 23 %, Sieg Eintracht Frankfurt 39 %). In der Tabelle stehen sich Platz 18 und Platz 7 gegenüber. Die Form spricht für Eintracht Frankfurt: 3 Siege aus den letzten 5 Spielen, Borussia Mönchengladbach holte nur 0. Heim-/Auswärtsbilanz: Borussia Mönchengladbach gewann 0 der letzten 5 Heimspiele, Eintracht Frankfurt 1 der letzten 5 Auswärtsspiele. Das letzte Duell (2026) endete 3:0 (Eintracht Frankfurt – Borussia Mönchengladbach). Das Modell erwartet ein torreiches Spiel (xG 1,7:1,8; über 2,5 Tore: 67 %, beide Teams treffen zu 67 %). Gefährlichste Torschützen: bei Borussia Mönchengladbach J. Scally (4 Tore) und bei Eintracht Frankfurt Younes Ebnoutalib (7 Tore). Quoten-Hinweis: Das Modell hält Tipp 1 (Quote 3,02) für 5 Prozentpunkte wahrscheinlicher als der Markt. Personal: Borussia Mönchengladbach fehlen 19 Spieler (u.a. J. Castrop); Eintracht Frankfurt fehlen 12 Spieler (u.a. N. Collins).",
      "injuriesHome": [
       {
        "name": "J. Castrop",
@@ -843,7 +854,13 @@
        "reason": "Illness"
       }
      ],
-     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Verletztenliste, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
+     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Verletztenliste, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren.",
+     "news": [
+      {
+       "title": "Wer überträgt Borussia Mönchengladbach gegen Eintracht Frankfurt live im TV und Stream?",
+       "link": "https://www.kicker.de/wer-uebertraegt-borussia-moenchengladbach-gegen-eintracht-frankfurt-live-im-tv-und-stream-1279599/artikel#omrss"
+      }
+     ]
     },
     {
      "kickoff": "2026-12-13T15:30:00+01:00",
@@ -913,9 +930,9 @@
      },
      "pBtts": 0.6307,
      "odds": {
-      "h": 2.39,
-      "d": 3.71,
-      "a": 2.92,
+      "h": 2.43,
+      "d": 3.64,
+      "a": 2.9,
       "src": "Pinnacle"
      },
      "value": null,
@@ -1071,16 +1088,16 @@
      },
      "pBtts": 0.6395,
      "odds": {
-      "h": 4.23,
-      "d": 4.69,
-      "a": 1.71,
+      "h": 3.85,
+      "d": 4.39,
+      "a": 1.83,
       "src": "Pinnacle"
      },
      "value": {
       "outcome": "2",
-      "edge": 0.1415,
+      "edge": 0.1783,
       "modelP": 0.7068,
-      "odds": 1.71
+      "odds": 1.83
      },
      "scorersHome": [
       {
@@ -1111,7 +1128,7 @@
       }
      ],
      "scorersPeriod": "Saison",
-     "analysis": "FC Bayern München reist als klarer Favorit (70 %) zu TSG Hoffenheim. In der Tabelle stehen sich Platz 15 und Platz 2 gegenüber. Heim-/Auswärtsbilanz: TSG Hoffenheim gewann 3 der letzten 5 Heimspiele, FC Bayern München 3 der letzten 5 Auswärtsspiele. Das letzte Duell (2026) endete 5:1 (FC Bayern München – TSG Hoffenheim). Das Modell erwartet ein torreiches Spiel (xG 1,1:2,7; über 2,5 Tore: 75 %, beide Teams treffen zu 64 %). Gefährlichste Torschützen: bei TSG Hoffenheim A. Daghim (3 Tore) und bei FC Bayern München M. Olise (7 Tore). Quoten-Hinweis: Das Modell hält Tipp 2 (Quote 1,71) für 14 Prozentpunkte wahrscheinlicher als der Markt. Personal: FC Bayern München fehlen 15 Spieler (u.a. T. Buchmann).",
+     "analysis": "FC Bayern München reist als klarer Favorit (70 %) zu TSG Hoffenheim. In der Tabelle stehen sich Platz 15 und Platz 2 gegenüber. Heim-/Auswärtsbilanz: TSG Hoffenheim gewann 3 der letzten 5 Heimspiele, FC Bayern München 3 der letzten 5 Auswärtsspiele. Das letzte Duell (2026) endete 5:1 (FC Bayern München – TSG Hoffenheim). Das Modell erwartet ein torreiches Spiel (xG 1,1:2,7; über 2,5 Tore: 75 %, beide Teams treffen zu 64 %). Gefährlichste Torschützen: bei TSG Hoffenheim A. Daghim (3 Tore) und bei FC Bayern München M. Olise (7 Tore). Quoten-Hinweis: Das Modell hält Tipp 2 (Quote 1,83) für 18 Prozentpunkte wahrscheinlicher als der Markt. Personal: FC Bayern München fehlen 15 Spieler (u.a. T. Buchmann).",
      "injuriesAway": [
       {
        "name": "T. Buchmann",
@@ -1143,14 +1160,6 @@
       {
        "title": "Bayerns nächstes Fragezeichen: Fehlt Olise bei der Wiedergutmachung?",
        "link": "https://www.kicker.de/bayerns-naechstes-fragezeichen-fehlt-olise-bei-der-wiedergutmachung-1280185/artikel#omrss"
-      },
-      {
-       "title": "Das ist dran an den Bayern-Gerüchten um Lewandowski und Choupo-Moting",
-       "link": "https://www.kicker.de/das-ist-dran-an-den-bayern-geruechten-um-lewandowski-und-choupo-moting-1280101/artikel#omrss"
-      },
-      {
-       "title": "Kramaric auf der Pirsch: Wer am häufigsten gegen Bayern in der Bundesliga traf",
-       "link": "https://www.kicker.de/kramaric-auf-der-pirsch-wer-am-haeufigsten-gegen-bayern-in-der-bundesliga-traf-880977/slideshow#omrss"
       }
      ]
     },
@@ -1222,16 +1231,16 @@
      },
      "pBtts": 0.671,
      "odds": {
-      "h": 3.73,
-      "d": 4.33,
-      "a": 1.87,
+      "h": 3.77,
+      "d": 4.27,
+      "a": 1.88,
       "src": "Pinnacle"
      },
      "value": {
       "outcome": "1",
-      "edge": 0.0563,
+      "edge": 0.0584,
       "modelP": 0.3156,
-      "odds": 3.73
+      "odds": 3.77
      },
      "scorersHome": [
       {
@@ -1262,7 +1271,7 @@
       }
      ],
      "scorersPeriod": "Saison",
-     "analysis": "Bayer 04 Leverkusen ist bei SV Werder Bremen leicht favorisiert (46 % zu 32 %). In der Tabelle stehen sich Platz 6 und Platz 3 gegenüber. Die Form spricht für Bayer 04 Leverkusen: 4 Siege aus den letzten 5 Spielen, SV Werder Bremen holte nur 2. Heim-/Auswärtsbilanz: SV Werder Bremen gewann 3 der letzten 5 Heimspiele, Bayer 04 Leverkusen 3 der letzten 5 Auswärtsspiele. Das letzte Duell (2026) endete 1:0 (Bayer 04 Leverkusen – SV Werder Bremen). Das Modell erwartet ein torreiches Spiel (xG 1,6:1,9; über 2,5 Tore: 67 %, beide Teams treffen zu 67 %). Gefährlichste Torschützen: bei SV Werder Bremen N. Füllkrug (11 Tore) und bei Bayer 04 Leverkusen P. Schick (13 Tore). Quoten-Hinweis: Das Modell hält Tipp 1 (Quote 3,73) für 6 Prozentpunkte wahrscheinlicher als der Markt. Personal: SV Werder Bremen fehlen 14 Spieler (u.a. F. Agu); Bayer 04 Leverkusen fehlen 13 Spieler (u.a. E. Ben Seghir).",
+     "analysis": "Bayer 04 Leverkusen ist bei SV Werder Bremen leicht favorisiert (46 % zu 32 %). In der Tabelle stehen sich Platz 6 und Platz 3 gegenüber. Die Form spricht für Bayer 04 Leverkusen: 4 Siege aus den letzten 5 Spielen, SV Werder Bremen holte nur 2. Heim-/Auswärtsbilanz: SV Werder Bremen gewann 3 der letzten 5 Heimspiele, Bayer 04 Leverkusen 3 der letzten 5 Auswärtsspiele. Das letzte Duell (2026) endete 1:0 (Bayer 04 Leverkusen – SV Werder Bremen). Das Modell erwartet ein torreiches Spiel (xG 1,6:1,9; über 2,5 Tore: 67 %, beide Teams treffen zu 67 %). Gefährlichste Torschützen: bei SV Werder Bremen N. Füllkrug (11 Tore) und bei Bayer 04 Leverkusen P. Schick (13 Tore). Quoten-Hinweis: Das Modell hält Tipp 1 (Quote 3,77) für 6 Prozentpunkte wahrscheinlicher als der Markt. Personal: SV Werder Bremen fehlen 14 Spieler (u.a. F. Agu); Bayer 04 Leverkusen fehlen 13 Spieler (u.a. E. Ben Seghir).",
      "injuriesHome": [
       {
        "name": "F. Agu",
@@ -1515,8 +1524,8 @@
      },
      "pBtts": 0.5199,
      "odds": {
-      "h": 2.35,
-      "d": 3.4,
+      "h": 2.38,
+      "d": 3.35,
       "a": 2.45,
       "src": "PMU (FR)"
      },
@@ -1621,16 +1630,16 @@
      },
      "pBtts": 0.5766,
      "odds": {
-      "h": 1.95,
-      "d": 3.55,
+      "h": 1.96,
+      "d": 3.5,
       "a": 2.95,
       "src": "PMU (FR)"
      },
      "value": {
       "outcome": "1",
-      "edge": 0.0798,
+      "edge": 0.0826,
       "modelP": 0.5322,
-      "odds": 1.95
+      "odds": 1.96
      },
      "scorersHome": [
       {
@@ -1661,7 +1670,7 @@
       }
      ],
      "scorersPeriod": "Saison",
-     "analysis": "Eintracht Braunschweig ist gegen Karlsruher SC leicht favorisiert (53 % zu 24 %). In der Tabelle stehen sich Platz 12 und Platz 18 gegenüber. Heim-/Auswärtsbilanz: Eintracht Braunschweig gewann 2 der letzten 5 Heimspiele, Karlsruher SC 0 der letzten 5 Auswärtsspiele. Das letzte Duell (2026) endete 1:0 (Eintracht Braunschweig – Karlsruher SC). Das Modell erwartet ein torreiches Spiel (xG 1,8:1,2; über 2,5 Tore: 58 %, beide Teams treffen zu 58 %). Gefährlichste Torschützen: bei Eintracht Braunschweig J. Urbich (4 Tore) und bei Karlsruher SC Shio Fukuda (3 Tore). Quoten-Hinweis: Das Modell hält Tipp 1 (Quote 1,95) für 8 Prozentpunkte wahrscheinlicher als der Markt.",
+     "analysis": "Eintracht Braunschweig ist gegen Karlsruher SC leicht favorisiert (53 % zu 24 %). In der Tabelle stehen sich Platz 12 und Platz 18 gegenüber. Heim-/Auswärtsbilanz: Eintracht Braunschweig gewann 2 der letzten 5 Heimspiele, Karlsruher SC 0 der letzten 5 Auswärtsspiele. Das letzte Duell (2026) endete 1:0 (Eintracht Braunschweig – Karlsruher SC). Das Modell erwartet ein torreiches Spiel (xG 1,8:1,2; über 2,5 Tore: 58 %, beide Teams treffen zu 58 %). Gefährlichste Torschützen: bei Eintracht Braunschweig J. Urbich (4 Tore) und bei Karlsruher SC Shio Fukuda (3 Tore). Quoten-Hinweis: Das Modell hält Tipp 1 (Quote 1,96) für 8 Prozentpunkte wahrscheinlicher als der Markt.",
      "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: bestätigte Ausfälle, Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
     },
     {
@@ -1719,9 +1728,9 @@
      },
      "pBtts": 0.6467,
      "odds": {
-      "h": 1.75,
-      "d": 4.1,
-      "a": 4.1,
+      "h": 1.7,
+      "d": 4.3,
+      "a": 4.2,
       "src": "Tipico"
      },
      "value": null,
@@ -1755,7 +1764,13 @@
      ],
      "scorersPeriod": "Saison",
      "analysis": "Dynamo Dresden geht als klarer Favorit (59 %) in das Heimspiel gegen Energie Cottbus. In der Tabelle stehen sich Platz 11 und Platz 15 gegenüber. Heim-/Auswärtsbilanz: Dynamo Dresden gewann 3 der letzten 5 Heimspiele, Energie Cottbus 1 der letzten 5 Auswärtsspiele. Das Modell erwartet ein torreiches Spiel (xG 2,3:1,3; über 2,5 Tore: 69 %, beide Teams treffen zu 65 %). Gefährlichste Torschützen: bei Dynamo Dresden Ben Bobzien (3 Tore) und bei Energie Cottbus J. Butler (6 Tore).",
-     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: bestätigte Ausfälle, Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
+     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: bestätigte Ausfälle, Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren.",
+     "news": [
+      {
+       "title": "Wer überträgt Dynamo Dresden gegen Energie Cottbus heute live im Free-TV und Stream?",
+       "link": "https://www.kicker.de/wer-uebertraegt-dynamo-dresden-gegen-energie-cottbus-heute-live-im-free-tv-und-stream-1279615/artikel#omrss"
+      }
+     ]
     },
     {
      "kickoff": "2026-12-13T13:30:00+01:00",
@@ -1910,8 +1925,8 @@
      },
      "pBtts": 0.6814,
      "odds": {
-      "h": 3.8,
-      "d": 3.9,
+      "h": 3.6,
+      "d": 4.1,
       "a": 1.85,
       "src": "Tipico"
      },
@@ -2004,13 +2019,13 @@
      "pBtts": 0.4438,
      "odds": {
       "h": 3.2,
-      "d": 3.4,
-      "a": 1.89,
+      "d": 3.45,
+      "a": 1.88,
       "src": "PMU (FR)"
      },
      "value": {
       "outcome": "1",
-      "edge": 0.0833,
+      "edge": 0.083,
       "modelP": 0.3585,
       "odds": 3.2
      },
@@ -2124,16 +2139,16 @@
      },
      "pBtts": 0.6281,
      "odds": {
-      "h": 1.85,
-      "d": 3.8,
-      "a": 3.9,
+      "h": 1.83,
+      "d": 3.9,
+      "a": 3.7,
       "src": "Tipico"
      },
      "value": {
       "outcome": "2",
-      "edge": 0.1059,
+      "edge": 0.0959,
       "modelP": 0.3478,
-      "odds": 3.9
+      "odds": 3.7
      },
      "scorersHome": [
       {
@@ -2164,7 +2179,7 @@
       }
      ],
      "scorersPeriod": "Saison",
-     "analysis": "Zwischen Rot-Weiss Essen und MSV Duisburg deutet das Modell auf ein Duell auf Augenhöhe hin (Sieg Rot-Weiss Essen 41 %, Unentschieden 24 %, Sieg MSV Duisburg 35 %). In der Tabelle stehen sich Platz 3 und Platz 2 gegenüber. Heim-/Auswärtsbilanz: Rot-Weiss Essen gewann 4 der letzten 5 Heimspiele, MSV Duisburg 4 der letzten 5 Auswärtsspiele. Das letzte Duell (2026) endete 1:0 (Rot-Weiss Essen – MSV Duisburg). Das Modell erwartet ein torreiches Spiel (xG 1,7:1,5; über 2,5 Tore: 61 %, beide Teams treffen zu 63 %). Gefährlichste Torschützen: bei Rot-Weiss Essen S. Telalovic (4 Tore) und bei MSV Duisburg L. Lobinger (9 Tore). Quoten-Hinweis: Das Modell hält Tipp 2 (Quote 3,90) für 11 Prozentpunkte wahrscheinlicher als der Markt.",
+     "analysis": "Zwischen Rot-Weiss Essen und MSV Duisburg deutet das Modell auf ein Duell auf Augenhöhe hin (Sieg Rot-Weiss Essen 41 %, Unentschieden 24 %, Sieg MSV Duisburg 35 %). In der Tabelle stehen sich Platz 3 und Platz 2 gegenüber. Heim-/Auswärtsbilanz: Rot-Weiss Essen gewann 4 der letzten 5 Heimspiele, MSV Duisburg 4 der letzten 5 Auswärtsspiele. Das letzte Duell (2026) endete 1:0 (Rot-Weiss Essen – MSV Duisburg). Das Modell erwartet ein torreiches Spiel (xG 1,7:1,5; über 2,5 Tore: 61 %, beide Teams treffen zu 63 %). Gefährlichste Torschützen: bei Rot-Weiss Essen S. Telalovic (4 Tore) und bei MSV Duisburg L. Lobinger (9 Tore). Quoten-Hinweis: Das Modell hält Tipp 2 (Quote 3,70) für 10 Prozentpunkte wahrscheinlicher als der Markt.",
      "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: bestätigte Ausfälle, Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren.",
      "news": [
       {
@@ -2241,9 +2256,9 @@
      },
      "pBtts": 0.6153,
      "odds": {
-      "h": 1.75,
-      "d": 4.3,
-      "a": 3.9,
+      "h": 1.7,
+      "d": 4.1,
+      "a": 4.2,
       "src": "Tipico"
      },
      "value": null,
@@ -2347,14 +2362,14 @@
      },
      "pBtts": 0.6387,
      "odds": {
-      "h": 2.05,
-      "d": 3.8,
+      "h": 2.0,
+      "d": 3.9,
       "a": 3.2,
       "src": "Tipico"
      },
      "value": {
       "outcome": "2",
-      "edge": 0.0849,
+      "edge": 0.0864,
       "modelP": 0.3788,
       "odds": 3.2
      },
@@ -2387,7 +2402,7 @@
       }
      ],
      "scorersPeriod": "Saison",
-     "analysis": "Zwischen SV Waldhof Mannheim und Jahn Regensburg deutet das Modell auf ein Duell auf Augenhöhe hin (Sieg SV Waldhof Mannheim 39 %, Unentschieden 23 %, Sieg Jahn Regensburg 38 %). In der Tabelle stehen sich Platz 11 und Platz 14 gegenüber. Heim-/Auswärtsbilanz: SV Waldhof Mannheim gewann 3 der letzten 5 Heimspiele, Jahn Regensburg 0 der letzten 5 Auswärtsspiele. Das letzte Duell (2026) endete 1:0 (SV Waldhof Mannheim – Jahn Regensburg). Das Modell erwartet ein torreiches Spiel (xG 1,6:1,6; über 2,5 Tore: 62 %, beide Teams treffen zu 64 %). Gefährlichste Torschützen: bei SV Waldhof Mannheim T. Boyd (5 Tore) und bei Jahn Regensburg L. Hermes (7 Tore). Quoten-Hinweis: Das Modell hält Tipp 2 (Quote 3,20) für 8 Prozentpunkte wahrscheinlicher als der Markt.",
+     "analysis": "Zwischen SV Waldhof Mannheim und Jahn Regensburg deutet das Modell auf ein Duell auf Augenhöhe hin (Sieg SV Waldhof Mannheim 39 %, Unentschieden 23 %, Sieg Jahn Regensburg 38 %). In der Tabelle stehen sich Platz 11 und Platz 14 gegenüber. Heim-/Auswärtsbilanz: SV Waldhof Mannheim gewann 3 der letzten 5 Heimspiele, Jahn Regensburg 0 der letzten 5 Auswärtsspiele. Das letzte Duell (2026) endete 1:0 (SV Waldhof Mannheim – Jahn Regensburg). Das Modell erwartet ein torreiches Spiel (xG 1,6:1,6; über 2,5 Tore: 62 %, beide Teams treffen zu 64 %). Gefährlichste Torschützen: bei SV Waldhof Mannheim T. Boyd (5 Tore) und bei Jahn Regensburg L. Hermes (7 Tore). Quoten-Hinweis: Das Modell hält Tipp 2 (Quote 3,20) für 9 Prozentpunkte wahrscheinlicher als der Markt.",
      "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: bestätigte Ausfälle, Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
     },
     {
@@ -2446,7 +2461,7 @@
      "pBtts": 0.6567,
      "odds": {
       "h": 1.7,
-      "d": 4.3,
+      "d": 4.2,
       "a": 4.1,
       "src": "Tipico"
      },
@@ -2551,9 +2566,9 @@
      },
      "pBtts": 0.7241,
      "odds": {
-      "h": 5.2,
-      "d": 4.9,
-      "a": 1.5,
+      "h": 4.7,
+      "d": 4.7,
+      "a": 1.55,
       "src": "Tipico"
      },
      "value": null,
@@ -2646,14 +2661,14 @@
      "odds": {
       "h": 2.25,
       "d": 3.5,
-      "a": 3.0,
+      "a": 2.95,
       "src": "Tipico"
      },
      "value": {
       "outcome": "2",
-      "edge": 0.0745,
+      "edge": 0.0708,
       "modelP": 0.3879,
-      "odds": 3.0
+      "odds": 2.95
      },
      "scorersHome": [
       {
@@ -2684,7 +2699,7 @@
       }
      ],
      "scorersPeriod": "Saison",
-     "analysis": "Zwischen Preußen Münster und SV Meppen deutet das Modell auf ein Duell auf Augenhöhe hin (Sieg Preußen Münster 34 %, Unentschieden 27 %, Sieg SV Meppen 39 %). In der Tabelle stehen sich Platz 15 und Platz 13 gegenüber. Heim-/Auswärtsbilanz: Preußen Münster gewann 1 der letzten 5 Heimspiele, SV Meppen 1 der letzten 5 Auswärtsspiele. Das Modell erwartet eine offene Tor-Ausbeute (xG 1,2:1,3; über 2,5 Tore: 46 %, beide Teams treffen zu 51 %). Gefährlichste Torschützen: bei Preußen Münster Montell Ndikom (5 Tore) und bei SV Meppen Stefan Rankic (3 Tore). Quoten-Hinweis: Das Modell hält Tipp 2 (Quote 3,00) für 7 Prozentpunkte wahrscheinlicher als der Markt.",
+     "analysis": "Zwischen Preußen Münster und SV Meppen deutet das Modell auf ein Duell auf Augenhöhe hin (Sieg Preußen Münster 34 %, Unentschieden 27 %, Sieg SV Meppen 39 %). In der Tabelle stehen sich Platz 15 und Platz 13 gegenüber. Heim-/Auswärtsbilanz: Preußen Münster gewann 1 der letzten 5 Heimspiele, SV Meppen 1 der letzten 5 Auswärtsspiele. Das Modell erwartet eine offene Tor-Ausbeute (xG 1,2:1,3; über 2,5 Tore: 46 %, beide Teams treffen zu 51 %). Gefährlichste Torschützen: bei Preußen Münster Montell Ndikom (5 Tore) und bei SV Meppen Stefan Rankic (3 Tore). Quoten-Hinweis: Das Modell hält Tipp 2 (Quote 2,95) für 7 Prozentpunkte wahrscheinlicher als der Markt.",
      "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: bestätigte Ausfälle, Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
     },
     {
@@ -2743,13 +2758,13 @@
      "pBtts": 0.609,
      "odds": {
       "h": 3.1,
-      "d": 3.9,
+      "d": 3.8,
       "a": 2.1,
       "src": "Tipico"
      },
      "value": {
       "outcome": "2",
-      "edge": 0.2056,
+      "edge": 0.2085,
       "modelP": 0.6569,
       "odds": 2.1
      },
@@ -2841,13 +2856,13 @@
      "pBtts": 0.4295,
      "odds": {
       "h": 2.0,
-      "d": 3.8,
+      "d": 3.7,
       "a": 3.4,
       "src": "Tipico"
      },
      "value": {
       "outcome": "1",
-      "edge": 0.0858,
+      "edge": 0.0889,
       "modelP": 0.5587,
       "odds": 2.0
      },
@@ -3036,7 +3051,7 @@
       "S"
      ],
      "load14Home": 3,
-     "load14Away": 3,
+     "load14Away": 2,
      "posHome": 16,
      "posAway": 6,
      "nTeams": 20,
@@ -3067,9 +3082,9 @@
      },
      "pBtts": 0.4918,
      "odds": {
-      "h": 3.13,
-      "d": 3.56,
-      "a": 2.33,
+      "h": 3.29,
+      "d": 3.57,
+      "a": 2.27,
       "src": "Pinnacle"
      },
      "value": null,
@@ -3176,7 +3191,7 @@
       "U",
       "S"
      ],
-     "load14Home": 3,
+     "load14Home": 2,
      "load14Away": 3,
      "posHome": 17,
      "posAway": 12,
@@ -3195,16 +3210,16 @@
      },
      "pBtts": 0.6354,
      "odds": {
-      "h": 3.65,
-      "d": 3.66,
-      "a": 2.06,
+      "h": 3.68,
+      "d": 3.58,
+      "a": 2.11,
       "src": "Pinnacle"
      },
      "value": {
       "outcome": "1",
-      "edge": 0.0697,
+      "edge": 0.0699,
       "modelP": 0.335,
-      "odds": 3.65
+      "odds": 3.68
      },
      "scorersHome": [],
      "scorersAway": [
@@ -3214,7 +3229,7 @@
       }
      ],
      "scorersPeriod": "Saison",
-     "analysis": "Newcastle United ist bei Ipswich Town leicht favorisiert (43 % zu 34 %). In der Tabelle stehen sich Platz 17 und Platz 12 gegenüber. Die Form spricht für Newcastle United: 2 Siege aus den letzten 5 Spielen, Ipswich Town holte nur 0. Heim-/Auswärtsbilanz: Ipswich Town gewann 1 der letzten 5 Heimspiele, Newcastle United 2 der letzten 5 Auswärtsspiele. Das Modell erwartet ein torreiches Spiel (xG 1,5:1,7; über 2,5 Tore: 62 %, beide Teams treffen zu 64 %). Gefährlichste Torschützen: bei Newcastle United Harvey Barnes (6 Tore). Quoten-Hinweis: Das Modell hält Tipp 1 (Quote 3,65) für 7 Prozentpunkte wahrscheinlicher als der Markt. Personal: Ipswich Town fehlen 8 Spieler (u.a. A. Matusiwa); Newcastle United fehlen 13 Spieler (u.a. Joelinton).",
+     "analysis": "Newcastle United ist bei Ipswich Town leicht favorisiert (43 % zu 34 %). In der Tabelle stehen sich Platz 17 und Platz 12 gegenüber. Die Form spricht für Newcastle United: 2 Siege aus den letzten 5 Spielen, Ipswich Town holte nur 0. Heim-/Auswärtsbilanz: Ipswich Town gewann 1 der letzten 5 Heimspiele, Newcastle United 2 der letzten 5 Auswärtsspiele. Das Modell erwartet ein torreiches Spiel (xG 1,5:1,7; über 2,5 Tore: 62 %, beide Teams treffen zu 64 %). Gefährlichste Torschützen: bei Newcastle United Harvey Barnes (6 Tore). Quoten-Hinweis: Das Modell hält Tipp 1 (Quote 3,68) für 7 Prozentpunkte wahrscheinlicher als der Markt. Personal: Ipswich Town fehlen 8 Spieler (u.a. A. Matusiwa); Newcastle United fehlen 13 Spieler (u.a. Joelinton).",
      "injuriesHome": [
       {
        "name": "A. Matusiwa",
@@ -3306,7 +3321,7 @@
       "N"
      ],
      "load14Home": 3,
-     "load14Away": 3,
+     "load14Away": 2,
      "posHome": 3,
      "posAway": 5,
      "nTeams": 20,
@@ -3337,9 +3352,9 @@
      },
      "pBtts": 0.5189,
      "odds": {
-      "h": 1.85,
-      "d": 3.89,
-      "a": 4.29,
+      "h": 2.04,
+      "d": 3.68,
+      "a": 3.81,
       "src": "Pinnacle"
      },
      "value": null,
@@ -3479,9 +3494,9 @@
      },
      "pBtts": 0.6213,
      "odds": {
-      "h": 1.61,
-      "d": 4.68,
-      "a": 5.02,
+      "h": 1.64,
+      "d": 4.52,
+      "a": 4.98,
       "src": "Pinnacle"
      },
      "value": null,
@@ -3621,9 +3636,9 @@
      },
      "pBtts": 0.4258,
      "odds": {
-      "h": 1.63,
-      "d": 4.12,
-      "a": 5.56,
+      "h": 1.65,
+      "d": 4.15,
+      "a": 5.41,
       "src": "Pinnacle"
      },
      "value": null,
@@ -3767,9 +3782,9 @@
      },
      "pBtts": 0.4369,
      "odds": {
-      "h": 1.73,
-      "d": 4.05,
-      "a": 4.79,
+      "h": 1.7,
+      "d": 4.12,
+      "a": 4.91,
       "src": "Pinnacle"
      },
      "value": null,
@@ -3904,21 +3919,21 @@
      },
      "pBtts": 0.4066,
      "odds": {
-      "h": 3.82,
-      "d": 3.22,
+      "h": 3.86,
+      "d": 3.19,
       "a": 2.18,
       "src": "Pinnacle"
      },
      "value": {
       "outcome": "1",
-      "edge": 0.0765,
+      "edge": 0.0792,
       "modelP": 0.3304,
-      "odds": 3.82
+      "odds": 3.86
      },
      "scorersHome": [],
      "scorersAway": [],
      "scorersPeriod": "Saison",
-     "analysis": "Zwischen Sunderland und Nottingham Forest deutet das Modell auf ein Duell auf Augenhöhe hin (Sieg Sunderland 33 %, Unentschieden 31 %, Sieg Nottingham Forest 36 %). In der Tabelle stehen sich Platz 18 und Platz 15 gegenüber. Heim-/Auswärtsbilanz: Sunderland gewann 1 der letzten 5 Heimspiele, Nottingham Forest 0 der letzten 5 Auswärtsspiele. Das letzte Duell (2026) endete 0:5 (Sunderland – Nott'm Forest). Das Modell erwartet eher wenige Tore (xG 1,0:1,1; über 2,5 Tore: 33 %, beide Teams treffen zu 41 %). Quoten-Hinweis: Das Modell hält Tipp 1 (Quote 3,82) für 8 Prozentpunkte wahrscheinlicher als der Markt. Personal: Sunderland fehlen 15 Spieler (u.a. S. Adingra); Nottingham Forest fehlen 13 Spieler (u.a. R. Yates).",
+     "analysis": "Zwischen Sunderland und Nottingham Forest deutet das Modell auf ein Duell auf Augenhöhe hin (Sieg Sunderland 33 %, Unentschieden 31 %, Sieg Nottingham Forest 36 %). In der Tabelle stehen sich Platz 18 und Platz 15 gegenüber. Heim-/Auswärtsbilanz: Sunderland gewann 1 der letzten 5 Heimspiele, Nottingham Forest 0 der letzten 5 Auswärtsspiele. Das letzte Duell (2026) endete 0:5 (Sunderland – Nott'm Forest). Das Modell erwartet eher wenige Tore (xG 1,0:1,1; über 2,5 Tore: 33 %, beide Teams treffen zu 41 %). Quoten-Hinweis: Das Modell hält Tipp 1 (Quote 3,86) für 8 Prozentpunkte wahrscheinlicher als der Markt. Personal: Sunderland fehlen 15 Spieler (u.a. S. Adingra); Nottingham Forest fehlen 13 Spieler (u.a. R. Yates).",
      "injuriesHome": [
       {
        "name": "S. Adingra",
@@ -4009,8 +4024,8 @@
       "U",
       "U"
      ],
-     "load14Home": 3,
-     "load14Away": 3,
+     "load14Home": 2,
+     "load14Away": 2,
      "posHome": 14,
      "posAway": 11,
      "nTeams": 20,
@@ -4028,9 +4043,9 @@
      },
      "pBtts": 0.6535,
      "odds": {
-      "h": 4.0,
-      "d": 3.38,
-      "a": 2.06,
+      "h": 4.03,
+      "d": 3.49,
+      "a": 2.01,
       "src": "Pinnacle"
      },
      "value": null,
@@ -4134,7 +4149,7 @@
       "N"
      ],
      "load14Home": 3,
-     "load14Away": 3,
+     "load14Away": 2,
      "posHome": 20,
      "posAway": 19,
      "nTeams": 20,
@@ -4165,9 +4180,9 @@
      },
      "pBtts": 0.69,
      "odds": {
-      "h": 3.29,
-      "d": 3.89,
-      "a": 2.12,
+      "h": 3.12,
+      "d": 3.92,
+      "a": 2.2,
       "src": "Pinnacle"
      },
      "value": null,
@@ -4237,6 +4252,130 @@
       }
      ],
      "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Verletztenliste, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
+    },
+    {
+     "kickoff": "2026-12-14T21:00:00+01:00",
+     "home": "Hull City",
+     "away": "Tottenham Hotspur",
+     "homeIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
+     "awayIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
+     "matchday": null,
+     "roundName": null,
+     "formHome": [
+      "N",
+      "S",
+      "S",
+      "U",
+      "S"
+     ],
+     "formAway": [
+      "N",
+      "S",
+      "S",
+      "U",
+      "U"
+     ],
+     "formHomeH": [
+      "U",
+      "U",
+      "U",
+      "S",
+      "U"
+     ],
+     "formAwayA": [
+      "U",
+      "U",
+      "S",
+      "N",
+      "S"
+     ],
+     "load14Home": 3,
+     "load14Away": 3,
+     "posHome": 9,
+     "posAway": 10,
+     "nTeams": 20,
+     "h2h": [],
+     "prediction": {
+      "pHome": 0.5182,
+      "pDraw": 0.2739,
+      "pAway": 0.2079,
+      "pOver25": 0.3731,
+      "pBtts": 0.4084,
+      "xgHome": 1.41,
+      "xgAway": 0.78,
+      "tipScore": "1:0",
+      "confidence": "hoch"
+     },
+     "pBtts": 0.4084,
+     "odds": {
+      "h": 4.55,
+      "d": 3.75,
+      "a": 1.83,
+      "src": "Pinnacle"
+     },
+     "value": null,
+     "scorersHome": [
+      {
+       "name": "Oliver McBurnie",
+       "goals": 6
+      }
+     ],
+     "scorersAway": [],
+     "scorersPeriod": "Saison",
+     "analysis": "Hull City ist gegen Tottenham Hotspur leicht favorisiert (52 % zu 21 %). In der Tabelle stehen sich Platz 9 und Platz 10 gegenüber. Heim-/Auswärtsbilanz: Hull City gewann 1 der letzten 5 Heimspiele, Tottenham Hotspur 2 der letzten 5 Auswärtsspiele. Das Modell erwartet eher wenige Tore (xG 1,4:0,8; über 2,5 Tore: 37 %, beide Teams treffen zu 41 %). Gefährlichste Torschützen: bei Hull City Oliver McBurnie (6 Tore). Personal: Hull City fehlen 23 Spieler (u.a. J. Butland); Tottenham Hotspur fehlen 18 Spieler (u.a. M. Kudus).",
+     "injuriesHome": [
+      {
+       "name": "J. Butland",
+       "reason": "Arm Injury"
+      },
+      {
+       "name": "J. Gelhardt",
+       "reason": "Ankle Injury"
+      },
+      {
+       "name": "D. Gyabi",
+       "reason": "Groin Injury"
+      },
+      {
+       "name": "M. Jacob",
+       "reason": "Hip Injury"
+      },
+      {
+       "name": "H. Morita",
+       "reason": "Calf Injury"
+      },
+      {
+       "name": "O. Zambrano",
+       "reason": "Hamstring Injury"
+      }
+     ],
+     "injuriesAway": [
+      {
+       "name": "M. Kudus",
+       "reason": "Muscle Injury"
+      },
+      {
+       "name": "D. Kulusevski",
+       "reason": "Knee Injury"
+      },
+      {
+       "name": "P. Porro",
+       "reason": "Inactive"
+      },
+      {
+       "name": "P. M. Sarr",
+       "reason": "Injury"
+      },
+      {
+       "name": "M. van de Ven",
+       "reason": "Injury"
+      },
+      {
+       "name": "J. Maddison",
+       "reason": "Knock"
+      }
+     ],
+     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Verletztenliste, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
     }
    ],
    "seasonHasStarted": true,
@@ -4303,26 +4442,21 @@
      },
      "pBtts": 0.3752,
      "odds": {
-      "h": 2.71,
-      "d": 3.31,
-      "a": 2.79,
+      "h": 3.07,
+      "d": 3.18,
+      "a": 2.6,
       "src": "Pinnacle"
      },
      "value": {
       "outcome": "1",
-      "edge": 0.1568,
+      "edge": 0.1974,
       "modelP": 0.5152,
-      "odds": 2.71
+      "odds": 3.07
      },
-     "scorersHome": [
-      {
-       "name": "D. Maldini",
-       "goals": 5
-      }
-     ],
+     "scorersHome": [],
      "scorersAway": [],
      "scorersPeriod": "Saison",
-     "analysis": "Cagliari ist gegen Venezia leicht favorisiert (52 % zu 20 %). In der Tabelle stehen sich Platz 12 und Platz 17 gegenüber. Heim-/Auswärtsbilanz: Cagliari gewann 2 der letzten 5 Heimspiele, Venezia 0 der letzten 5 Auswärtsspiele. Das Modell erwartet eher wenige Tore (xG 1,3:0,7; über 2,5 Tore: 34 %, beide Teams treffen zu 38 %). Quoten-Hinweis: Das Modell hält Tipp 1 (Quote 2,71) für 16 Prozentpunkte wahrscheinlicher als der Markt. Personal: Cagliari fehlen 16 Spieler (u.a. A. Albarracin); Venezia fehlen 15 Spieler (u.a. A. Duncan).",
+     "analysis": "Cagliari ist gegen Venezia leicht favorisiert (52 % zu 20 %). In der Tabelle stehen sich Platz 12 und Platz 17 gegenüber. Heim-/Auswärtsbilanz: Cagliari gewann 2 der letzten 5 Heimspiele, Venezia 0 der letzten 5 Auswärtsspiele. Das Modell erwartet eher wenige Tore (xG 1,3:0,7; über 2,5 Tore: 34 %, beide Teams treffen zu 38 %). Quoten-Hinweis: Das Modell hält Tipp 1 (Quote 3,07) für 20 Prozentpunkte wahrscheinlicher als der Markt. Personal: Cagliari fehlen 16 Spieler (u.a. A. Albarracin); Venezia fehlen 15 Spieler (u.a. A. Duncan).",
      "injuriesHome": [
       {
        "name": "A. Albarracin",
@@ -4445,9 +4579,9 @@
      },
      "pBtts": 0.5069,
      "odds": {
-      "h": 2.65,
-      "d": 3.52,
-      "a": 2.71,
+      "h": 2.86,
+      "d": 3.37,
+      "a": 2.64,
       "src": "Pinnacle"
      },
      "value": null,
@@ -4578,8 +4712,8 @@
      "pBtts": 0.3973,
      "odds": {
       "h": 1.62,
-      "d": 4.04,
-      "a": 5.9,
+      "d": 4.07,
+      "a": 5.87,
       "src": "Pinnacle"
      },
      "value": null,
@@ -4682,7 +4816,7 @@
       "S",
       "N"
      ],
-     "load14Home": 2,
+     "load14Home": 1,
      "load14Away": 2,
      "posHome": 1,
      "posAway": 2,
@@ -4714,9 +4848,9 @@
      },
      "pBtts": 0.5215,
      "odds": {
-      "h": 3.65,
-      "d": 3.71,
-      "a": 2.05,
+      "h": 3.5,
+      "d": 3.64,
+      "a": 2.13,
       "src": "Pinnacle"
      },
      "value": null,
@@ -4824,8 +4958,8 @@
       "N",
       "U"
      ],
-     "load14Home": 2,
-     "load14Away": 2,
+     "load14Home": 1,
+     "load14Away": 1,
      "posHome": 3,
      "posAway": 13,
      "nTeams": 20,
@@ -4857,8 +4991,8 @@
      "pBtts": 0.6104,
      "odds": {
       "h": 1.24,
-      "d": 7.11,
-      "a": 10.98,
+      "d": 7.04,
+      "a": 10.8,
       "src": "Pinnacle"
      },
      "value": null,
@@ -4970,7 +5104,7 @@
       "N",
       "N"
      ],
-     "load14Home": 2,
+     "load14Home": 1,
      "load14Away": 2,
      "posHome": 20,
      "posAway": 16,
@@ -5002,9 +5136,9 @@
      },
      "pBtts": 0.4421,
      "odds": {
-      "h": 5.76,
-      "d": 4.33,
-      "a": 1.59,
+      "h": 5.71,
+      "d": 4.24,
+      "a": 1.6,
       "src": "Pinnacle"
      },
      "value": null,
@@ -5139,16 +5273,16 @@
      },
      "pBtts": 0.4588,
      "odds": {
-      "h": 2.29,
-      "d": 3.51,
-      "a": 3.22,
+      "h": 2.35,
+      "d": 3.45,
+      "a": 3.17,
       "src": "Pinnacle"
      },
      "value": {
       "outcome": "2",
-      "edge": 0.0621,
+      "edge": 0.057,
       "modelP": 0.363,
-      "odds": 3.22
+      "odds": 3.17
      },
      "scorersHome": [],
      "scorersAway": [
@@ -5166,7 +5300,7 @@
       }
      ],
      "scorersPeriod": "Saison",
-     "analysis": "Zwischen Napoli und AC Milan deutet das Modell auf ein Duell auf Augenhöhe hin (Sieg Napoli 35 %, Unentschieden 29 %, Sieg AC Milan 36 %). In der Tabelle stehen sich Platz 9 und Platz 4 gegenüber. Die Form spricht für AC Milan: 5 Siege aus den letzten 5 Spielen, Napoli holte nur 1. Heim-/Auswärtsbilanz: Napoli gewann 2 der letzten 5 Heimspiele, AC Milan 3 der letzten 5 Auswärtsspiele. Das letzte Duell (2026) endete 1:0 (Napoli – Milan). Das Modell erwartet eher wenige Tore (xG 1,1:1,1; über 2,5 Tore: 39 %, beide Teams treffen zu 46 %). Quoten-Hinweis: Das Modell hält Tipp 2 (Quote 3,22) für 6 Prozentpunkte wahrscheinlicher als der Markt. Personal: Napoli fehlen 21 Spieler (u.a. M. Folorunsho); AC Milan fehlen 16 Spieler (u.a. Y. Fofana).",
+     "analysis": "Zwischen Napoli und AC Milan deutet das Modell auf ein Duell auf Augenhöhe hin (Sieg Napoli 35 %, Unentschieden 29 %, Sieg AC Milan 36 %). In der Tabelle stehen sich Platz 9 und Platz 4 gegenüber. Die Form spricht für AC Milan: 5 Siege aus den letzten 5 Spielen, Napoli holte nur 1. Heim-/Auswärtsbilanz: Napoli gewann 2 der letzten 5 Heimspiele, AC Milan 3 der letzten 5 Auswärtsspiele. Das letzte Duell (2026) endete 1:0 (Napoli – Milan). Das Modell erwartet eher wenige Tore (xG 1,1:1,1; über 2,5 Tore: 39 %, beide Teams treffen zu 46 %). Quoten-Hinweis: Das Modell hält Tipp 2 (Quote 3,17) für 6 Prozentpunkte wahrscheinlicher als der Markt. Personal: Napoli fehlen 21 Spieler (u.a. M. Folorunsho); AC Milan fehlen 16 Spieler (u.a. Y. Fofana).",
      "injuriesHome": [
       {
        "name": "M. Folorunsho",
@@ -5220,6 +5354,272 @@
       }
      ],
      "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Verletztenliste, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
+    },
+    {
+     "kickoff": "2026-12-14T18:30:00+01:00",
+     "home": "Atalanta",
+     "away": "Genoa",
+     "homeIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/105.png",
+     "awayIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png",
+     "matchday": null,
+     "roundName": null,
+     "formHome": [
+      "N",
+      "S",
+      "U",
+      "S",
+      "U"
+     ],
+     "formAway": [
+      "S",
+      "N",
+      "S",
+      "N",
+      "U"
+     ],
+     "formHomeH": [
+      "N",
+      "S",
+      "U",
+      "N",
+      "U"
+     ],
+     "formAwayA": [
+      "N",
+      "N",
+      "S",
+      "S",
+      "N"
+     ],
+     "load14Home": 2,
+     "load14Away": 1,
+     "posHome": 10,
+     "posAway": 11,
+     "nTeams": 20,
+     "h2h": [
+      {
+       "date": "02.05.2026",
+       "home": "Atalanta",
+       "away": "Genoa",
+       "score": "0:0"
+      },
+      {
+       "date": "21.12.2025",
+       "home": "Genoa",
+       "away": "Atalanta",
+       "score": "0:1"
+      }
+     ],
+     "prediction": {
+      "pHome": 0.5429,
+      "pDraw": 0.2354,
+      "pAway": 0.2217,
+      "pOver25": 0.5264,
+      "pBtts": 0.5317,
+      "xgHome": 1.75,
+      "xgAway": 1.03,
+      "tipScore": "1:1",
+      "confidence": "hoch"
+     },
+     "pBtts": 0.5317,
+     "odds": {
+      "h": 1.88,
+      "d": 3.91,
+      "a": 4.1,
+      "src": "Pinnacle"
+     },
+     "value": null,
+     "scorersHome": [
+      {
+       "name": "Nikola Krstovic",
+       "goals": 9
+      }
+     ],
+     "scorersAway": [
+      {
+       "name": "Milutin Osmajic",
+       "goals": 6
+      }
+     ],
+     "scorersPeriod": "Saison",
+     "analysis": "Atalanta ist gegen Genoa leicht favorisiert (54 % zu 22 %). In der Tabelle stehen sich Platz 10 und Platz 11 gegenüber. Heim-/Auswärtsbilanz: Atalanta gewann 1 der letzten 5 Heimspiele, Genoa 2 der letzten 5 Auswärtsspiele. Das letzte Duell (2026) endete 0:0 (Atalanta – Genoa). Das Modell erwartet eine offene Tor-Ausbeute (xG 1,8:1,0; über 2,5 Tore: 53 %, beide Teams treffen zu 53 %). Gefährlichste Torschützen: bei Atalanta Nikola Krstovic (9 Tore) und bei Genoa Milutin Osmajic (6 Tore). Personal: Atalanta fehlen 14 Spieler (u.a. H. Ahanor); Genoa fehlen 14 Spieler (u.a. E. Havel).",
+     "injuriesHome": [
+      {
+       "name": "H. Ahanor",
+       "reason": "Muscle Injury"
+      },
+      {
+       "name": "T. Kristensen",
+       "reason": "Ankle Injury"
+      },
+      {
+       "name": "K. Sulemana",
+       "reason": "Jumpers Knee"
+      },
+      {
+       "name": "I. Hien",
+       "reason": "Muscle Bruise"
+      },
+      {
+       "name": "G. Gaetano",
+       "reason": "Red Card"
+      },
+      {
+       "name": "O. Kossounou",
+       "reason": "Thigh Injury"
+      }
+     ],
+     "injuriesAway": [
+      {
+       "name": "E. Havel",
+       "reason": "Thigh Injury"
+      },
+      {
+       "name": "H. J. Traore",
+       "reason": "Muscle Injury"
+      },
+      {
+       "name": "C. Drameh",
+       "reason": "Inactive"
+      },
+      {
+       "name": "L. Venturino",
+       "reason": "Jumpers Knee"
+      },
+      {
+       "name": "J. Vasquez",
+       "reason": "Red Card"
+      },
+      {
+       "name": "Amorim",
+       "reason": "Ankle Injury"
+      }
+     ],
+     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Verletztenliste, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
+    },
+    {
+     "kickoff": "2026-12-14T20:45:00+01:00",
+     "home": "Juventus",
+     "away": "Monza",
+     "homeIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
+     "awayIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
+     "matchday": null,
+     "roundName": null,
+     "formHome": [
+      "S",
+      "U",
+      "S",
+      "N",
+      "S"
+     ],
+     "formAway": [
+      "N",
+      "N",
+      "S",
+      "N",
+      "S"
+     ],
+     "formHomeH": [
+      "S",
+      "N",
+      "S",
+      "S",
+      "S"
+     ],
+     "formAwayA": [
+      "N",
+      "N",
+      "N",
+      "N",
+      "N"
+     ],
+     "load14Home": 2,
+     "load14Away": 2,
+     "posHome": 7,
+     "posAway": 14,
+     "nTeams": 20,
+     "h2h": [],
+     "prediction": {
+      "pHome": 0.7118,
+      "pDraw": 0.1607,
+      "pAway": 0.1271,
+      "pOver25": 0.7069,
+      "pBtts": 0.5983,
+      "xgHome": 2.62,
+      "xgAway": 1.04,
+      "tipScore": "2:1",
+      "confidence": "hoch"
+     },
+     "pBtts": 0.5983,
+     "odds": {
+      "h": 1.41,
+      "d": 5.09,
+      "a": 7.66,
+      "src": "Pinnacle"
+     },
+     "value": null,
+     "scorersHome": [],
+     "scorersAway": [
+      {
+       "name": "Gustavo Varela",
+       "goals": 12
+      }
+     ],
+     "scorersPeriod": "Saison",
+     "analysis": "Juventus geht als klarer Favorit (71 %) in das Heimspiel gegen Monza. In der Tabelle stehen sich Platz 7 und Platz 14 gegenüber. Heim-/Auswärtsbilanz: Juventus gewann 4 der letzten 5 Heimspiele, Monza 0 der letzten 5 Auswärtsspiele. Das Modell erwartet ein torreiches Spiel (xG 2,6:1,0; über 2,5 Tore: 71 %, beide Teams treffen zu 60 %). Gefährlichste Torschützen: bei Monza Gustavo Varela (12 Tore). Personal: Juventus fehlen 20 Spieler (u.a. M. Di Gregorio); Monza fehlen 17 Spieler (u.a. E. Akinsanmiro).",
+     "injuriesHome": [
+      {
+       "name": "M. Di Gregorio",
+       "reason": "Transfer negotiations"
+      },
+      {
+       "name": "J. Ekhator",
+       "reason": "Muscle Injury"
+      },
+      {
+       "name": "F. Gatti",
+       "reason": "Injury"
+      },
+      {
+       "name": "W. McKennie",
+       "reason": "Muscle Injury"
+      },
+      {
+       "name": "E. Zhegrova",
+       "reason": "Muscle Injury"
+      },
+      {
+       "name": "A. Cambiaso",
+       "reason": "Ankle Injury"
+      }
+     ],
+     "injuriesAway": [
+      {
+       "name": "E. Akinsanmiro",
+       "reason": "Muscle Injury"
+      },
+      {
+       "name": "L. Colombo",
+       "reason": "Injury"
+      },
+      {
+       "name": "D. Mota",
+       "reason": "Suspended"
+      },
+      {
+       "name": "D. Thiam",
+       "reason": "Yellow Cards"
+      },
+      {
+       "name": "I. Toure",
+       "reason": "Knee Injury"
+      },
+      {
+       "name": "G. Varela",
+       "reason": "Thigh Injury"
+      }
+     ],
+     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Verletztenliste, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
     }
    ],
    "seasonHasStarted": true,
@@ -5268,7 +5668,7 @@
       "S"
      ],
      "load14Home": 1,
-     "load14Away": 2,
+     "load14Away": 1,
      "posHome": 18,
      "posAway": 9,
      "nTeams": 20,
@@ -5299,9 +5699,9 @@
      },
      "pBtts": 0.5767,
      "odds": {
-      "h": 2.73,
-      "d": 3.45,
-      "a": 2.68,
+      "h": 2.8,
+      "d": 3.49,
+      "a": 2.59,
       "src": "Pinnacle"
      },
      "value": null,
@@ -5405,7 +5805,7 @@
       "S"
      ],
      "load14Home": 2,
-     "load14Away": 2,
+     "load14Away": 1,
      "posHome": 8,
      "posAway": 13,
      "nTeams": 20,
@@ -5436,9 +5836,9 @@
      },
      "pBtts": 0.5181,
      "odds": {
-      "h": 1.66,
-      "d": 4.39,
-      "a": 4.93,
+      "h": 1.71,
+      "d": 4.33,
+      "a": 4.61,
       "src": "Pinnacle"
      },
      "value": null,
@@ -5546,7 +5946,7 @@
       "S",
       "S"
      ],
-     "load14Home": 2,
+     "load14Home": 1,
      "load14Away": 3,
      "posHome": 20,
      "posAway": 1,
@@ -5565,9 +5965,9 @@
      },
      "pBtts": 0.5021,
      "odds": {
-      "h": 18.12,
-      "d": 12.2,
-      "a": 1.11,
+      "h": 13.86,
+      "d": 9.17,
+      "a": 1.17,
       "src": "Pinnacle"
      },
      "value": null,
@@ -5683,7 +6083,7 @@
       "S",
       "S"
      ],
-     "load14Home": 2,
+     "load14Home": 1,
      "load14Away": 1,
      "posHome": 4,
      "posAway": 10,
@@ -5702,9 +6102,9 @@
      },
      "pBtts": 0.7124,
      "odds": {
-      "h": 1.43,
-      "d": 5.57,
-      "a": 6.34,
+      "h": 1.49,
+      "d": 5.25,
+      "a": 5.75,
       "src": "Pinnacle"
      },
      "value": null,
@@ -5807,7 +6207,7 @@
       "S",
       "S"
      ],
-     "load14Home": 3,
+     "load14Home": 2,
      "load14Away": 2,
      "posHome": 3,
      "posAway": 15,
@@ -5840,8 +6240,8 @@
      "pBtts": 0.5072,
      "odds": {
       "h": 1.33,
-      "d": 5.7,
-      "a": 9.18,
+      "d": 5.66,
+      "a": 9.36,
       "src": "Pinnacle"
      },
      "value": null,
@@ -5937,7 +6337,7 @@
       "S"
      ],
      "load14Home": 0,
-     "load14Away": 2,
+     "load14Away": 1,
      "posHome": null,
      "posAway": 6,
      "nTeams": 20,
@@ -6052,7 +6452,7 @@
      "pBtts": 0.445,
      "odds": {
       "h": 1.56,
-      "d": 4.37,
+      "d": 4.36,
       "a": 6.02,
       "src": "Pinnacle"
      },
@@ -6156,7 +6556,7 @@
       "N",
       "U"
      ],
-     "load14Home": 3,
+     "load14Home": 2,
      "load14Away": 2,
      "posHome": 2,
      "posAway": 11,
@@ -6188,9 +6588,9 @@
      },
      "pBtts": 0.431,
      "odds": {
-      "h": 1.14,
-      "d": 9.77,
-      "a": 16.21,
+      "h": 1.12,
+      "d": 10.77,
+      "a": 19.14,
       "src": "Pinnacle"
      },
      "value": null,
@@ -6258,6 +6658,143 @@
       {
        "name": "A. Bonel",
        "reason": "Inactive"
+      }
+     ],
+     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Verletztenliste, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
+    },
+    {
+     "kickoff": "2026-12-14T21:00:00+01:00",
+     "home": "Espanyol",
+     "away": "Celta Vigo",
+     "homeIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
+     "awayIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/85.png",
+     "matchday": null,
+     "roundName": null,
+     "formHome": [
+      "S",
+      "U",
+      "S",
+      "U",
+      "U"
+     ],
+     "formAway": [
+      "N",
+      "U",
+      "N",
+      "N",
+      "N"
+     ],
+     "formHomeH": [
+      "U",
+      "N",
+      "N",
+      "U",
+      "U"
+     ],
+     "formAwayA": [
+      "U",
+      "U",
+      "N",
+      "N",
+      "N"
+     ],
+     "load14Home": 2,
+     "load14Away": 2,
+     "posHome": 14,
+     "posAway": 16,
+     "nTeams": 20,
+     "h2h": [
+      {
+       "date": "14.02.2026",
+       "home": "Espanol",
+       "away": "Celta",
+       "score": "2:2"
+      },
+      {
+       "date": "30.11.2025",
+       "home": "Celta",
+       "away": "Espanol",
+       "score": "0:1"
+      }
+     ],
+     "prediction": {
+      "pHome": 0.3815,
+      "pDraw": 0.309,
+      "pAway": 0.3095,
+      "pOver25": 0.319,
+      "pBtts": 0.3941,
+      "xgHome": 1.06,
+      "xgAway": 0.92,
+      "tipScore": "1:0",
+      "confidence": "hoch"
+     },
+     "pBtts": 0.3941,
+     "odds": {
+      "h": 2.64,
+      "d": 3.18,
+      "a": 2.97,
+      "src": "Pinnacle"
+     },
+     "value": null,
+     "scorersHome": [
+      {
+       "name": "Roberto Fernández",
+       "goals": 8
+      }
+     ],
+     "scorersAway": [],
+     "scorersPeriod": "Saison",
+     "analysis": "Zwischen Espanyol und Celta Vigo deutet das Modell auf ein Duell auf Augenhöhe hin (Sieg Espanyol 38 %, Unentschieden 31 %, Sieg Celta Vigo 31 %). In der Tabelle stehen sich Platz 14 und Platz 16 gegenüber. Die Form spricht für Espanyol: 2 Siege aus den letzten 5 Spielen, Celta Vigo holte nur 0. Heim-/Auswärtsbilanz: Espanyol gewann 0 der letzten 5 Heimspiele, Celta Vigo 0 der letzten 5 Auswärtsspiele. Das letzte Duell (2026) endete 2:2 (Espanol – Celta). Das Modell erwartet eher wenige Tore (xG 1,1:0,9; über 2,5 Tore: 32 %, beide Teams treffen zu 39 %). Gefährlichste Torschützen: bei Espanyol Roberto Fernández (8 Tore). Personal: Espanyol fehlen 14 Spieler (u.a. K. Garcia); Celta Vigo fehlen 17 Spieler (u.a. C. Perez).",
+     "injuriesHome": [
+      {
+       "name": "K. Garcia",
+       "reason": "Hamstring Injury"
+      },
+      {
+       "name": "J. Puado",
+       "reason": "Knee Injury"
+      },
+      {
+       "name": "L. Cabrera",
+       "reason": "Red Card"
+      },
+      {
+       "name": "B. Zaragoza",
+       "reason": "Knee Injury"
+      },
+      {
+       "name": "A. Gorosabel",
+       "reason": "Injury"
+      },
+      {
+       "name": "Jofre",
+       "reason": "Groin Injury"
+      }
+     ],
+     "injuriesAway": [
+      {
+       "name": "C. Perez",
+       "reason": "Inactive"
+      },
+      {
+       "name": "M. Vecino",
+       "reason": "Knee Injury"
+      },
+      {
+       "name": "B. Iglesias",
+       "reason": "Muscle Injury"
+      },
+      {
+       "name": "A. Febas",
+       "reason": "Ribs Injury"
+      },
+      {
+       "name": "M. Alonso",
+       "reason": "Red Card"
+      },
+      {
+       "name": "A. Antanon",
+       "reason": "Ankle Injury"
       }
      ],
      "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Verletztenliste, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
@@ -6488,7 +7025,7 @@
      "odds": {
       "h": 1.91,
       "d": 3.4,
-      "a": 3.7,
+      "a": 3.6,
       "src": "William Hill"
      },
      "value": null,
@@ -6527,7 +7064,7 @@
       "S"
      ],
      "formAwayA": [],
-     "load14Home": 2,
+     "load14Home": 1,
      "load14Away": 0,
      "posHome": 9,
      "posAway": null,
@@ -6594,7 +7131,7 @@
       "U",
       "N"
      ],
-     "load14Home": 3,
+     "load14Home": 2,
      "load14Away": 2,
      "posHome": 8,
      "posAway": 10,
@@ -6680,7 +7217,7 @@
       "N"
      ],
      "load14Home": 3,
-     "load14Away": 2,
+     "load14Away": 1,
      "posHome": 3,
      "posAway": 4,
      "nTeams": 22,
@@ -6852,7 +7389,7 @@
       "N"
      ],
      "load14Home": 3,
-     "load14Away": 2,
+     "load14Away": 1,
      "posHome": 7,
      "posAway": 5,
      "nTeams": 22,
@@ -6870,16 +7407,16 @@
      },
      "pBtts": 0.2661,
      "odds": {
-      "h": 1.64,
-      "d": 3.75,
+      "h": 1.65,
+      "d": 3.65,
       "a": 5.4,
       "src": "Unibet (SE)"
      },
      "value": {
       "outcome": "X",
-      "edge": 0.098,
+      "edge": 0.092,
       "modelP": 0.3492,
-      "odds": 3.75
+      "odds": 3.65
      },
      "scorersHome": [
       {
@@ -6894,7 +7431,7 @@
       }
      ],
      "scorersPeriod": "Saison",
-     "analysis": "Mallorca ist gegen Burgos leicht favorisiert (45 % zu 20 %). In der Tabelle stehen sich Platz 7 und Platz 5 gegenüber. Die Form spricht für Burgos: 3 Siege aus den letzten 5 Spielen, Mallorca holte nur 1. Heim-/Auswärtsbilanz: Mallorca gewann 2 der letzten 5 Heimspiele, Burgos 2 der letzten 5 Auswärtsspiele. Das Modell erwartet eher wenige Tore (xG 1,0:0,6; über 2,5 Tore: 20 %, beide Teams treffen zu 27 %). Gefährlichste Torschützen: bei Mallorca Fuentes (7 Tore). Quoten-Hinweis: Das Modell hält Tipp X (Quote 3,75) für 10 Prozentpunkte wahrscheinlicher als der Markt.",
+     "analysis": "Mallorca ist gegen Burgos leicht favorisiert (45 % zu 20 %). In der Tabelle stehen sich Platz 7 und Platz 5 gegenüber. Die Form spricht für Burgos: 3 Siege aus den letzten 5 Spielen, Mallorca holte nur 1. Heim-/Auswärtsbilanz: Mallorca gewann 2 der letzten 5 Heimspiele, Burgos 2 der letzten 5 Auswärtsspiele. Das Modell erwartet eher wenige Tore (xG 1,0:0,6; über 2,5 Tore: 20 %, beide Teams treffen zu 27 %). Gefährlichste Torschützen: bei Mallorca Fuentes (7 Tore). Quoten-Hinweis: Das Modell hält Tipp X (Quote 3,65) für 9 Prozentpunkte wahrscheinlicher als der Markt.",
      "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: bestätigte Ausfälle, Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
     },
     {
@@ -6933,8 +7470,8 @@
       "N",
       "S"
      ],
-     "load14Home": 2,
-     "load14Away": 3,
+     "load14Home": 1,
+     "load14Away": 2,
      "posHome": 12,
      "posAway": 11,
      "nTeams": 22,
@@ -6954,7 +7491,7 @@
      "odds": {
       "h": 1.93,
       "d": 3.35,
-      "a": 4.1,
+      "a": 4.0,
       "src": "Unibet (NL)"
      },
      "value": null,
@@ -6972,6 +7509,82 @@
      ],
      "scorersPeriod": "Saison",
      "analysis": "Real Valladolid ist gegen Tenerife leicht favorisiert (45 % zu 29 %). In der Tabelle stehen sich Platz 12 und Platz 11 gegenüber. Heim-/Auswärtsbilanz: Real Valladolid gewann 3 der letzten 5 Heimspiele, Tenerife 1 der letzten 5 Auswärtsspiele. Das Modell erwartet eine offene Tor-Ausbeute (xG 1,4:1,1; über 2,5 Tore: 46 %, beide Teams treffen zu 51 %). Gefährlichste Torschützen: bei Tenerife Enric Gallego (9 Tore).",
+     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: bestätigte Ausfälle, Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
+    },
+    {
+     "kickoff": "2026-12-14T20:30:00+01:00",
+     "home": "Eldense",
+     "away": "FC Andorra",
+     "homeIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/7320.png",
+     "awayIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/20179.png",
+     "matchday": null,
+     "roundName": null,
+     "formHome": [
+      "N",
+      "S",
+      "N",
+      "S",
+      "U"
+     ],
+     "formAway": [
+      "N",
+      "N",
+      "N",
+      "S",
+      "S"
+     ],
+     "formHomeH": [
+      "S",
+      "S",
+      "N",
+      "S",
+      "S"
+     ],
+     "formAwayA": [
+      "U",
+      "N",
+      "U",
+      "N",
+      "N"
+     ],
+     "load14Home": 1,
+     "load14Away": 2,
+     "posHome": 15,
+     "posAway": 18,
+     "nTeams": 22,
+     "h2h": [],
+     "prediction": {
+      "pHome": 0.4144,
+      "pDraw": 0.252,
+      "pAway": 0.3336,
+      "pOver25": 0.5292,
+      "pBtts": 0.5646,
+      "xgHome": 1.49,
+      "xgAway": 1.31,
+      "tipScore": "1:1",
+      "confidence": "hoch"
+     },
+     "pBtts": 0.5646,
+     "odds": {
+      "h": 2.32,
+      "d": 3.15,
+      "a": 2.9,
+      "src": "Betsson"
+     },
+     "value": null,
+     "scorersHome": [],
+     "scorersAway": [
+      {
+       "name": "Jordi Cano",
+       "goals": 5
+      },
+      {
+       "name": "Hugo López",
+       "goals": 5
+      }
+     ],
+     "scorersPeriod": "Saison",
+     "analysis": "Eldense ist gegen FC Andorra leicht favorisiert (42 % zu 33 %). In der Tabelle stehen sich Platz 15 und Platz 18 gegenüber. Heim-/Auswärtsbilanz: Eldense gewann 4 der letzten 5 Heimspiele, FC Andorra 0 der letzten 5 Auswärtsspiele. Das Modell erwartet eine offene Tor-Ausbeute (xG 1,5:1,3; über 2,5 Tore: 53 %, beide Teams treffen zu 56 %).",
      "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: bestätigte Ausfälle, Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
     }
    ],
@@ -7058,9 +7671,9 @@
      },
      "pBtts": 0.6132,
      "odds": {
-      "h": 1.44,
-      "d": 5.42,
-      "a": 6.46,
+      "h": 1.51,
+      "d": 4.88,
+      "a": 5.94,
       "src": "Pinnacle"
      },
      "value": null,
@@ -7168,8 +7781,8 @@
       "N",
       "S"
      ],
-     "load14Home": 2,
-     "load14Away": 2,
+     "load14Home": 1,
+     "load14Away": 1,
      "posHome": 17,
      "posAway": 14,
      "nTeams": 18,
@@ -7200,16 +7813,16 @@
      },
      "pBtts": 0.5787,
      "odds": {
-      "h": 3.95,
-      "d": 3.82,
-      "a": 1.93,
+      "h": 3.92,
+      "d": 3.73,
+      "a": 1.96,
       "src": "Pinnacle"
      },
      "value": {
       "outcome": "2",
-      "edge": 0.0781,
+      "edge": 0.0859,
       "modelP": 0.5796,
-      "odds": 1.93
+      "odds": 1.96
      },
      "scorersHome": [],
      "scorersAway": [
@@ -7219,7 +7832,7 @@
       }
      ],
      "scorersPeriod": "Saison",
-     "analysis": "Strasbourg reist als klarer Favorit (58 %) zu Angers. In der Tabelle stehen sich Platz 17 und Platz 14 gegenüber. Die Form spricht für Strasbourg: 2 Siege aus den letzten 5 Spielen, Angers holte nur 0. Heim-/Auswärtsbilanz: Angers gewann 1 der letzten 5 Heimspiele, Strasbourg 1 der letzten 5 Auswärtsspiele. Das letzte Duell (2026) endete 1:1 (Angers – Strasbourg). Das Modell erwartet ein torreiches Spiel (xG 1,1:2,0; über 2,5 Tore: 60 %, beide Teams treffen zu 58 %). Quoten-Hinweis: Das Modell hält Tipp 2 (Quote 1,93) für 8 Prozentpunkte wahrscheinlicher als der Markt. Personal: Angers fehlen 10 Spieler (u.a. H. Belkebla); Strasbourg fehlen 15 Spieler (u.a. B. Chilwell).",
+     "analysis": "Strasbourg reist als klarer Favorit (58 %) zu Angers. In der Tabelle stehen sich Platz 17 und Platz 14 gegenüber. Die Form spricht für Strasbourg: 2 Siege aus den letzten 5 Spielen, Angers holte nur 0. Heim-/Auswärtsbilanz: Angers gewann 1 der letzten 5 Heimspiele, Strasbourg 1 der letzten 5 Auswärtsspiele. Das letzte Duell (2026) endete 1:1 (Angers – Strasbourg). Das Modell erwartet ein torreiches Spiel (xG 1,1:2,0; über 2,5 Tore: 60 %, beide Teams treffen zu 58 %). Quoten-Hinweis: Das Modell hält Tipp 2 (Quote 1,96) für 9 Prozentpunkte wahrscheinlicher als der Markt. Personal: Angers fehlen 10 Spieler (u.a. H. Belkebla); Strasbourg fehlen 15 Spieler (u.a. B. Chilwell).",
      "injuriesHome": [
       {
        "name": "H. Belkebla",
@@ -7311,7 +7924,7 @@
       "N"
      ],
      "load14Home": 1,
-     "load14Away": 2,
+     "load14Away": 1,
      "posHome": 7,
      "posAway": 16,
      "nTeams": 18,
@@ -7329,16 +7942,16 @@
      },
      "pBtts": 0.5051,
      "odds": {
-      "h": 1.78,
+      "h": 1.76,
       "d": 3.97,
-      "a": 4.6,
+      "a": 4.72,
       "src": "Pinnacle"
      },
      "value": {
       "outcome": "1",
-      "edge": 0.1091,
+      "edge": 0.1034,
       "modelP": 0.654,
-      "odds": 1.78
+      "odds": 1.76
      },
      "scorersHome": [
       {
@@ -7348,7 +7961,7 @@
      ],
      "scorersAway": [],
      "scorersPeriod": "Saison",
-     "analysis": "Brest geht als klarer Favorit (65 %) in das Heimspiel gegen Troyes. In der Tabelle stehen sich Platz 7 und Platz 16 gegenüber. Die Form spricht für Brest: 4 Siege aus den letzten 5 Spielen, Troyes holte nur 2. Heim-/Auswärtsbilanz: Brest gewann 3 der letzten 5 Heimspiele, Troyes 0 der letzten 5 Auswärtsspiele. Das Modell erwartet ein torreiches Spiel (xG 2,1:0,9; über 2,5 Tore: 56 %, beide Teams treffen zu 51 %). Gefährlichste Torschützen: bei Brest Ludovic Ajorque (6 Tore). Quoten-Hinweis: Das Modell hält Tipp 1 (Quote 1,78) für 11 Prozentpunkte wahrscheinlicher als der Markt. Personal: Brest fehlen 9 Spieler (u.a. H. Magnetti); Troyes fehlen 12 Spieler (u.a. I. Boura).",
+     "analysis": "Brest geht als klarer Favorit (65 %) in das Heimspiel gegen Troyes. In der Tabelle stehen sich Platz 7 und Platz 16 gegenüber. Die Form spricht für Brest: 4 Siege aus den letzten 5 Spielen, Troyes holte nur 2. Heim-/Auswärtsbilanz: Brest gewann 3 der letzten 5 Heimspiele, Troyes 0 der letzten 5 Auswärtsspiele. Das Modell erwartet ein torreiches Spiel (xG 2,1:0,9; über 2,5 Tore: 56 %, beide Teams treffen zu 51 %). Gefährlichste Torschützen: bei Brest Ludovic Ajorque (6 Tore). Quoten-Hinweis: Das Modell hält Tipp 1 (Quote 1,76) für 10 Prozentpunkte wahrscheinlicher als der Markt. Personal: Brest fehlen 9 Spieler (u.a. H. Magnetti); Troyes fehlen 12 Spieler (u.a. I. Boura).",
      "injuriesHome": [
       {
        "name": "H. Magnetti",
@@ -7439,8 +8052,8 @@
       "S",
       "U"
      ],
-     "load14Home": 2,
-     "load14Away": 2,
+     "load14Home": 1,
+     "load14Away": 1,
      "posHome": 18,
      "posAway": 13,
      "nTeams": 18,
@@ -7458,12 +8071,17 @@
      },
      "pBtts": 0.5225,
      "odds": {
-      "h": 2.77,
-      "d": 3.47,
-      "a": 2.63,
+      "h": 2.68,
+      "d": 3.33,
+      "a": 2.8,
       "src": "Pinnacle"
      },
-     "value": null,
+     "value": {
+      "outcome": "2",
+      "edge": 0.0667,
+      "modelP": 0.4132,
+      "odds": 2.8
+     },
      "scorersHome": [
       {
        "name": "J. Maja",
@@ -7477,7 +8095,7 @@
       }
      ],
      "scorersPeriod": "Saison",
-     "analysis": "Le Mans ist bei Le Havre AC leicht favorisiert (42 % zu 32 %). In der Tabelle stehen sich Platz 18 und Platz 13 gegenüber. Heim-/Auswärtsbilanz: Le Havre AC gewann 0 der letzten 5 Heimspiele, Le Mans 1 der letzten 5 Auswärtsspiele. Das Modell erwartet eine offene Tor-Ausbeute (xG 1,2:1,4; über 2,5 Tore: 48 %, beide Teams treffen zu 52 %). Gefährlichste Torschützen: bei Le Mans Louis Mafouta (6 Tore). Personal: Le Havre AC fehlen 20 Spieler (u.a. A. Toure); Le Mans fehlen 17 Spieler (u.a. H. Voyer).",
+     "analysis": "Le Mans ist bei Le Havre AC leicht favorisiert (42 % zu 32 %). In der Tabelle stehen sich Platz 18 und Platz 13 gegenüber. Heim-/Auswärtsbilanz: Le Havre AC gewann 0 der letzten 5 Heimspiele, Le Mans 1 der letzten 5 Auswärtsspiele. Das Modell erwartet eine offene Tor-Ausbeute (xG 1,2:1,4; über 2,5 Tore: 48 %, beide Teams treffen zu 52 %). Gefährlichste Torschützen: bei Le Mans Louis Mafouta (6 Tore). Quoten-Hinweis: Das Modell hält Tipp 2 (Quote 2,80) für 7 Prozentpunkte wahrscheinlicher als der Markt. Personal: Le Havre AC fehlen 20 Spieler (u.a. A. Toure); Le Mans fehlen 17 Spieler (u.a. H. Voyer).",
      "injuriesHome": [
       {
        "name": "A. Toure",
@@ -7568,8 +8186,8 @@
       "N",
       "S"
      ],
-     "load14Home": 2,
-     "load14Away": 2,
+     "load14Home": 1,
+     "load14Away": 1,
      "posHome": 8,
      "posAway": 12,
      "nTeams": 18,
@@ -7600,14 +8218,14 @@
      },
      "pBtts": 0.6024,
      "odds": {
-      "h": 2.38,
-      "d": 3.69,
+      "h": 2.4,
+      "d": 3.66,
       "a": 2.94,
       "src": "Pinnacle"
      },
      "value": {
       "outcome": "2",
-      "edge": 0.1794,
+      "edge": 0.179,
       "modelP": 0.5092,
       "odds": 2.94
      },
@@ -7628,7 +8246,7 @@
       }
      ],
      "scorersPeriod": "Saison",
-     "analysis": "Lens ist bei Nice leicht favorisiert (51 % zu 26 %). In der Tabelle stehen sich Platz 8 und Platz 11 gegenüber. Die Form spricht für Nice: 3 Siege aus den letzten 5 Spielen, Lens holte nur 1. Heim-/Auswärtsbilanz: Nice gewann 4 der letzten 5 Heimspiele, Lens 2 der letzten 5 Auswärtsspiele. Das letzte Duell (2026) endete 1:1 (Nice – Lens). Das Modell erwartet ein torreiches Spiel (xG 1,3:1,8; über 2,5 Tore: 60 %, beide Teams treffen zu 60 %). Gefährlichste Torschützen: bei Nice Elye Wahi (9 Tore). Quoten-Hinweis: Das Modell hält Tipp 2 (Quote 2,94) für 18 Prozentpunkte wahrscheinlicher als der Markt. Personal: Nice fehlen 11 Spieler (u.a. T. Moffi); Lens fehlen 20 Spieler (u.a. K. Antonio).",
+     "analysis": "Lens ist bei Nice leicht favorisiert (51 % zu 26 %). In der Tabelle stehen sich Platz 8 und Platz 11 gegenüber. Die Form spricht für Nice: 3 Siege aus den letzten 5 Spielen, Lens holte nur 1. Heim-/Auswärtsbilanz: Nice gewann 4 der letzten 5 Heimspiele, Lens 2 der letzten 5 Auswärtsspiele. Das letzte Duell (2026) endete 1:1 (Nice – Lens). Das Modell erwartet ein torreiches Spiel (xG 1,3:1,8; über 2,5 Tore: 60 %, beide Teams treffen zu 60 %). Gefährlichste Torschützen: bei Nice Elye Wahi (9 Tore). Quoten-Hinweis: Das Modell hält Tipp 2 (Quote 2,94) für 18 Prozentpunkte wahrscheinlicher als der Markt. Personal: Nice fehlen 11 Spieler (u.a. T. Moffi); Lens fehlen 21 Spieler (u.a. K. Antonio).",
      "injuriesHome": [
       {
        "name": "T. Moffi",
@@ -7719,8 +8337,8 @@
       "S",
       "N"
      ],
-     "load14Home": 2,
-     "load14Away": 2,
+     "load14Home": 1,
+     "load14Away": 1,
      "posHome": 10,
      "posAway": 6,
      "nTeams": 18,
@@ -7751,9 +8369,9 @@
      },
      "pBtts": 0.3631,
      "odds": {
-      "h": 3.03,
-      "d": 3.29,
-      "a": 2.53,
+      "h": 3.07,
+      "d": 3.2,
+      "a": 2.55,
       "src": "Pinnacle"
      },
      "value": null,
@@ -7967,16 +8585,16 @@
      },
      "pBtts": 0.5875,
      "odds": {
-      "h": 2.22,
-      "d": 3.61,
-      "a": 3.3,
+      "h": 2.2,
+      "d": 3.52,
+      "a": 3.42,
       "src": "Pinnacle"
      },
      "value": {
       "outcome": "2",
-      "edge": 0.0531,
+      "edge": 0.0636,
       "modelP": 0.3472,
-      "odds": 3.3
+      "odds": 3.42
      },
      "scorersHome": [
       {
@@ -7991,7 +8609,7 @@
       }
      ],
      "scorersPeriod": "Saison",
-     "analysis": "Zwischen Lyon und Marseille deutet das Modell auf ein Duell auf Augenhöhe hin (Sieg Lyon 40 %, Unentschieden 25 %, Sieg Marseille 35 %). In der Tabelle stehen sich Platz 4 und Platz 2 gegenüber. Heim-/Auswärtsbilanz: Lyon gewann 4 der letzten 5 Heimspiele, Marseille 4 der letzten 5 Auswärtsspiele. Das letzte Duell (2026) endete 3:2 (Marseille – Lyon). Das Modell erwartet ein torreiches Spiel (xG 1,5:1,4; über 2,5 Tore: 56 %, beide Teams treffen zu 59 %). Gefährlichste Torschützen: bei Marseille Amine Gouiri (9 Tore). Quoten-Hinweis: Das Modell hält Tipp 2 (Quote 3,30) für 5 Prozentpunkte wahrscheinlicher als der Markt. Personal: Lyon fehlen 24 Spieler (u.a. Abner Vinicius); Marseille fehlen 11 Spieler (u.a. L. Balerdi).",
+     "analysis": "Zwischen Lyon und Marseille deutet das Modell auf ein Duell auf Augenhöhe hin (Sieg Lyon 40 %, Unentschieden 25 %, Sieg Marseille 35 %). In der Tabelle stehen sich Platz 4 und Platz 2 gegenüber. Heim-/Auswärtsbilanz: Lyon gewann 4 der letzten 5 Heimspiele, Marseille 4 der letzten 5 Auswärtsspiele. Das letzte Duell (2026) endete 3:2 (Marseille – Lyon). Das Modell erwartet ein torreiches Spiel (xG 1,5:1,4; über 2,5 Tore: 56 %, beide Teams treffen zu 59 %). Gefährlichste Torschützen: bei Marseille Amine Gouiri (9 Tore). Quoten-Hinweis: Das Modell hält Tipp 2 (Quote 3,42) für 6 Prozentpunkte wahrscheinlicher als der Markt. Personal: Lyon fehlen 24 Spieler (u.a. Abner Vinicius); Marseille fehlen 11 Spieler (u.a. L. Balerdi).",
      "injuriesHome": [
       {
        "name": "Abner Vinicius",
@@ -8130,17 +8748,12 @@
      },
      "pBtts": 0.5866,
      "odds": {
-      "h": 4.0,
-      "d": 3.5,
-      "a": 1.8,
+      "h": 4.6,
+      "d": 3.6,
+      "a": 1.67,
       "src": "William Hill"
      },
-     "value": {
-      "outcome": "1",
-      "edge": 0.1709,
-      "modelP": 0.4,
-      "odds": 4.0
-     },
+     "value": null,
      "scorersHome": [
       {
        "name": "B. Leye",
@@ -8162,7 +8775,7 @@
       }
      ],
      "scorersPeriod": "Saison",
-     "analysis": "Zwischen Pau und Saint-Étienne deutet das Modell auf ein Duell auf Augenhöhe hin (Sieg Pau 40 %, Unentschieden 25 %, Sieg Saint-Étienne 35 %). In der Tabelle stehen sich Platz 9 und Platz 1 gegenüber. Die Form spricht für Saint-Étienne: 4 Siege aus den letzten 5 Spielen, Pau holte nur 1. Das letzte Duell (2026) endete 0:3 (PAU – Saint Etienne). Das Modell erwartet ein torreiches Spiel (xG 1,5:1,4; über 2,5 Tore: 56 %, beide Teams treffen zu 59 %). Gefährlichste Torschützen: bei Pau B. Leye (4 Tore) und bei Saint-Étienne Irvin Cardona (6 Tore). Quoten-Hinweis: Das Modell hält Tipp 1 (Quote 4,00) für 17 Prozentpunkte wahrscheinlicher als der Markt.",
+     "analysis": "Zwischen Pau und Saint-Étienne deutet das Modell auf ein Duell auf Augenhöhe hin (Sieg Pau 40 %, Unentschieden 25 %, Sieg Saint-Étienne 35 %). In der Tabelle stehen sich Platz 9 und Platz 1 gegenüber. Die Form spricht für Saint-Étienne: 4 Siege aus den letzten 5 Spielen, Pau holte nur 1. Das letzte Duell (2026) endete 0:3 (PAU – Saint Etienne). Das Modell erwartet ein torreiches Spiel (xG 1,5:1,4; über 2,5 Tore: 56 %, beide Teams treffen zu 59 %). Gefährlichste Torschützen: bei Pau B. Leye (4 Tore) und bei Saint-Étienne Irvin Cardona (6 Tore).",
      "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Tabelle, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: bestätigte Ausfälle, Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
     },
     {
@@ -8233,9 +8846,9 @@
      },
      "pBtts": 0.4827,
      "odds": {
-      "h": 1.58,
-      "d": 3.84,
-      "a": 5.65,
+      "h": 1.61,
+      "d": 3.8,
+      "a": 5.37,
       "src": "1xBet"
      },
      "value": null,
@@ -8315,16 +8928,16 @@
      },
      "pBtts": 0.6459,
      "odds": {
-      "h": 2.43,
-      "d": 3.54,
-      "a": 2.62,
+      "h": 2.56,
+      "d": 3.44,
+      "a": 2.54,
       "src": "1xBet"
      },
      "value": {
       "outcome": "2",
-      "edge": 0.0733,
+      "edge": 0.0619,
       "modelP": 0.4281,
-      "odds": 2.62
+      "odds": 2.54
      },
      "scorersHome": [
       {
@@ -8339,7 +8952,84 @@
       }
      ],
      "scorersPeriod": "Saison",
-     "analysis": "Stade de Reims ist bei Metz leicht favorisiert (43 % zu 34 %). In der Tabelle stehen sich Platz 5 und Platz 4 gegenüber. Heim-/Auswärtsbilanz: Metz gewann 3 der letzten 5 Heimspiele, Stade de Reims 2 der letzten 5 Auswärtsspiele. Das Modell erwartet ein torreiches Spiel (xG 1,5:1,7; über 2,5 Tore: 63 %, beide Teams treffen zu 65 %). Gefährlichste Torschützen: bei Metz Pape Fall (9 Tore) und bei Stade de Reims Yaya Fofana (11 Tore). Quoten-Hinweis: Das Modell hält Tipp 2 (Quote 2,62) für 7 Prozentpunkte wahrscheinlicher als der Markt.",
+     "analysis": "Stade de Reims ist bei Metz leicht favorisiert (43 % zu 34 %). In der Tabelle stehen sich Platz 5 und Platz 4 gegenüber. Heim-/Auswärtsbilanz: Metz gewann 3 der letzten 5 Heimspiele, Stade de Reims 2 der letzten 5 Auswärtsspiele. Das Modell erwartet ein torreiches Spiel (xG 1,5:1,7; über 2,5 Tore: 63 %, beide Teams treffen zu 65 %). Gefährlichste Torschützen: bei Metz Pape Fall (9 Tore) und bei Stade de Reims Yaya Fofana (11 Tore). Quoten-Hinweis: Das Modell hält Tipp 2 (Quote 2,54) für 6 Prozentpunkte wahrscheinlicher als der Markt.",
+     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: bestätigte Ausfälle, Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
+    },
+    {
+     "kickoff": "2026-12-14T20:45:00+01:00",
+     "home": "Sochaux",
+     "away": "Montpellier",
+     "homeIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/272.png",
+     "awayIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/274.png",
+     "matchday": null,
+     "roundName": null,
+     "formHome": [
+      "N",
+      "N",
+      "N",
+      "N",
+      "U"
+     ],
+     "formAway": [
+      "S",
+      "S",
+      "N",
+      "N",
+      "U"
+     ],
+     "formHomeH": [
+      "S",
+      "S",
+      "U",
+      "N",
+      "N"
+     ],
+     "formAwayA": [
+      "N",
+      "U",
+      "S",
+      "S",
+      "N"
+     ],
+     "load14Home": 1,
+     "load14Away": 1,
+     "posHome": 16,
+     "posAway": 3,
+     "nTeams": 18,
+     "h2h": [],
+     "prediction": {
+      "pHome": 0.1429,
+      "pDraw": 0.2978,
+      "pAway": 0.5593,
+      "pOver25": 0.2569,
+      "pBtts": 0.2771,
+      "xgHome": 0.49,
+      "xgAway": 1.27,
+      "tipScore": "0:1",
+      "confidence": "hoch"
+     },
+     "pBtts": 0.2771,
+     "odds": {
+      "h": 3.55,
+      "d": 3.2,
+      "a": 2.0,
+      "src": "Nordic Bet"
+     },
+     "value": {
+      "outcome": "2",
+      "edge": 0.1023,
+      "modelP": 0.5593,
+      "odds": 2.0
+     },
+     "scorersHome": [],
+     "scorersAway": [
+      {
+       "name": "Nicolas Pays",
+       "goals": 5
+      }
+     ],
+     "scorersPeriod": "Saison",
+     "analysis": "Montpellier reist als klarer Favorit (56 %) zu Sochaux. In der Tabelle stehen sich Platz 16 und Platz 3 gegenüber. Die Form spricht für Montpellier: 2 Siege aus den letzten 5 Spielen, Sochaux holte nur 0. Heim-/Auswärtsbilanz: Sochaux gewann 2 der letzten 5 Heimspiele, Montpellier 2 der letzten 5 Auswärtsspiele. Das Modell erwartet eher wenige Tore (xG 0,5:1,3; über 2,5 Tore: 26 %, beide Teams treffen zu 28 %). Gefährlichste Torschützen: bei Montpellier Nicolas Pays (5 Tore). Quoten-Hinweis: Das Modell hält Tipp 2 (Quote 2,00) für 10 Prozentpunkte wahrscheinlicher als der Markt.",
      "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: bestätigte Ausfälle, Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
     }
    ],
@@ -8421,15 +9111,15 @@
      "pBtts": 0.6593,
      "odds": {
       "h": 1.55,
-      "d": 3.8,
-      "a": 4.35,
+      "d": 3.85,
+      "a": 4.4,
       "src": "Unibet (FR)"
      },
      "value": {
       "outcome": "2",
-      "edge": 0.1646,
+      "edge": 0.1659,
       "modelP": 0.3666,
-      "odds": 4.35
+      "odds": 4.4
      },
      "scorersHome": [
       {
@@ -8444,7 +9134,7 @@
       }
      ],
      "scorersPeriod": "Saison",
-     "analysis": "Zwischen FC Utrecht und Fortuna Sittard deutet das Modell auf ein Duell auf Augenhöhe hin (Sieg FC Utrecht 40 %, Unentschieden 23 %, Sieg Fortuna Sittard 37 %). In der Tabelle stehen sich Platz 14 und Platz 7 gegenüber. Heim-/Auswärtsbilanz: FC Utrecht gewann 1 der letzten 5 Heimspiele, Fortuna Sittard 3 der letzten 5 Auswärtsspiele. Das letzte Duell (2026) endete 2:0 (Utrecht – For Sittard). Das Modell erwartet ein torreiches Spiel (xG 1,7:1,6; über 2,5 Tore: 65 %, beide Teams treffen zu 66 %). Gefährlichste Torschützen: bei FC Utrecht Artem Stepanov (8 Tore). Quoten-Hinweis: Das Modell hält Tipp 2 (Quote 4,35) für 16 Prozentpunkte wahrscheinlicher als der Markt. Personal: FC Utrecht fehlen 14 Spieler (u.a. O. Agougil); Fortuna Sittard fehlen 13 Spieler (u.a. R. Bayram).",
+     "analysis": "Zwischen FC Utrecht und Fortuna Sittard deutet das Modell auf ein Duell auf Augenhöhe hin (Sieg FC Utrecht 40 %, Unentschieden 23 %, Sieg Fortuna Sittard 37 %). In der Tabelle stehen sich Platz 14 und Platz 7 gegenüber. Heim-/Auswärtsbilanz: FC Utrecht gewann 1 der letzten 5 Heimspiele, Fortuna Sittard 3 der letzten 5 Auswärtsspiele. Das letzte Duell (2026) endete 2:0 (Utrecht – For Sittard). Das Modell erwartet ein torreiches Spiel (xG 1,7:1,6; über 2,5 Tore: 65 %, beide Teams treffen zu 66 %). Gefährlichste Torschützen: bei FC Utrecht Artem Stepanov (8 Tore). Quoten-Hinweis: Das Modell hält Tipp 2 (Quote 4,40) für 17 Prozentpunkte wahrscheinlicher als der Markt. Personal: FC Utrecht fehlen 14 Spieler (u.a. O. Agougil); Fortuna Sittard fehlen 13 Spieler (u.a. R. Bayram).",
      "injuriesHome": [
       {
        "name": "O. Agougil",
@@ -8536,7 +9226,7 @@
       "N"
      ],
      "load14Home": 2,
-     "load14Away": 2,
+     "load14Away": 1,
      "posHome": 4,
      "posAway": 8,
      "nTeams": 18,
@@ -8567,9 +9257,9 @@
      },
      "pBtts": 0.6416,
      "odds": {
-      "h": 1.61,
-      "d": 3.9,
-      "a": 4.0,
+      "h": 1.54,
+      "d": 4.0,
+      "a": 4.4,
       "src": "PMU (FR)"
      },
      "value": null,
@@ -8678,7 +9368,7 @@
       "S"
      ],
      "load14Home": 2,
-     "load14Away": 1,
+     "load14Away": 0,
      "posHome": 13,
      "posAway": 10,
      "nTeams": 18,
@@ -8709,16 +9399,21 @@
      },
      "pBtts": 0.5771,
      "odds": {
-      "h": 2.33,
-      "d": 3.42,
-      "a": 2.83,
+      "h": 2.35,
+      "d": 3.36,
+      "a": 2.84,
       "src": "Marathon Bet"
      },
-     "value": null,
+     "value": {
+      "outcome": "2",
+      "edge": 0.0503,
+      "modelP": 0.3778,
+      "odds": 2.84
+     },
      "scorersHome": [],
      "scorersAway": [],
      "scorersPeriod": "Saison",
-     "analysis": "Zwischen PEC Zwolle und Excelsior deutet das Modell auf ein Duell auf Augenhöhe hin (Sieg PEC Zwolle 37 %, Unentschieden 25 %, Sieg Excelsior 38 %). In der Tabelle stehen sich Platz 12 und Platz 13 gegenüber. Heim-/Auswärtsbilanz: PEC Zwolle gewann 2 der letzten 5 Heimspiele, Excelsior 1 der letzten 5 Auswärtsspiele. Das letzte Duell (2026) endete 2:2 (Zwolle – Excelsior). Das Modell erwartet eine offene Tor-Ausbeute (xG 1,4:1,4; über 2,5 Tore: 54 %, beide Teams treffen zu 58 %). Personal: PEC Zwolle fehlen 8 Spieler (u.a. Y. Namli); Excelsior fehlen 5 Spieler (u.a. K. Bos).",
+     "analysis": "Zwischen PEC Zwolle und Excelsior deutet das Modell auf ein Duell auf Augenhöhe hin (Sieg PEC Zwolle 37 %, Unentschieden 25 %, Sieg Excelsior 38 %). In der Tabelle stehen sich Platz 12 und Platz 13 gegenüber. Heim-/Auswärtsbilanz: PEC Zwolle gewann 2 der letzten 5 Heimspiele, Excelsior 1 der letzten 5 Auswärtsspiele. Das letzte Duell (2026) endete 2:2 (Zwolle – Excelsior). Das Modell erwartet eine offene Tor-Ausbeute (xG 1,4:1,4; über 2,5 Tore: 54 %, beide Teams treffen zu 58 %). Quoten-Hinweis: Das Modell hält Tipp 2 (Quote 2,84) für 5 Prozentpunkte wahrscheinlicher als der Markt. Personal: PEC Zwolle fehlen 8 Spieler (u.a. Y. Namli); Excelsior fehlen 5 Spieler (u.a. K. Bos).",
      "injuriesHome": [
       {
        "name": "Y. Namli",
@@ -8805,8 +9500,8 @@
       "U",
       "N"
      ],
-     "load14Home": 2,
-     "load14Away": 2,
+     "load14Home": 1,
+     "load14Away": 1,
      "posHome": 1,
      "posAway": 16,
      "nTeams": 18,
@@ -8837,9 +9532,9 @@
      },
      "pBtts": 0.6034,
      "odds": {
-      "h": 1.07,
-      "d": 8.5,
-      "a": 14.0,
+      "h": 1.06,
+      "d": 9.0,
+      "a": 15.0,
       "src": "PMU (FR)"
      },
      "value": null,
@@ -8970,9 +9665,9 @@
      },
      "pBtts": 0.6893,
      "odds": {
-      "h": 3.55,
-      "d": 3.9,
-      "a": 1.87,
+      "h": 3.45,
+      "d": 3.75,
+      "a": 1.93,
       "src": "Unibet (SE)"
      },
      "value": null,
@@ -9107,21 +9802,21 @@
      },
      "pBtts": 0.6432,
      "odds": {
-      "h": 2.78,
-      "d": 3.44,
-      "a": 2.39,
+      "h": 2.64,
+      "d": 3.45,
+      "a": 2.5,
       "src": "Betsson"
      },
      "value": {
       "outcome": "2",
-      "edge": 0.1852,
+      "edge": 0.2024,
       "modelP": 0.5767,
-      "odds": 2.39
+      "odds": 2.5
      },
      "scorersHome": [],
      "scorersAway": [],
      "scorersPeriod": "Saison",
-     "analysis": "ADO Den Haag reist als klarer Favorit (58 %) zu Willem II. In der Tabelle stehen sich Platz 18 und Platz 17 gegenüber. Heim-/Auswärtsbilanz: Willem II gewann 1 der letzten 5 Heimspiele, ADO Den Haag 0 der letzten 5 Auswärtsspiele. Das Modell erwartet ein torreiches Spiel (xG 1,3:2,2; über 2,5 Tore: 67 %, beide Teams treffen zu 64 %). Quoten-Hinweis: Das Modell hält Tipp 2 (Quote 2,39) für 19 Prozentpunkte wahrscheinlicher als der Markt. Personal: Willem II fehlen 17 Spieler (u.a. A. Culum); ADO Den Haag fehlen 9 Spieler (u.a. D. Barany).",
+     "analysis": "ADO Den Haag reist als klarer Favorit (58 %) zu Willem II. In der Tabelle stehen sich Platz 18 und Platz 17 gegenüber. Heim-/Auswärtsbilanz: Willem II gewann 1 der letzten 5 Heimspiele, ADO Den Haag 0 der letzten 5 Auswärtsspiele. Das Modell erwartet ein torreiches Spiel (xG 1,3:2,2; über 2,5 Tore: 67 %, beide Teams treffen zu 64 %). Quoten-Hinweis: Das Modell hält Tipp 2 (Quote 2,50) für 20 Prozentpunkte wahrscheinlicher als der Markt. Personal: Willem II fehlen 17 Spieler (u.a. A. Culum); ADO Den Haag fehlen 9 Spieler (u.a. D. Barany).",
      "injuriesHome": [
       {
        "name": "A. Culum",
@@ -9244,8 +9939,8 @@
      },
      "pBtts": 0.6479,
      "odds": {
-      "h": 1.5,
-      "d": 4.25,
+      "h": 1.51,
+      "d": 4.2,
       "a": 4.6,
       "src": "LeoVegas (SE)"
      },
@@ -9354,7 +10049,7 @@
       "U"
      ],
      "load14Home": 2,
-     "load14Away": 2,
+     "load14Away": 1,
      "posHome": 3,
      "posAway": 15,
      "nTeams": 18,
@@ -9491,7 +10186,7 @@
       "N"
      ],
      "load14Home": 2,
-     "load14Away": 2,
+     "load14Away": 1,
      "posHome": 2,
      "posAway": 9,
      "nTeams": 18,
@@ -9510,8 +10205,8 @@
      "pBtts": 0.6896,
      "odds": {
       "h": 1.33,
-      "d": 5.6,
-      "a": 7.15,
+      "d": 5.64,
+      "a": 7.22,
       "src": "Betsson"
      },
      "value": null,
@@ -9532,7 +10227,7 @@
       }
      ],
      "scorersPeriod": "Saison",
-     "analysis": "Ajax Amsterdam geht als klarer Favorit (70 %) in das Heimspiel gegen SC Cambuur. In der Tabelle stehen sich Platz 2 und Platz 9 gegenüber. Heim-/Auswärtsbilanz: Ajax Amsterdam gewann 3 der letzten 5 Heimspiele, SC Cambuur 3 der letzten 5 Auswärtsspiele. Das Modell erwartet ein torreiches Spiel (xG 2,9:1,3; über 2,5 Tore: 79 %, beide Teams treffen zu 69 %). Gefährlichste Torschützen: bei Ajax Amsterdam Tolu Arokodare (9 Tore) und bei SC Cambuur Rafik El Arguioui (8 Tore). Personal: Ajax Amsterdam fehlen 22 Spieler (u.a. R. Bounida); SC Cambuur fehlen 11 Spieler (u.a. W. Kooistra).",
+     "analysis": "Ajax Amsterdam geht als klarer Favorit (70 %) in das Heimspiel gegen SC Cambuur. In der Tabelle stehen sich Platz 2 und Platz 9 gegenüber. Heim-/Auswärtsbilanz: Ajax Amsterdam gewann 3 der letzten 5 Heimspiele, SC Cambuur 3 der letzten 5 Auswärtsspiele. Das Modell erwartet ein torreiches Spiel (xG 2,9:1,3; über 2,5 Tore: 79 %, beide Teams treffen zu 69 %). Gefährlichste Torschützen: bei Ajax Amsterdam Tolu Arokodare (9 Tore) und bei SC Cambuur Rafik El Arguioui (8 Tore). Personal: Ajax Amsterdam fehlen 21 Spieler (u.a. R. Bounida); SC Cambuur fehlen 11 Spieler (u.a. W. Kooistra).",
      "injuriesHome": [
       {
        "name": "R. Bounida",
@@ -9596,7 +10291,190 @@
    "name": "Eerste Divisie",
    "flag": "🇳🇱",
    "espn": "ned.2",
-   "matches": [],
+   "matches": [
+    {
+     "kickoff": "2026-12-14T20:00:00+01:00",
+     "home": "FC Emmen",
+     "away": "Helmond Sport",
+     "homeIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/3707.png",
+     "awayIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/3775.png",
+     "matchday": null,
+     "roundName": null,
+     "formHome": [
+      "N",
+      "N",
+      "N",
+      "N",
+      "S"
+     ],
+     "formAway": [
+      "N",
+      "N",
+      "S",
+      "S",
+      "N"
+     ],
+     "formHomeH": [],
+     "formAwayA": [],
+     "load14Home": 0,
+     "load14Away": 0,
+     "posHome": 6,
+     "posAway": 7,
+     "nTeams": null,
+     "h2h": [
+      {
+       "date": "12.12.2025",
+       "home": "Emmen",
+       "away": "Helmond Sport",
+       "score": "4:1"
+      },
+      {
+       "date": "22.08.2025",
+       "home": "Helmond Sport",
+       "away": "Emmen",
+       "score": "2:0"
+      },
+      {
+       "date": "24.02.2025",
+       "home": "Helmond Sport",
+       "away": "Emmen",
+       "score": "1:2"
+      },
+      {
+       "date": "23.08.2024",
+       "home": "Emmen",
+       "away": "Helmond Sport",
+       "score": "0:0"
+      },
+      {
+       "date": "29.04.2024",
+       "home": "Emmen",
+       "away": "Helmond Sport",
+       "score": "3:0"
+      }
+     ],
+     "prediction": {
+      "pHome": 0.5173,
+      "pDraw": 0.1898,
+      "pAway": 0.2926,
+      "pOver25": 0.8117,
+      "pBtts": 0.7773,
+      "xgHome": 2.5,
+      "xgAway": 1.88,
+      "tipScore": "2:1",
+      "confidence": "mittel"
+     },
+     "pBtts": 0.7773,
+     "odds": {
+      "h": 1.85,
+      "d": 3.9,
+      "a": 3.25,
+      "src": "William Hill"
+     },
+     "value": null,
+     "scorersHome": [
+      {
+       "name": "Jack Cooper Love",
+       "goals": 12
+      }
+     ],
+     "scorersAway": [],
+     "scorersPeriod": "Saison",
+     "analysis": "FC Emmen ist gegen Helmond Sport leicht favorisiert (52 % zu 29 %). In der Tabelle stehen sich Platz 6 und Platz 7 gegenüber. Das letzte Duell (2025) endete 4:1 (Emmen – Helmond Sport). Das Modell erwartet ein torreiches Spiel (xG 2,5:1,9; über 2,5 Tore: 81 %, beide Teams treffen zu 78 %). Gefährlichste Torschützen: bei FC Emmen Jack Cooper Love (12 Tore).",
+     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Tabelle, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: bestätigte Ausfälle, Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
+    },
+    {
+     "kickoff": "2026-12-14T20:00:00+01:00",
+     "home": "FC Volendam",
+     "away": "FC Eindhoven",
+     "homeIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/2727.png",
+     "awayIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/3732.png",
+     "matchday": null,
+     "roundName": null,
+     "formHome": [
+      "S",
+      "N",
+      "N",
+      "S",
+      "N"
+     ],
+     "formAway": [
+      "S",
+      "S",
+      "S",
+      "S",
+      "N"
+     ],
+     "formHomeH": [],
+     "formAwayA": [],
+     "load14Home": 0,
+     "load14Away": 0,
+     "posHome": 11,
+     "posAway": 5,
+     "nTeams": null,
+     "h2h": [
+      {
+       "date": "27.10.2026",
+       "home": "FC Eindhoven",
+       "away": "FC Volendam",
+       "score": "5:3"
+      },
+      {
+       "date": "10.01.2025",
+       "home": "FC Eindhoven",
+       "away": "FC Volendam",
+       "score": "1:3"
+      },
+      {
+       "date": "25.10.2024",
+       "home": "FC Volendam",
+       "away": "FC Eindhoven",
+       "score": "4:1"
+      },
+      {
+       "date": "06.05.2022",
+       "home": "FC Volendam",
+       "away": "FC Eindhoven",
+       "score": "2:2"
+      },
+      {
+       "date": "06.08.2021",
+       "home": "FC Eindhoven",
+       "away": "FC Volendam",
+       "score": "2:2"
+      }
+     ],
+     "prediction": {
+      "pHome": 0.4987,
+      "pDraw": 0.2117,
+      "pAway": 0.2895,
+      "pOver25": 0.7008,
+      "pBtts": 0.6882,
+      "xgHome": 2.07,
+      "xgAway": 1.55,
+      "tipScore": "2:1",
+      "confidence": "mittel"
+     },
+     "pBtts": 0.6882,
+     "odds": {
+      "h": 1.8,
+      "d": 3.9,
+      "a": 3.6,
+      "src": "William Hill"
+     },
+     "value": null,
+     "scorersHome": [
+      {
+       "name": "Henk Veerman",
+       "goals": 15
+      }
+     ],
+     "scorersAway": [],
+     "scorersPeriod": "Saison",
+     "analysis": "FC Volendam ist gegen FC Eindhoven leicht favorisiert (50 % zu 29 %). In der Tabelle stehen sich Platz 11 und Platz 5 gegenüber. Die Form spricht für FC Eindhoven: 4 Siege aus den letzten 5 Spielen, FC Volendam holte nur 2. Das letzte Duell (2026) endete 5:3 (FC Eindhoven – FC Volendam). Das Modell erwartet ein torreiches Spiel (xG 2,1:1,6; über 2,5 Tore: 70 %, beide Teams treffen zu 69 %). Gefährlichste Torschützen: bei FC Volendam Henk Veerman (15 Tore).",
+     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Tabelle, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: bestätigte Ausfälle, Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
+    }
+   ],
    "seasonHasStarted": false,
    "isCup": false
   },
@@ -9643,7 +10521,7 @@
       "U"
      ],
      "load14Home": 0,
-     "load14Away": 1,
+     "load14Away": 0,
      "posHome": 18,
      "posAway": 8,
      "nTeams": 18,
@@ -9709,7 +10587,7 @@
       "N",
       "U"
      ],
-     "load14Home": 1,
+     "load14Home": 0,
      "load14Away": 1,
      "posHome": 17,
      "posAway": 15,
@@ -9742,8 +10620,8 @@
      "pBtts": 0.5425,
      "odds": {
       "h": 2.3,
-      "d": 3.3,
-      "a": 2.88,
+      "d": 3.2,
+      "a": 2.9,
       "src": "William Hill"
      },
      "value": null,
@@ -9794,8 +10672,8 @@
       "N",
       "S"
      ],
-     "load14Home": 1,
-     "load14Away": 1,
+     "load14Home": 0,
+     "load14Away": 0,
      "posHome": 12,
      "posAway": 10,
      "nTeams": 18,
@@ -9861,7 +10739,7 @@
       "N",
       "S"
      ],
-     "load14Home": 1,
+     "load14Home": 0,
      "load14Away": 1,
      "posHome": 11,
      "posAway": 6,
@@ -9894,8 +10772,8 @@
      "pBtts": 0.5454,
      "odds": {
       "h": 2.5,
-      "d": 3.3,
-      "a": 2.5,
+      "d": 3.25,
+      "a": 2.62,
       "src": "William Hill"
      },
      "value": null,
@@ -9952,7 +10830,7 @@
       "S"
      ],
      "load14Home": 1,
-     "load14Away": 1,
+     "load14Away": 0,
      "posHome": 5,
      "posAway": 3,
      "nTeams": 18,
@@ -10041,7 +10919,7 @@
       "N"
      ],
      "load14Home": 1,
-     "load14Away": 1,
+     "load14Away": 0,
      "posHome": 2,
      "posAway": 12,
      "nTeams": 18,
@@ -10124,7 +11002,7 @@
       "N"
      ],
      "formAwayA": [],
-     "load14Home": 1,
+     "load14Home": 0,
      "load14Away": 0,
      "posHome": 16,
      "posAway": 1,
@@ -10520,16 +11398,16 @@
      },
      "pBtts": 0.5786,
      "odds": {
-      "h": 2.75,
+      "h": 2.8,
       "d": 3.3,
-      "a": 2.25,
+      "a": 2.2,
       "src": "William Hill"
      },
      "value": {
       "outcome": "1",
-      "edge": 0.061,
+      "edge": 0.0679,
       "modelP": 0.3883,
-      "odds": 2.75
+      "odds": 2.8
      },
      "scorersHome": [
       {
@@ -10539,7 +11417,7 @@
      ],
      "scorersAway": [],
      "scorersPeriod": "Saison",
-     "analysis": "Zwischen Francs Borains und Patro Eisden deutet das Modell auf ein Duell auf Augenhöhe hin (Sieg Francs Borains 39 %, Unentschieden 25 %, Sieg Patro Eisden 36 %). In der Tabelle stehen sich Platz 4 und Platz 5 gegenüber. Die Form spricht für Patro Eisden: 4 Siege aus den letzten 5 Spielen, Francs Borains holte nur 2. Das letzte Duell (2026) endete 4:0 (Patro Eisden – Francs Borains). Das Modell erwartet eine offene Tor-Ausbeute (xG 1,5:1,4; über 2,5 Tore: 54 %, beide Teams treffen zu 58 %). Gefährlichste Torschützen: bei Francs Borains M. Bastian (6 Tore). Quoten-Hinweis: Das Modell hält Tipp 1 (Quote 2,75) für 6 Prozentpunkte wahrscheinlicher als der Markt.",
+     "analysis": "Zwischen Francs Borains und Patro Eisden deutet das Modell auf ein Duell auf Augenhöhe hin (Sieg Francs Borains 39 %, Unentschieden 25 %, Sieg Patro Eisden 36 %). In der Tabelle stehen sich Platz 4 und Platz 5 gegenüber. Die Form spricht für Patro Eisden: 4 Siege aus den letzten 5 Spielen, Francs Borains holte nur 2. Das letzte Duell (2026) endete 4:0 (Patro Eisden – Francs Borains). Das Modell erwartet eine offene Tor-Ausbeute (xG 1,5:1,4; über 2,5 Tore: 54 %, beide Teams treffen zu 58 %). Gefährlichste Torschützen: bei Francs Borains M. Bastian (6 Tore). Quoten-Hinweis: Das Modell hält Tipp 1 (Quote 2,80) für 7 Prozentpunkte wahrscheinlicher als der Markt.",
      "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Tabelle, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: bestätigte Ausfälle, Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
     },
     {
@@ -10785,7 +11663,7 @@
       "S"
      ],
      "load14Home": 2,
-     "load14Away": 2,
+     "load14Away": 1,
      "posHome": 18,
      "posAway": 4,
      "nTeams": 18,
@@ -10816,9 +11694,9 @@
      },
      "pBtts": 0.4626,
      "odds": {
-      "h": 2.8,
-      "d": 3.1,
-      "a": 2.4,
+      "h": 2.9,
+      "d": 3.2,
+      "a": 2.3,
       "src": "William Hill"
      },
      "value": null,
@@ -10870,7 +11748,7 @@
       "U"
      ],
      "load14Home": 1,
-     "load14Away": 2,
+     "load14Away": 1,
      "posHome": 17,
      "posAway": 16,
      "nTeams": 18,
@@ -10932,7 +11810,7 @@
      "formAwayA": [],
      "load14Home": 2,
      "load14Away": 0,
-     "posHome": 5,
+     "posHome": 6,
      "posAway": 3,
      "nTeams": 18,
      "h2h": [
@@ -10980,16 +11858,16 @@
      },
      "pBtts": 0.5559,
      "odds": {
-      "h": 4.5,
-      "d": 3.7,
-      "a": 1.7,
+      "h": 4.2,
+      "d": 3.6,
+      "a": 1.75,
       "src": "William Hill"
      },
      "value": {
       "outcome": "1",
-      "edge": 0.186,
+      "edge": 0.1726,
       "modelP": 0.3916,
-      "odds": 4.5
+      "odds": 4.2
      },
      "scorersHome": [
       {
@@ -11012,7 +11890,7 @@
       }
      ],
      "scorersPeriod": "Saison",
-     "analysis": "Zwischen Gil Vicente und Sporting CP deutet das Modell auf ein Duell auf Augenhöhe hin (Sieg Gil Vicente 39 %, Unentschieden 26 %, Sieg Sporting CP 35 %). In der Tabelle stehen sich Platz 5 und Platz 3 gegenüber. Das letzte Duell (2026) endete 3:0 (Sporting CP – GIL Vicente). Das Modell erwartet eine offene Tor-Ausbeute (xG 1,4:1,3; über 2,5 Tore: 52 %, beide Teams treffen zu 56 %). Gefährlichste Torschützen: bei Gil Vicente Héctor Hernández (4 Tore) und bei Sporting CP Luis Suárez (9 Tore). Quoten-Hinweis: Das Modell hält Tipp 1 (Quote 4,50) für 19 Prozentpunkte wahrscheinlicher als der Markt.",
+     "analysis": "Zwischen Gil Vicente und Sporting CP deutet das Modell auf ein Duell auf Augenhöhe hin (Sieg Gil Vicente 39 %, Unentschieden 26 %, Sieg Sporting CP 35 %). In der Tabelle stehen sich Platz 6 und Platz 3 gegenüber. Das letzte Duell (2026) endete 3:0 (Sporting CP – GIL Vicente). Das Modell erwartet eine offene Tor-Ausbeute (xG 1,4:1,3; über 2,5 Tore: 52 %, beide Teams treffen zu 56 %). Gefährlichste Torschützen: bei Gil Vicente Héctor Hernández (4 Tore) und bei Sporting CP Luis Suárez (9 Tore). Quoten-Hinweis: Das Modell hält Tipp 1 (Quote 4,20) für 17 Prozentpunkte wahrscheinlicher als der Markt.",
      "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: bestätigte Ausfälle, Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
     },
     {
@@ -11131,7 +12009,7 @@
       "N",
       "N"
      ],
-     "load14Home": 2,
+     "load14Home": 1,
      "load14Away": 2,
      "posHome": 12,
      "posAway": 10,
@@ -11221,8 +12099,8 @@
       "N",
       "S"
      ],
-     "load14Home": 2,
-     "load14Away": 2,
+     "load14Home": 1,
+     "load14Away": 1,
      "posHome": 14,
      "posAway": 9,
      "nTeams": 18,
@@ -11302,7 +12180,7 @@
       "U"
      ],
      "load14Home": 2,
-     "load14Away": 2,
+     "load14Away": 1,
      "posHome": 1,
      "posAway": 11,
      "nTeams": 18,
@@ -11358,6 +12236,100 @@
      "scorersPeriod": "Saison",
      "analysis": "FC Porto geht als klarer Favorit (85 %) in das Heimspiel gegen Estrela. In der Tabelle stehen sich Platz 1 und Platz 11 gegenüber. Die Form spricht für FC Porto: 4 Siege aus den letzten 5 Spielen, Estrela holte nur 1. Heim-/Auswärtsbilanz: FC Porto gewann 5 der letzten 5 Heimspiele, Estrela 1 der letzten 5 Auswärtsspiele. Das letzte Duell (2026) endete 1:2 (Estrela – Porto). Das Modell erwartet ein torreiches Spiel (xG 2,8:0,5; über 2,5 Tore: 65 %, beide Teams treffen zu 37 %). Gefährlichste Torschützen: bei FC Porto Gabri Veiga (7 Tore) und bei Estrela Leandro Antonetti (5 Tore).",
      "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: bestätigte Ausfälle, Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
+    },
+    {
+     "kickoff": "2026-12-14T21:15:00+01:00",
+     "home": "Benfica",
+     "away": "Braga",
+     "homeIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/1929.png",
+     "awayIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/2994.png",
+     "matchday": null,
+     "roundName": null,
+     "formHome": [
+      "S",
+      "S",
+      "S",
+      "S",
+      "S"
+     ],
+     "formAway": [
+      "N",
+      "S",
+      "S",
+      "U",
+      "S"
+     ],
+     "formHomeH": [
+      "S",
+      "S",
+      "S",
+      "S",
+      "S"
+     ],
+     "formAwayA": [
+      "N",
+      "U",
+      "N",
+      "S",
+      "U"
+     ],
+     "load14Home": 2,
+     "load14Away": 2,
+     "posHome": 2,
+     "posAway": 7,
+     "nTeams": 18,
+     "h2h": [
+      {
+       "date": "11.05.2026",
+       "home": "Benfica",
+       "away": "Sp Braga",
+       "score": "2:2"
+      },
+      {
+       "date": "28.12.2025",
+       "home": "Sp Braga",
+       "away": "Benfica",
+       "score": "2:2"
+      }
+     ],
+     "prediction": {
+      "pHome": 0.676,
+      "pDraw": 0.1888,
+      "pAway": 0.1351,
+      "pOver25": 0.5878,
+      "pBtts": 0.513,
+      "xgHome": 2.19,
+      "xgAway": 0.86,
+      "tipScore": "2:0",
+      "confidence": "hoch"
+     },
+     "pBtts": 0.513,
+     "odds": {
+      "h": 1.44,
+      "d": 4.4,
+      "a": 6.0,
+      "src": "William Hill"
+     },
+     "value": null,
+     "scorersHome": [
+      {
+       "name": "Vangelis Pavlidis",
+       "goals": 16
+      },
+      {
+       "name": "Gianluca Prestianni",
+       "goals": 8
+      }
+     ],
+     "scorersAway": [
+      {
+       "name": "Pau Víctor",
+       "goals": 5
+      }
+     ],
+     "scorersPeriod": "Saison",
+     "analysis": "Benfica geht als klarer Favorit (67 %) in das Heimspiel gegen Braga. In der Tabelle stehen sich Platz 2 und Platz 7 gegenüber. Die Form spricht für Benfica: 5 Siege aus den letzten 5 Spielen, Braga holte nur 3. Heim-/Auswärtsbilanz: Benfica gewann 5 der letzten 5 Heimspiele, Braga 1 der letzten 5 Auswärtsspiele. Das letzte Duell (2026) endete 2:2 (Benfica – Sp Braga). Das Modell erwartet ein torreiches Spiel (xG 2,2:0,9; über 2,5 Tore: 59 %, beide Teams treffen zu 51 %). Gefährlichste Torschützen: bei Benfica Vangelis Pavlidis (16 Tore) und bei Braga Pau Víctor (5 Tore).",
+     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: bestätigte Ausfälle, Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
     }
    ],
    "seasonHasStarted": true,
@@ -11411,7 +12383,7 @@
       }
      ],
      "scorersPeriod": "Saison",
-     "analysis": "Gefährlichste Torschützen: bei Kasimpasa Adrian Benedyczak (9 Tore). Personal: Kasimpasa fehlen 13 Spieler (u.a. K. Corekci).",
+     "analysis": "Gefährlichste Torschützen: bei Kasimpasa Adrian Benedyczak (9 Tore). Personal: Kasimpasa fehlen 15 Spieler (u.a. K. Corekci).",
      "injuriesAway": [
       {
        "name": "K. Corekci",
@@ -11477,7 +12449,7 @@
       "N"
      ],
      "load14Home": 1,
-     "load14Away": 2,
+     "load14Away": 1,
      "posHome": 15,
      "posAway": 16,
      "nTeams": 18,
@@ -11641,8 +12613,8 @@
      "pBtts": 0.4392,
      "odds": {
       "h": 15.0,
-      "d": 8.0,
-      "a": 1.14,
+      "d": 8.5,
+      "a": 1.12,
       "src": "William Hill"
      },
      "value": null,
@@ -11746,7 +12718,7 @@
       "N"
      ],
      "load14Home": 2,
-     "load14Away": 2,
+     "load14Away": 1,
      "posHome": 8,
      "posAway": 12,
      "nTeams": 18,
@@ -12282,6 +13254,143 @@
       }
      ],
      "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Verletztenliste, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
+    },
+    {
+     "kickoff": "2026-12-14T18:00:00+01:00",
+     "home": "Gaziantep FK",
+     "away": "Besiktas",
+     "homeIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/20070.png",
+     "awayIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/1895.png",
+     "matchday": null,
+     "roundName": null,
+     "formHome": [
+      "N",
+      "N",
+      "N",
+      "N",
+      "N"
+     ],
+     "formAway": [
+      "U",
+      "S",
+      "S",
+      "U",
+      "S"
+     ],
+     "formHomeH": [
+      "U",
+      "N",
+      "N",
+      "N",
+      "N"
+     ],
+     "formAwayA": [
+      "S",
+      "N",
+      "N",
+      "U",
+      "S"
+     ],
+     "load14Home": 1,
+     "load14Away": 2,
+     "posHome": 17,
+     "posAway": 4,
+     "nTeams": 18,
+     "h2h": [
+      {
+       "date": "01.05.2026",
+       "home": "Gaziantep",
+       "away": "Besiktas",
+       "score": "0:2"
+      },
+      {
+       "date": "08.12.2025",
+       "home": "Besiktas",
+       "away": "Gaziantep",
+       "score": "2:2"
+      }
+     ],
+     "prediction": {
+      "pHome": 0.1371,
+      "pDraw": 0.1852,
+      "pAway": 0.6776,
+      "pOver25": 0.6096,
+      "pBtts": 0.5318,
+      "xgHome": 0.9,
+      "xgAway": 2.25,
+      "tipScore": "0:2",
+      "confidence": "hoch"
+     },
+     "pBtts": 0.5318,
+     "odds": {
+      "h": 5.5,
+      "d": 4.33,
+      "a": 1.44,
+      "src": "William Hill"
+     },
+     "value": null,
+     "scorersHome": [],
+     "scorersAway": [
+      {
+       "name": "Dusan Vlahovic",
+       "goals": 13
+      }
+     ],
+     "scorersPeriod": "Saison",
+     "analysis": "Besiktas reist als klarer Favorit (67 %) zu Gaziantep FK. In der Tabelle stehen sich Platz 17 und Platz 3 gegenüber. Die Form spricht für Besiktas: 3 Siege aus den letzten 5 Spielen, Gaziantep FK holte nur 0. Heim-/Auswärtsbilanz: Gaziantep FK gewann 0 der letzten 5 Heimspiele, Besiktas 2 der letzten 5 Auswärtsspiele. Das letzte Duell (2026) endete 0:2 (Gaziantep – Besiktas). Das Modell erwartet ein torreiches Spiel (xG 0,9:2,2; über 2,5 Tore: 61 %, beide Teams treffen zu 53 %). Gefährlichste Torschützen: bei Besiktas Dusan Vlahovic (13 Tore). Personal: Gaziantep FK fehlen 14 Spieler (u.a. B. Ndiaye); Besiktas fehlen 12 Spieler (u.a. L. Trossard).",
+     "injuriesHome": [
+      {
+       "name": "B. Ndiaye",
+       "reason": "Injury"
+      },
+      {
+       "name": "J. Bacuna",
+       "reason": "Red Card"
+      },
+      {
+       "name": "N. Sangare",
+       "reason": "Inactive"
+      },
+      {
+       "name": "F. Bavuk",
+       "reason": "Hamstring Injury"
+      },
+      {
+       "name": "S. Hansen",
+       "reason": "Injury"
+      },
+      {
+       "name": "A. O. Kalin",
+       "reason": "Muscle Injury"
+      }
+     ],
+     "injuriesAway": [
+      {
+       "name": "L. Trossard",
+       "reason": "Injury"
+      },
+      {
+       "name": "E. Ricardo",
+       "reason": "Off the roster"
+      },
+      {
+       "name": "D. Vlahovic",
+       "reason": "Suspended"
+      },
+      {
+       "name": "R. Yilmaz",
+       "reason": "Inactive"
+      },
+      {
+       "name": "M. Rashica",
+       "reason": "Muscle Injury"
+      },
+      {
+       "name": "U. Akdag",
+       "reason": "Inactive"
+      }
+     ],
+     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Verletztenliste, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
     }
    ],
    "seasonHasStarted": true,
@@ -12401,13 +13510,13 @@
      "pBtts": 0.6559,
      "odds": {
       "h": 2.45,
-      "d": 3.2,
-      "a": 2.62,
+      "d": 3.1,
+      "a": 2.7,
       "src": "William Hill"
      },
      "value": {
       "outcome": "1",
-      "edge": 0.0664,
+      "edge": 0.066,
       "modelP": 0.4367,
       "odds": 2.45
      },
@@ -12505,9 +13614,9 @@
      },
      "pBtts": 0.6717,
      "odds": {
-      "h": 1.25,
-      "d": 5.5,
-      "a": 8.5,
+      "h": 1.3,
+      "d": 5.0,
+      "a": 8.0,
       "src": "William Hill"
      },
      "value": null,
@@ -12848,9 +13957,9 @@
      },
      "pBtts": 0.698,
      "odds": {
-      "h": 1.85,
+      "h": 1.8,
       "d": 3.8,
-      "a": 3.4,
+      "a": 3.6,
       "src": "William Hill"
      },
      "value": null,
@@ -12945,7 +14054,7 @@
      "odds": {
       "h": 1.5,
       "d": 4.5,
-      "a": 4.8,
+      "a": 5.0,
       "src": "William Hill"
      },
      "value": null,
@@ -13052,7 +14161,7 @@
      "pBtts": 0.6466,
      "odds": {
       "h": 1.36,
-      "d": 5.0,
+      "d": 4.8,
       "a": 6.5,
       "src": "William Hill"
      },
@@ -13423,8 +14532,8 @@
       "N",
       "S"
      ],
-     "load14Home": 6,
-     "load14Away": 3,
+     "load14Home": 4,
+     "load14Away": 2,
      "posHome": 5,
      "posAway": 11,
      "nTeams": 12,
@@ -13475,7 +14584,7 @@
      "odds": {
       "h": 1.62,
       "d": 4.0,
-      "a": 4.5,
+      "a": 4.6,
       "src": "William Hill"
      },
      "value": null,
@@ -13500,7 +14609,7 @@
       }
      ],
      "scorersPeriod": "Saison",
-     "analysis": "Dundee United geht als klarer Favorit (58 %) in das Heimspiel gegen St Mirren. In der Tabelle stehen sich Platz 5 und Platz 11 gegenüber. Heim-/Auswärtsbilanz: Dundee United gewann 1 der letzten 5 Heimspiele, St Mirren 1 der letzten 5 Auswärtsspiele. Belastung beachten: Dundee United (6 Ligaspiele in 14 Tagen) steckt mitten in einer englischen Woche. Das letzte Duell (2026) endete 2:1 (St Mirren – Dundee). Das Modell erwartet eine offene Tor-Ausbeute (xG 1,8:1,0; über 2,5 Tore: 53 %, beide Teams treffen zu 52 %).",
+     "analysis": "Dundee United geht als klarer Favorit (58 %) in das Heimspiel gegen St Mirren. In der Tabelle stehen sich Platz 5 und Platz 11 gegenüber. Heim-/Auswärtsbilanz: Dundee United gewann 1 der letzten 5 Heimspiele, St Mirren 1 der letzten 5 Auswärtsspiele. Belastung beachten: Dundee United (4 Ligaspiele in 14 Tagen) steckt mitten in einer englischen Woche. Das letzte Duell (2026) endete 2:1 (St Mirren – Dundee). Das Modell erwartet eine offene Tor-Ausbeute (xG 1,8:1,0; über 2,5 Tore: 53 %, beide Teams treffen zu 52 %).",
      "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: bestätigte Ausfälle, Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
     },
     {
@@ -13539,8 +14648,8 @@
       "N",
       "N"
      ],
-     "load14Home": 3,
-     "load14Away": 3,
+     "load14Home": 2,
+     "load14Away": 2,
      "posHome": 4,
      "posAway": 9,
      "nTeams": 12,
@@ -13641,8 +14750,8 @@
       "N",
       "S"
      ],
-     "load14Home": 3,
-     "load14Away": 6,
+     "load14Home": 2,
+     "load14Away": 4,
      "posHome": 12,
      "posAway": 7,
      "nTeams": 12,
@@ -13691,9 +14800,9 @@
      },
      "pBtts": 0.6113,
      "odds": {
-      "h": 1.91,
+      "h": 1.85,
       "d": 3.5,
-      "a": 3.6,
+      "a": 3.75,
       "src": "William Hill"
      },
      "value": null,
@@ -13718,7 +14827,7 @@
       }
      ],
      "scorersPeriod": "Saison",
-     "analysis": "Kilmarnock ist gegen Dundee leicht favorisiert (42 % zu 34 %). In der Tabelle stehen sich Platz 12 und Platz 7 gegenüber. Heim-/Auswärtsbilanz: Kilmarnock gewann 1 der letzten 5 Heimspiele, Dundee 2 der letzten 5 Auswärtsspiele. Belastung beachten: Dundee (6 Ligaspiele in 14 Tagen) steckt mitten in einer englischen Woche. Das letzte Duell (2026) endete 3:1 (Dundee – Kilmarnock). Das Modell erwartet ein torreiches Spiel (xG 1,6:1,4; über 2,5 Tore: 59 %, beide Teams treffen zu 61 %). Gefährlichste Torschützen: bei Kilmarnock Greg Kiltie (5 Tore).",
+     "analysis": "Kilmarnock ist gegen Dundee leicht favorisiert (42 % zu 34 %). In der Tabelle stehen sich Platz 12 und Platz 7 gegenüber. Heim-/Auswärtsbilanz: Kilmarnock gewann 1 der letzten 5 Heimspiele, Dundee 2 der letzten 5 Auswärtsspiele. Belastung beachten: Dundee (4 Ligaspiele in 14 Tagen) steckt mitten in einer englischen Woche. Das letzte Duell (2026) endete 3:1 (Dundee – Kilmarnock). Das Modell erwartet ein torreiches Spiel (xG 1,6:1,4; über 2,5 Tore: 59 %, beide Teams treffen zu 61 %). Gefährlichste Torschützen: bei Kilmarnock Greg Kiltie (5 Tore).",
      "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: bestätigte Ausfälle, Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
     },
     {
@@ -13757,8 +14866,8 @@
       "S",
       "S"
      ],
-     "load14Home": 3,
-     "load14Away": 3,
+     "load14Home": 2,
+     "load14Away": 2,
      "posHome": 6,
      "posAway": 1,
      "nTeams": 12,
@@ -13835,7 +14944,7 @@
       "U"
      ],
      "load14Home": 0,
-     "load14Away": 3,
+     "load14Away": 2,
      "posHome": 3,
      "posAway": 8,
      "nTeams": 12,
@@ -13942,7 +15051,7 @@
       "S"
      ],
      "load14Home": 3,
-     "load14Away": 3,
+     "load14Away": 2,
      "posHome": 2,
      "posAway": 10,
      "nTeams": 12,
@@ -14617,16 +15726,16 @@
      },
      "pBtts": 0.7145,
      "odds": {
-      "h": 3.8,
+      "h": 4.0,
       "d": 4.0,
-      "a": 1.73,
+      "a": 1.7,
       "src": "William Hill"
      },
      "value": {
       "outcome": "1",
-      "edge": 0.2104,
+      "edge": 0.2219,
       "modelP": 0.4516,
-      "odds": 3.8
+      "odds": 4.0
      },
      "scorersHome": [],
      "scorersAway": [
@@ -14636,7 +15745,7 @@
       }
      ],
      "scorersPeriod": "Saison",
-     "analysis": "IK Start ist gegen Kristiansund BK leicht favorisiert (45 % zu 34 %). In der Tabelle stehen sich Platz 16 und Platz 14 gegenüber. Das letzte Duell (2026) endete 1:2 (Kristiansund BK – Start). Das Modell erwartet ein torreiches Spiel (xG 2,0:1,7; über 2,5 Tore: 72 %, beide Teams treffen zu 71 %). Gefährlichste Torschützen: bei Kristiansund BK Leander Alvheim (13 Tore). Quoten-Hinweis: Das Modell hält Tipp 1 (Quote 3,80) für 21 Prozentpunkte wahrscheinlicher als der Markt. Personal: IK Start fehlen 6 Spieler (u.a. A. F. Gurendal); Kristiansund BK fehlen 6 Spieler (u.a. L. Alvheim).",
+     "analysis": "IK Start ist gegen Kristiansund BK leicht favorisiert (45 % zu 34 %). In der Tabelle stehen sich Platz 16 und Platz 14 gegenüber. Das letzte Duell (2026) endete 1:2 (Kristiansund BK – Start). Das Modell erwartet ein torreiches Spiel (xG 2,0:1,7; über 2,5 Tore: 72 %, beide Teams treffen zu 71 %). Gefährlichste Torschützen: bei Kristiansund BK Leander Alvheim (13 Tore). Quoten-Hinweis: Das Modell hält Tipp 1 (Quote 4,00) für 22 Prozentpunkte wahrscheinlicher als der Markt. Personal: IK Start fehlen 6 Spieler (u.a. A. F. Gurendal); Kristiansund BK fehlen 6 Spieler (u.a. L. Alvheim).",
      "injuriesHome": [
       {
        "name": "A. F. Gurendal",
@@ -15495,40 +16604,7 @@
    "wta": 0
   }
  },
- "tennisFinished": [
-  {
-   "tour": "ATP",
-   "tournament": "Next Gen ATP Finals",
-   "p1": "Pierluigi Basile",
-   "p2": "Jan Kumstat",
-   "winner": "Jan Kumstat",
-   "score": "1:4 0:4 1:4"
-  },
-  {
-   "tour": "ATP",
-   "tournament": "Next Gen ATP Finals",
-   "p1": "Rei Sakamoto",
-   "p2": "Moise Kouame",
-   "winner": "Rei Sakamoto",
-   "score": "4:3 4:2 4:1"
-  },
-  {
-   "tour": "ATP",
-   "tournament": "Next Gen ATP Finals",
-   "p1": "Federico Cina",
-   "p2": "Martin Landaluce",
-   "winner": "Martin Landaluce",
-   "score": "3:4 0:4 3:4"
-  },
-  {
-   "tour": "ATP",
-   "tournament": "Next Gen ATP Finals",
-   "p1": "Joel Josef Schwaerzler",
-   "p2": "Darwin Blanch",
-   "winner": "Darwin Blanch",
-   "score": "1:4 4:2 3:4 3:4"
-  }
- ],
+ "tennisFinished": [],
  "stats": {
   "overall": {
    "n": 5156,
@@ -15549,7 +16625,7 @@
    "n": 1576,
    "correct": 173
   },
-  "open": 295,
+  "open": 304,
   "value": {
    "n": 255,
    "correct": 102,
