@@ -127385,10 +127385,10 @@
    "prob": 0.4008,
    "tipScore": "1:1",
    "pOver25": 0.6065,
-   "status": "open",
-   "result": null,
-   "correct": null,
-   "exact": null
+   "status": "wrong",
+   "result": "1:4",
+   "correct": false,
+   "exact": false
   },
   "fb|bl1|2026-12-13|tsg hoffenheim|bayern": {
    "sport": "fb",
@@ -127403,16 +127403,16 @@
    "prob": 0.7055,
    "tipScore": "1:2",
    "pOver25": 0.74,
-   "status": "open",
-   "result": null,
-   "correct": null,
-   "exact": null,
+   "status": "wrong",
+   "result": "3:1",
+   "correct": false,
+   "exact": false,
    "value": {
     "pick": "2",
     "odds": 1.96,
     "edge": 0.2115,
     "modelP": 0.7055,
-    "won": null
+    "won": false
    }
   },
   "fb|bl1|2026-12-13|sv werder bremen|bayer 04 leverkusen": {
@@ -127453,16 +127453,16 @@
    "prob": 0.5467,
    "tipScore": "1:1",
    "pOver25": 0.6183,
-   "status": "open",
-   "result": null,
-   "correct": null,
-   "exact": null,
+   "status": "correct",
+   "result": "4:2",
+   "correct": true,
+   "exact": false,
    "value": {
     "pick": "1",
     "odds": 2.1,
     "edge": 0.097,
     "modelP": 0.5467,
-    "won": null
+    "won": true
    }
   },
   "fb|bl2|2026-12-13|spvgg greuther furth|vfl wolfsburg": {
@@ -127478,10 +127478,10 @@
    "prob": 0.5356,
    "tipScore": "1:2",
    "pOver25": 0.7018,
-   "status": "open",
-   "result": null,
-   "correct": null,
-   "exact": null
+   "status": "correct",
+   "result": "0:2",
+   "correct": true,
+   "exact": false
   },
   "fb|bl2|2026-12-13|vfl osnabruck|fc st pauli": {
    "sport": "fb",
@@ -127496,16 +127496,16 @@
    "prob": 0.3638,
    "tipScore": "1:1",
    "pOver25": 0.373,
-   "status": "open",
-   "result": null,
-   "correct": null,
-   "exact": null,
+   "status": "wrong",
+   "result": "0:0",
+   "correct": false,
+   "exact": false,
    "value": {
     "pick": "1",
     "odds": 3.2,
     "edge": 0.0886,
     "modelP": 0.3638,
-    "won": null
+    "won": false
    }
   },
   "fb|bl3|2026-12-13|sg sonnenhof grossaspach|alemannia aachen": {
@@ -127521,16 +127521,16 @@
    "prob": 0.6528,
    "tipScore": "1:2",
    "pOver25": 0.6799,
-   "status": "open",
-   "result": null,
-   "correct": null,
-   "exact": null,
+   "status": "correct",
+   "result": "0:1",
+   "correct": true,
+   "exact": false,
    "value": {
     "pick": "2",
     "odds": 2.05,
     "edge": 0.1972,
     "modelP": 0.6528,
-    "won": null
+    "won": true
    }
   },
   "fb|bl3|2026-12-13|fc ingolstadt 04|fortuna koln": {
@@ -127546,16 +127546,16 @@
    "prob": 0.5637,
    "tipScore": "1:0",
    "pOver25": 0.4202,
-   "status": "open",
-   "result": null,
-   "correct": null,
-   "exact": null,
+   "status": "correct",
+   "result": "2:0",
+   "correct": true,
+   "exact": false,
    "value": {
     "pick": "1",
     "odds": 2.05,
     "edge": 0.1068,
     "modelP": 0.5637,
-    "won": null
+    "won": true
    }
   },
   "fb|bl3|2026-12-13|hansa rostock|sc verl": {
@@ -128969,6 +128969,90 @@
    "tip": "P2",
    "tipName": "Martin Landaluce",
    "prob": 0.6538,
+   "status": "correct",
+   "result": "Sieger: P2",
+   "correct": true
+  },
+  "tn|wta|2026-12-14|laboutkova a|pigato l": {
+   "sport": "tn",
+   "comp": "WTA · Open BLS de Limoges",
+   "date": "2026-12-14",
+   "label": "Aneta Laboutkova – Lisa Pigato",
+   "p1Key": "laboutkova a",
+   "p2Key": "pigato l",
+   "tip": "P2",
+   "tipName": "Lisa Pigato",
+   "prob": 0.6593,
+   "status": "open",
+   "result": null,
+   "correct": null
+  },
+  "tn|wta|2026-12-15|korpatsch t|lena friedsam a": {
+   "sport": "tn",
+   "comp": "WTA · Open BLS de Limoges",
+   "date": "2026-12-15",
+   "label": "Tamara Korpatsch – Anna-Lena Friedsam",
+   "p1Key": "korpatsch t",
+   "p2Key": "lena friedsam a",
+   "tip": "P1",
+   "tipName": "Tamara Korpatsch",
+   "prob": 0.7423,
+   "status": "open",
+   "result": null,
+   "correct": null
+  },
+  "tn|wta|2026-12-15|avdeeva j|shuai z": {
+   "sport": "tn",
+   "comp": "WTA · Open BLS de Limoges",
+   "date": "2026-12-15",
+   "label": "Julia Avdeeva – Zhang Shuai",
+   "p1Key": "avdeeva j",
+   "p2Key": "shuai z",
+   "tip": "P2",
+   "tipName": "Zhang Shuai",
+   "prob": 0.6948,
+   "status": "open",
+   "result": null,
+   "correct": null
+  },
+  "tn|wta|2026-12-15|alexandrova e|falkowska w": {
+   "sport": "tn",
+   "comp": "WTA · Open BLS de Limoges",
+   "date": "2026-12-15",
+   "label": "Weronika Falkowska – Ekaterina Alexandrova",
+   "p1Key": "falkowska w",
+   "p2Key": "alexandrova e",
+   "tip": "P2",
+   "tipName": "Ekaterina Alexandrova",
+   "prob": 0.8516,
+   "status": "open",
+   "result": null,
+   "correct": null
+  },
+  "tn|wta|2026-12-15|jacquemot e|sorribes tormo s": {
+   "sport": "tn",
+   "comp": "WTA · Open BLS de Limoges",
+   "date": "2026-12-15",
+   "label": "Elsa Jacquemot – Sara Sorribes Tormo",
+   "p1Key": "jacquemot e",
+   "p2Key": "sorribes tormo s",
+   "tip": "P1",
+   "tipName": "Elsa Jacquemot",
+   "prob": 0.6325,
+   "status": "open",
+   "result": null,
+   "correct": null
+  },
+  "tn|wta|2026-12-15|teichmann j|tubello a": {
+   "sport": "tn",
+   "comp": "WTA · Open BLS de Limoges",
+   "date": "2026-12-15",
+   "label": "Jil Teichmann – Alice Tubello",
+   "p1Key": "teichmann j",
+   "p2Key": "tubello a",
+   "tip": "P2",
+   "tipName": "Alice Tubello",
+   "prob": 0.6151,
    "status": "open",
    "result": null,
    "correct": null
