@@ -128857,9 +128857,9 @@
    "tip": "P2",
    "tipName": "Joanna Garland",
    "prob": 0.6251,
-   "status": "open",
-   "result": null,
-   "correct": null
+   "status": "correct",
+   "result": "Sieger: P2",
+   "correct": true
   },
   "tn|wta|2026-12-14|lim j|stefanini l": {
    "sport": "tn",
@@ -128871,9 +128871,9 @@
    "tip": "P1",
    "tipName": "Lucrezia Stefanini",
    "prob": 0.6677,
-   "status": "open",
-   "result": null,
-   "correct": null
+   "status": "wrong",
+   "result": "Sieger: P2",
+   "correct": false
   },
   "tn|wta|2026-12-14|lene e|timofeeva m": {
    "sport": "tn",
@@ -128885,9 +128885,9 @@
    "tip": "P1",
    "tipName": "Maria Timofeeva",
    "prob": 0.7469,
-   "status": "open",
-   "result": null,
-   "correct": null
+   "status": "correct",
+   "result": "Sieger: P1",
+   "correct": true
   },
   "tn|wta|2026-12-14|avdeeva j|shuai z": {
    "sport": "tn",
@@ -128983,9 +128983,9 @@
    "tip": "P2",
    "tipName": "Lisa Pigato",
    "prob": 0.6593,
-   "status": "open",
-   "result": null,
-   "correct": null
+   "status": "correct",
+   "result": "Sieger: P2",
+   "correct": true
   },
   "tn|wta|2026-12-15|korpatsch t|lena friedsam a": {
    "sport": "tn",
@@ -129053,6 +129053,66 @@
    "tip": "P2",
    "tipName": "Alice Tubello",
    "prob": 0.6165,
+   "status": "open",
+   "result": null,
+   "correct": null
+  },
+  "fb|be2|2026-12-16|beerschot va|club brugge ii": {
+   "sport": "fb",
+   "comp": "Challenger Pro League (Belgien)",
+   "compId": "be2",
+   "date": "2026-12-16",
+   "label": "Beerschot VA – Club Brugge II",
+   "homeKey": "beerschot va",
+   "awayKey": "club brugge ii",
+   "tip": "1",
+   "tipName": "Beerschot VA",
+   "prob": 0.692,
+   "tipScore": "2:1",
+   "pOver25": 0.7659,
+   "status": "open",
+   "result": null,
+   "correct": null,
+   "exact": null
+  },
+  "tn|wta|2026-12-16|boulard l|pigato l": {
+   "sport": "tn",
+   "comp": "WTA · Open BLS de Limoges",
+   "date": "2026-12-16",
+   "label": "Liv Boulard – Lisa Pigato",
+   "p1Key": "boulard l",
+   "p2Key": "pigato l",
+   "tip": "P2",
+   "tipName": "Lisa Pigato",
+   "prob": 0.6593,
+   "status": "open",
+   "result": null,
+   "correct": null
+  },
+  "tn|wta|2026-12-16|jacquemot e|sorribes tormo s": {
+   "sport": "tn",
+   "comp": "WTA · Open BLS de Limoges",
+   "date": "2026-12-16",
+   "label": "Elsa Jacquemot – Sara Sorribes Tormo",
+   "p1Key": "jacquemot e",
+   "p2Key": "sorribes tormo s",
+   "tip": "P1",
+   "tipName": "Elsa Jacquemot",
+   "prob": 0.6069,
+   "status": "open",
+   "result": null,
+   "correct": null
+  },
+  "tn|wta|2026-12-16|avdeeva j|shuai z": {
+   "sport": "tn",
+   "comp": "WTA · Open BLS de Limoges",
+   "date": "2026-12-16",
+   "label": "Julia Avdeeva – Zhang Shuai",
+   "p1Key": "avdeeva j",
+   "p2Key": "shuai z",
+   "tip": "P2",
+   "tipName": "Zhang Shuai",
+   "prob": 0.6948,
    "status": "open",
    "result": null,
    "correct": null
