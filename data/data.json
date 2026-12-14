@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-13T19:33:37.345574+01:00",
+ "generatedAt": "2026-12-14T02:31:52.944553+01:00",
  "windowDays": 3,
  "days": [
-  "2026-12-13",
   "2026-12-14",
-  "2026-12-15"
+  "2026-12-15",
+  "2026-12-16"
  ],
  "football": [
   {
@@ -57,187 +57,15 @@
    "name": "1. Bundesliga",
    "flag": "🇩🇪",
    "espn": "ger.1",
-   "matches": [
-    {
-     "kickoff": "2026-12-13T19:30:00+01:00",
-     "home": "SV Werder Bremen",
-     "away": "Bayer 04 Leverkusen",
-     "homeIcon": "https://upload.wikimedia.org/wikipedia/commons/b/be/SV-Werder-Bremen-Logo.svg",
-     "awayIcon": "https://upload.wikimedia.org/wikipedia/de/f/f7/Bayer_Leverkusen_Logo.svg",
-     "matchday": 13,
-     "roundName": null,
-     "formHome": [
-      "S",
-      "N",
-      "S",
-      "U",
-      "N"
-     ],
-     "formAway": [
-      "N",
-      "S",
-      "S",
-      "S",
-      "S"
-     ],
-     "formHomeH": [
-      "S",
-      "U",
-      "S",
-      "S",
-      "U"
-     ],
-     "formAwayA": [
-      "U",
-      "S",
-      "N",
-      "S",
-      "S"
-     ],
-     "load14Home": 1,
-     "load14Away": 1,
-     "posHome": 7,
-     "posAway": 4,
-     "nTeams": 18,
-     "h2h": [
-      {
-       "date": "24.01.2026",
-       "home": "Bayer 04 Leverkusen",
-       "away": "SV Werder Bremen",
-       "score": "1:0"
-      },
-      {
-       "date": "30.08.2025",
-       "home": "SV Werder Bremen",
-       "away": "Bayer 04 Leverkusen",
-       "score": "3:3"
-      }
-     ],
-     "prediction": {
-      "pHome": 0.3128,
-      "pDraw": 0.222,
-      "pAway": 0.4652,
-      "pOver25": 0.664,
-      "pBtts": 0.6647,
-      "xgHome": 1.53,
-      "xgAway": 1.89,
-      "tipScore": "1:1",
-      "confidence": "hoch"
-     },
-     "pBtts": 0.6647,
-     "odds": {
-      "h": 3.82,
-      "d": 4.16,
-      "a": 1.88,
-      "src": "Pinnacle"
-     },
-     "value": {
-      "outcome": "1",
-      "edge": 0.0596,
-      "modelP": 0.3128,
-      "odds": 3.82
-     },
-     "scorersHome": [
-      {
-       "name": "N. Füllkrug",
-       "goals": 11
-      },
-      {
-       "name": "E. Dinkçi",
-       "goals": 4
-      },
-      {
-       "name": "M. Grüll",
-       "goals": 2
-      }
-     ],
-     "scorersAway": [
-      {
-       "name": "P. Schick",
-       "goals": 13
-      },
-      {
-       "name": "E. Fernández",
-       "goals": 3
-      },
-      {
-       "name": "Ibrahim Maza",
-       "goals": 3
-      }
-     ],
-     "scorersPeriod": "Saison",
-     "analysis": "Bayer 04 Leverkusen ist bei SV Werder Bremen leicht favorisiert (47 % zu 31 %). In der Tabelle stehen sich Platz 7 und Platz 4 gegenüber. Die Form spricht für Bayer 04 Leverkusen: 4 Siege aus den letzten 5 Spielen, SV Werder Bremen holte nur 2. Heim-/Auswärtsbilanz: SV Werder Bremen gewann 3 der letzten 5 Heimspiele, Bayer 04 Leverkusen 3 der letzten 5 Auswärtsspiele. Das letzte Duell (2026) endete 1:0 (Bayer 04 Leverkusen – SV Werder Bremen). Das Modell erwartet ein torreiches Spiel (xG 1,5:1,9; über 2,5 Tore: 66 %, beide Teams treffen zu 66 %). Gefährlichste Torschützen: bei SV Werder Bremen N. Füllkrug (11 Tore) und bei Bayer 04 Leverkusen P. Schick (13 Tore). Quoten-Hinweis: Das Modell hält Tipp 1 (Quote 3,82) für 6 Prozentpunkte wahrscheinlicher als der Markt. Personal: SV Werder Bremen fehlen 14 Spieler (u.a. F. Agu); Bayer 04 Leverkusen fehlen 13 Spieler (u.a. E. Ben Seghir).",
-     "injuriesHome": [
-      {
-       "name": "F. Agu",
-       "reason": "Calf Injury"
-      },
-      {
-       "name": "K. Topp",
-       "reason": "Knee Injury"
-      },
-      {
-       "name": "M. Weiser",
-       "reason": "Knee Injury"
-      },
-      {
-       "name": "O. Wojcik",
-       "reason": "Muscle Injury"
-      },
-      {
-       "name": "J. Njinmah",
-       "reason": "Thigh Injury"
-      },
-      {
-       "name": "J. Stage",
-       "reason": "Muscle Injury"
-      }
-     ],
-     "injuriesAway": [
-      {
-       "name": "E. Ben Seghir",
-       "reason": "Thigh Injury"
-      },
-      {
-       "name": "M. Culbreath",
-       "reason": "Injury"
-      },
-      {
-       "name": "K. Eichhorn",
-       "reason": "Illness"
-      },
-      {
-       "name": "M. Terrier",
-       "reason": "Muscle Injury"
-      },
-      {
-       "name": "G. Doue",
-       "reason": "Injury"
-      },
-      {
-       "name": "N. Tella",
-       "reason": "Injury"
-      }
-     ],
-     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Verletztenliste, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren.",
-     "news": [
-      {
-       "title": "LIVE! Topspiel: Bayer bei heimstarken Bremern gefordert - Schick auf der Bank",
-       "link": "https://www.kicker.de/live-topspiel-bayer-bei-heimstarken-bremern-gefordert-schick-auf-der-bank-1280796/artikel#omrss"
-      },
-      {
-       "title": "Krise setzt sich fort: Bayern verliert auch in Hoffenheim",
-       "link": "https://www.kicker.de/krise-setzt-sich-fort-bayern-verliert-auch-in-hoffenheim-1280741/artikel#omrss"
-      },
-      {
-       "title": "Bayern und Lautern benötigen Verlängerung - Hannover kegelt Hertha raus",
-       "link": "https://www.kicker.de/bayern-und-lautern-benoetigen-verlaengerung-hannover-kegelt-hertha-raus-1254101/artikel#omrss"
-      }
-     ]
-    }
-   ],
+   "matches": [],
    "seasonHasStarted": true,
-   "isCup": false
+   "isCup": false,
+   "nextMatch": {
+    "kickoff": "2026-12-18T20:30:00+01:00",
+    "home": "FC Bayern München",
+    "away": "SV Werder Bremen",
+    "matchday": 14
+   }
   },
   {
    "id": "bl2",
@@ -259,130 +87,15 @@
    "name": "3. Liga",
    "flag": "🇩🇪",
    "espn": "ger.3",
-   "matches": [
-    {
-     "kickoff": "2026-12-13T19:30:00+01:00",
-     "home": "Hansa Rostock",
-     "away": "SC Verl",
-     "homeIcon": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/F.C._Hansa_Rostock_Logo.svg/960px-F.C._Hansa_Rostock_Logo.svg.png?utm_source=de.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
-     "awayIcon": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/SC_Verl_Logo.svg/960px-SC_Verl_Logo.svg.png",
-     "matchday": 17,
-     "roundName": null,
-     "formHome": [
-      "N",
-      "S",
-      "N",
-      "S",
-      "S"
-     ],
-     "formAway": [
-      "N",
-      "N",
-      "N",
-      "U",
-      "S"
-     ],
-     "formHomeH": [
-      "S",
-      "N",
-      "U",
-      "S",
-      "S"
-     ],
-     "formAwayA": [
-      "U",
-      "N",
-      "N",
-      "N",
-      "U"
-     ],
-     "load14Home": 1,
-     "load14Away": 1,
-     "posHome": 8,
-     "posAway": 17,
-     "nTeams": 20,
-     "h2h": [
-      {
-       "date": "08.04.2026",
-       "home": "SC Verl",
-       "away": "Hansa Rostock",
-       "score": "1:2"
-      },
-      {
-       "date": "01.11.2025",
-       "home": "Hansa Rostock",
-       "away": "SC Verl",
-       "score": "2:2"
-      }
-     ],
-     "prediction": {
-      "pHome": 0.5215,
-      "pDraw": 0.2187,
-      "pAway": 0.2597,
-      "pOver25": 0.6417,
-      "pBtts": 0.6344,
-      "xgHome": 1.97,
-      "xgAway": 1.34,
-      "tipScore": "1:1",
-      "confidence": "hoch"
-     },
-     "pBtts": 0.6344,
-     "odds": {
-      "h": 1.57,
-      "d": 4.6,
-      "a": 4.6,
-      "src": "Tipico"
-     },
-     "value": null,
-     "scorersHome": [
-      {
-       "name": "A. Voglsammer",
-       "goals": 5
-      },
-      {
-       "name": "K. Fatkic",
-       "goals": 4
-      },
-      {
-       "name": "Bernie Lennemann",
-       "goals": 2
-      }
-     ],
-     "scorersAway": [
-      {
-       "name": "A. Leipold",
-       "goals": 2
-      },
-      {
-       "name": "D. Waidner",
-       "goals": 2
-      },
-      {
-       "name": "A. Mesanovic",
-       "goals": 2
-      }
-     ],
-     "scorersPeriod": "Saison",
-     "analysis": "Hansa Rostock ist gegen SC Verl leicht favorisiert (52 % zu 26 %). In der Tabelle stehen sich Platz 8 und Platz 17 gegenüber. Die Form spricht für Hansa Rostock: 3 Siege aus den letzten 5 Spielen, SC Verl holte nur 1. Heim-/Auswärtsbilanz: Hansa Rostock gewann 3 der letzten 5 Heimspiele, SC Verl 0 der letzten 5 Auswärtsspiele. Das letzte Duell (2026) endete 1:2 (SC Verl – Hansa Rostock). Das Modell erwartet ein torreiches Spiel (xG 2,0:1,3; über 2,5 Tore: 64 %, beide Teams treffen zu 63 %). Gefährlichste Torschützen: bei Hansa Rostock A. Voglsammer (5 Tore) und bei SC Verl A. Leipold (2 Tore).",
-     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: bestätigte Ausfälle, Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren.",
-     "news": [
-      {
-       "title": "Krise setzt sich fort: Bayern verliert auch in Hoffenheim",
-       "link": "https://www.kicker.de/krise-setzt-sich-fort-bayern-verliert-auch-in-hoffenheim-1280741/artikel#omrss"
-      },
-      {
-       "title": "Bayern und Lautern benötigen Verlängerung - Hannover kegelt Hertha raus",
-       "link": "https://www.kicker.de/bayern-und-lautern-benoetigen-verlaengerung-hannover-kegelt-hertha-raus-1254101/artikel#omrss"
-      },
-      {
-       "title": "LIVE! Bleibt Rostock gegen Verl in der Erfolgsspur?",
-       "link": "https://www.kicker.de/rostock-gegen-verl-2026-liga-5233373/spielbericht#omrss"
-      }
-     ]
-    }
-   ],
+   "matches": [],
    "seasonHasStarted": true,
-   "isCup": false
+   "isCup": false,
+   "nextMatch": {
+    "kickoff": "2026-12-18T19:00:00+01:00",
+    "home": "Viktoria Köln",
+    "away": "SV Waldhof Mannheim",
+    "matchday": 18
+   }
   },
   {
    "id": "pl",
@@ -390,181 +103,6 @@
    "flag": "🏴󠁧󠁢󠁥󠁮󠁧󠁿",
    "espn": "eng.1",
    "matches": [
-    {
-     "kickoff": "2026-12-13T20:00:00+01:00",
-     "home": "Crystal Palace",
-     "away": "Manchester United",
-     "homeIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
-     "awayIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
-     "matchday": null,
-     "roundName": null,
-     "formHome": [
-      "N",
-      "N",
-      "N",
-      "N",
-      "U"
-     ],
-     "formAway": [
-      "U",
-      "N",
-      "N",
-      "N",
-      "S"
-     ],
-     "formHomeH": [
-      "N",
-      "S",
-      "N",
-      "N",
-      "N"
-     ],
-     "formAwayA": [
-      "U",
-      "U",
-      "N",
-      "N",
-      "N"
-     ],
-     "load14Home": 2,
-     "load14Away": 2,
-     "posHome": 20,
-     "posAway": 19,
-     "nTeams": 20,
-     "h2h": [
-      {
-       "date": "01.03.2026",
-       "home": "Man United",
-       "away": "Crystal Palace",
-       "score": "2:1"
-      },
-      {
-       "date": "30.11.2025",
-       "home": "Crystal Palace",
-       "away": "Man United",
-       "score": "1:2"
-      }
-     ],
-     "prediction": {
-      "pHome": 0.3223,
-      "pDraw": 0.2167,
-      "pAway": 0.4609,
-      "pOver25": 0.6949,
-      "pBtts": 0.69,
-      "xgHome": 1.62,
-      "xgAway": 1.97,
-      "tipScore": "1:1",
-      "confidence": "hoch"
-     },
-     "pBtts": 0.69,
-     "odds": {
-      "h": 3.25,
-      "d": 3.84,
-      "a": 2.16,
-      "src": "Pinnacle"
-     },
-     "value": null,
-     "scorersHome": [],
-     "scorersAway": [
-      {
-       "name": "Bruno Fernandes",
-       "goals": 5
-      },
-      {
-       "name": "B. Mbeumo",
-       "goals": 4
-      }
-     ],
-     "scorersPeriod": "Saison",
-     "analysis": "Manchester United ist bei Crystal Palace leicht favorisiert (46 % zu 32 %). In der Tabelle stehen sich Platz 20 und Platz 19 gegenüber. Heim-/Auswärtsbilanz: Crystal Palace gewann 1 der letzten 5 Heimspiele, Manchester United 0 der letzten 5 Auswärtsspiele. Das letzte Duell (2026) endete 2:1 (Man United – Crystal Palace). Das Modell erwartet ein torreiches Spiel (xG 1,6:2,0; über 2,5 Tore: 69 %, beide Teams treffen zu 69 %). Die Aufstellungen sind offiziell (3-4-2-1 gegen 4-2-3-1). Personal: Crystal Palace fehlen 12 Spieler (u.a. I. Sarr); Manchester United fehlen 21 Spieler (u.a. T. Heaton).",
-     "injuriesHome": [
-      {
-       "name": "I. Sarr",
-       "reason": "Injury"
-      },
-      {
-       "name": "E. Nketiah",
-       "reason": "Injury"
-      },
-      {
-       "name": "A. Disasi",
-       "reason": "Red Card"
-      },
-      {
-       "name": "D. Henderson",
-       "reason": "Foot Injury"
-      },
-      {
-       "name": "B. Chilwell",
-       "reason": "Injury"
-      },
-      {
-       "name": "J. Larsen",
-       "reason": "Ankle Injury"
-      }
-     ],
-     "injuriesAway": [
-      {
-       "name": "T. Heaton",
-       "reason": "Injury"
-      },
-      {
-       "name": "M. Mount",
-       "reason": "Foot Injury"
-      },
-      {
-       "name": "M. de Ligt",
-       "reason": "Back Injury"
-      },
-      {
-       "name": "C. Baleba",
-       "reason": "Ankle Injury"
-      },
-      {
-       "name": "A. Diallo",
-       "reason": "Injury"
-      },
-      {
-       "name": "L. Shaw",
-       "reason": "Injury"
-      }
-     ],
-     "lineups": {
-      "home": {
-       "formation": "3-4-2-1",
-       "xi": [
-        "D. Henderson",
-        "C. Richards",
-        "A. Disasi",
-        "J. Canvot",
-        "Óscar Mingueza",
-        "D. Kamada",
-        "A. Wharton",
-        "B. Chilwell",
-        "D. Osorio",
-        "Yeremy Pino",
-        "J. Mateta"
-       ]
-      },
-      "away": {
-       "formation": "4-2-3-1",
-       "xi": [
-        "S. Lammens",
-        "Diogo Dalot",
-        "H. Maguire",
-        "A. Heaven",
-        "L. Shaw",
-        "Y. Tielemans",
-        "Andrey Santos",
-        "B. Mbeumo",
-        "Bruno Fernandes",
-        "M. Mount",
-        "J. Zirkzee"
-       ]
-      }
-     },
-     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Verletztenliste, offizielle Aufstellungen, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
-    },
     {
      "kickoff": "2026-12-14T21:00:00+01:00",
      "home": "Hull City",
@@ -603,8 +141,8 @@
      ],
      "load14Home": 2,
      "load14Away": 2,
-     "posHome": 10,
-     "posAway": 11,
+     "posHome": 11,
+     "posAway": 12,
      "nTeams": 20,
      "h2h": [],
      "prediction": {
@@ -620,9 +158,9 @@
      },
      "pBtts": 0.4084,
      "odds": {
-      "h": 4.55,
-      "d": 3.68,
-      "a": 1.85,
+      "h": 4.53,
+      "d": 3.73,
+      "a": 1.84,
       "src": "Pinnacle"
      },
      "value": null,
@@ -700,156 +238,6 @@
    "espn": "ita.1",
    "matches": [
     {
-     "kickoff": "2026-12-13T20:45:00+01:00",
-     "home": "Napoli",
-     "away": "AC Milan",
-     "homeIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
-     "awayIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
-     "matchday": null,
-     "roundName": null,
-     "formHome": [
-      "N",
-      "U",
-      "S",
-      "U",
-      "N"
-     ],
-     "formAway": [
-      "S",
-      "S",
-      "S",
-      "S",
-      "S"
-     ],
-     "formHomeH": [
-      "S",
-      "U",
-      "U",
-      "S",
-      "N"
-     ],
-     "formAwayA": [
-      "U",
-      "U",
-      "S",
-      "S",
-      "S"
-     ],
-     "load14Home": 1,
-     "load14Away": 2,
-     "posHome": 9,
-     "posAway": 4,
-     "nTeams": 20,
-     "h2h": [
-      {
-       "date": "06.04.2026",
-       "home": "Napoli",
-       "away": "Milan",
-       "score": "1:0"
-      },
-      {
-       "date": "28.09.2025",
-       "home": "Milan",
-       "away": "Napoli",
-       "score": "2:1"
-      }
-     ],
-     "prediction": {
-      "pHome": 0.3505,
-      "pDraw": 0.2864,
-      "pAway": 0.363,
-      "pOver25": 0.394,
-      "pBtts": 0.4588,
-      "xgHome": 1.12,
-      "xgAway": 1.14,
-      "tipScore": "1:1",
-      "confidence": "hoch"
-     },
-     "pBtts": 0.4588,
-     "odds": {
-      "h": 2.27,
-      "d": 3.46,
-      "a": 3.32,
-      "src": "Pinnacle"
-     },
-     "value": {
-      "outcome": "2",
-      "edge": 0.0708,
-      "modelP": 0.363,
-      "odds": 3.32
-     },
-     "scorersHome": [],
-     "scorersAway": [
-      {
-       "name": "A. Rabiot",
-       "goals": 6
-      },
-      {
-       "name": "A. Cissè",
-       "goals": 6
-      },
-      {
-       "name": "C. Pulišić",
-       "goals": 5
-      }
-     ],
-     "scorersPeriod": "Saison",
-     "analysis": "Zwischen Napoli und AC Milan deutet das Modell auf ein Duell auf Augenhöhe hin (Sieg Napoli 35 %, Unentschieden 29 %, Sieg AC Milan 36 %). In der Tabelle stehen sich Platz 9 und Platz 4 gegenüber. Die Form spricht für AC Milan: 5 Siege aus den letzten 5 Spielen, Napoli holte nur 1. Heim-/Auswärtsbilanz: Napoli gewann 2 der letzten 5 Heimspiele, AC Milan 3 der letzten 5 Auswärtsspiele. Das letzte Duell (2026) endete 1:0 (Napoli – Milan). Das Modell erwartet eher wenige Tore (xG 1,1:1,1; über 2,5 Tore: 39 %, beide Teams treffen zu 46 %). Quoten-Hinweis: Das Modell hält Tipp 2 (Quote 3,32) für 7 Prozentpunkte wahrscheinlicher als der Markt. Personal: Napoli fehlen 21 Spieler (u.a. M. Folorunsho); AC Milan fehlen 17 Spieler (u.a. Y. Fofana).",
-     "injuriesHome": [
-      {
-       "name": "M. Folorunsho",
-       "reason": "Inactive"
-      },
-      {
-       "name": "P. Mazzocchi",
-       "reason": "Knee Injury"
-      },
-      {
-       "name": "S. McTominay",
-       "reason": "Heart Problems"
-      },
-      {
-       "name": "Giovane",
-       "reason": "Groin Injury"
-      },
-      {
-       "name": "Luca Marianucci",
-       "reason": "Jumpers Knee"
-      },
-      {
-       "name": "A. Buongiorno",
-       "reason": "Jumpers Knee"
-      }
-     ],
-     "injuriesAway": [
-      {
-       "name": "Y. Fofana",
-       "reason": "Transfer negotiations"
-      },
-      {
-       "name": "S. Gimenez",
-       "reason": "Ankle Injury"
-      },
-      {
-       "name": "R. Leao",
-       "reason": "Muscle Injury"
-      },
-      {
-       "name": "C. Nkunku",
-       "reason": "Inactive"
-      },
-      {
-       "name": "F. Tomori",
-       "reason": "Transfer negotiations"
-      },
-      {
-       "name": "M. Gabbia",
-       "reason": "Ankle Injury"
-      }
-     ],
-     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Verletztenliste, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
-    },
-    {
      "kickoff": "2026-12-14T18:30:00+01:00",
      "home": "Atalanta",
      "away": "Genoa",
@@ -885,7 +273,7 @@
       "S",
       "N"
      ],
-     "load14Home": 2,
+     "load14Home": 1,
      "load14Away": 1,
      "posHome": 10,
      "posAway": 11,
@@ -917,9 +305,9 @@
      },
      "pBtts": 0.5317,
      "odds": {
-      "h": 1.82,
-      "d": 3.94,
-      "a": 4.35,
+      "h": 1.85,
+      "d": 3.93,
+      "a": 4.19,
       "src": "Pinnacle"
      },
      "value": null,
@@ -1046,9 +434,9 @@
      },
      "pBtts": 0.5983,
      "odds": {
-      "h": 1.4,
-      "d": 5.18,
-      "a": 7.94,
+      "h": 1.39,
+      "d": 5.19,
+      "a": 7.97,
       "src": "Pinnacle"
      },
      "value": null,
@@ -1126,148 +514,6 @@
    "espn": "esp.1",
    "matches": [
     {
-     "kickoff": "2026-12-13T21:00:00+01:00",
-     "home": "Real Madrid",
-     "away": "Osasuna",
-     "homeIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
-     "awayIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
-     "matchday": null,
-     "roundName": null,
-     "formHome": [
-      "S",
-      "S",
-      "N",
-      "S",
-      "U"
-     ],
-     "formAway": [
-      "N",
-      "U",
-      "S",
-      "U",
-      "S"
-     ],
-     "formHomeH": [
-      "S",
-      "S",
-      "S",
-      "S",
-      "N"
-     ],
-     "formAwayA": [
-      "N",
-      "N",
-      "N",
-      "N",
-      "U"
-     ],
-     "load14Home": 2,
-     "load14Away": 1,
-     "posHome": 2,
-     "posAway": 12,
-     "nTeams": 20,
-     "h2h": [
-      {
-       "date": "21.02.2026",
-       "home": "Osasuna",
-       "away": "Real Madrid",
-       "score": "2:1"
-      },
-      {
-       "date": "19.08.2025",
-       "home": "Real Madrid",
-       "away": "Osasuna",
-       "score": "1:0"
-      }
-     ],
-     "prediction": {
-      "pHome": 0.7787,
-      "pDraw": 0.1465,
-      "pAway": 0.0746,
-      "pOver25": 0.6034,
-      "pBtts": 0.431,
-      "xgHome": 2.49,
-      "xgAway": 0.64,
-      "tipScore": "2:0",
-      "confidence": "hoch"
-     },
-     "pBtts": 0.431,
-     "odds": {
-      "h": 1.12,
-      "d": 10.8,
-      "a": 20.54,
-      "src": "Pinnacle"
-     },
-     "value": null,
-     "scorersHome": [
-      {
-       "name": "Kylian Mbappé",
-       "goals": 14
-      }
-     ],
-     "scorersAway": [
-      {
-       "name": "Ante Budimir",
-       "goals": 10
-      }
-     ],
-     "scorersPeriod": "Saison",
-     "analysis": "Real Madrid geht als klarer Favorit (78 %) in das Heimspiel gegen Osasuna. In der Tabelle stehen sich Platz 2 und Platz 11 gegenüber. Heim-/Auswärtsbilanz: Real Madrid gewann 4 der letzten 5 Heimspiele, Osasuna 0 der letzten 5 Auswärtsspiele. Das letzte Duell (2026) endete 2:1 (Osasuna – Real Madrid). Das Modell erwartet ein torreiches Spiel (xG 2,5:0,6; über 2,5 Tore: 60 %, beide Teams treffen zu 43 %). Gefährlichste Torschützen: bei Real Madrid Kylian Mbappé (14 Tore) und bei Osasuna Ante Budimir (10 Tore). Personal: Real Madrid fehlen 14 Spieler (u.a. R. Asencio); Osasuna fehlen 12 Spieler (u.a. V. Rosier).",
-     "injuriesHome": [
-      {
-       "name": "R. Asencio",
-       "reason": "Muscle Injury"
-      },
-      {
-       "name": "Eder Militao",
-       "reason": "Hamstring Injury"
-      },
-      {
-       "name": "Endrick",
-       "reason": "Muscle Injury"
-      },
-      {
-       "name": "F. Mendy",
-       "reason": "Hip Injury"
-      },
-      {
-       "name": "T. Pitarch",
-       "reason": "Knee Injury"
-      },
-      {
-       "name": "Rodrygo",
-       "reason": "Knee Injury"
-      }
-     ],
-     "injuriesAway": [
-      {
-       "name": "V. Rosier",
-       "reason": "Hamstring Injury"
-      },
-      {
-       "name": "J. Herrando",
-       "reason": "Muscle Injury"
-      },
-      {
-       "name": "A. Oroz",
-       "reason": "Muscle Injury"
-      },
-      {
-       "name": "M. Gomez",
-       "reason": "Hamstring Injury"
-      },
-      {
-       "name": "K. Barja",
-       "reason": "Muscle Injury"
-      },
-      {
-       "name": "A. Bonel",
-       "reason": "Inactive"
-      }
-     ],
-     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Verletztenliste, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
-    },
-    {
      "kickoff": "2026-12-14T21:00:00+01:00",
      "home": "Espanyol",
      "away": "Celta Vigo",
@@ -1303,7 +549,7 @@
       "N",
       "N"
      ],
-     "load14Home": 2,
+     "load14Home": 1,
      "load14Away": 1,
      "posHome": 14,
      "posAway": 16,
@@ -1335,9 +581,9 @@
      },
      "pBtts": 0.3941,
      "odds": {
-      "h": 2.65,
+      "h": 2.62,
       "d": 3.18,
-      "a": 2.95,
+      "a": 2.99,
       "src": "Pinnacle"
      },
      "value": null,
@@ -1415,83 +661,6 @@
    "espn": "esp.2",
    "matches": [
     {
-     "kickoff": "2026-12-13T21:00:00+01:00",
-     "home": "Real Valladolid",
-     "away": "Tenerife",
-     "homeIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/95.png",
-     "awayIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/245.png",
-     "matchday": null,
-     "roundName": null,
-     "formHome": [
-      "S",
-      "N",
-      "U",
-      "S",
-      "N"
-     ],
-     "formAway": [
-      "S",
-      "U",
-      "N",
-      "U",
-      "S"
-     ],
-     "formHomeH": [
-      "S",
-      "N",
-      "S",
-      "N",
-      "S"
-     ],
-     "formAwayA": [
-      "N",
-      "U",
-      "U",
-      "N",
-      "S"
-     ],
-     "load14Home": 1,
-     "load14Away": 2,
-     "posHome": 13,
-     "posAway": 12,
-     "nTeams": 22,
-     "h2h": [],
-     "prediction": {
-      "pHome": 0.4435,
-      "pDraw": 0.2642,
-      "pAway": 0.2923,
-      "pOver25": 0.463,
-      "pBtts": 0.5073,
-      "xgHome": 1.42,
-      "xgAway": 1.1,
-      "tipScore": "1:1",
-      "confidence": "hoch"
-     },
-     "pBtts": 0.5073,
-     "odds": {
-      "h": 1.93,
-      "d": 3.35,
-      "a": 4.0,
-      "src": "Unibet (NL)"
-     },
-     "value": null,
-     "scorersHome": [
-      {
-       "name": "Adrian Arnuncio",
-       "goals": 5
-      }
-     ],
-     "scorersAway": [
-      {
-       "name": "Enric Gallego",
-       "goals": 9
-      }
-     ],
-     "scorersPeriod": "Saison",
-     "analysis": "Real Valladolid ist gegen Tenerife leicht favorisiert (45 % zu 29 %). In der Tabelle stehen sich Platz 12 und Platz 11 gegenüber. Heim-/Auswärtsbilanz: Real Valladolid gewann 3 der letzten 5 Heimspiele, Tenerife 1 der letzten 5 Auswärtsspiele. Das Modell erwartet eine offene Tor-Ausbeute (xG 1,4:1,1; über 2,5 Tore: 46 %, beide Teams treffen zu 51 %). Gefährlichste Torschützen: bei Tenerife Enric Gallego (9 Tore).",
-     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: bestätigte Ausfälle, Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
-    },
-    {
      "kickoff": "2026-12-14T20:30:00+01:00",
      "home": "Eldense",
      "away": "FC Andorra",
@@ -1546,9 +715,9 @@
      },
      "pBtts": 0.5646,
      "odds": {
-      "h": 2.42,
+      "h": 2.52,
       "d": 3.15,
-      "a": 2.75,
+      "a": 2.65,
       "src": "Betsson"
      },
      "value": null,
@@ -1576,150 +745,7 @@
    "name": "Ligue 1",
    "flag": "🇫🇷",
    "espn": "fra.1",
-   "matches": [
-    {
-     "kickoff": "2026-12-13T20:45:00+01:00",
-     "home": "Lyon",
-     "away": "Marseille",
-     "homeIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/167.png",
-     "awayIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/176.png",
-     "matchday": null,
-     "roundName": null,
-     "formHome": [
-      "S",
-      "N",
-      "S",
-      "N",
-      "S"
-     ],
-     "formAway": [
-      "S",
-      "S",
-      "N",
-      "S",
-      "S"
-     ],
-     "formHomeH": [
-      "S",
-      "S",
-      "S",
-      "S",
-      "N"
-     ],
-     "formAwayA": [
-      "N",
-      "S",
-      "S",
-      "S",
-      "S"
-     ],
-     "load14Home": 1,
-     "load14Away": 1,
-     "posHome": 4,
-     "posAway": 2,
-     "nTeams": 18,
-     "h2h": [
-      {
-       "date": "01.03.2026",
-       "home": "Marseille",
-       "away": "Lyon",
-       "score": "3:2"
-      },
-      {
-       "date": "31.08.2025",
-       "home": "Lyon",
-       "away": "Marseille",
-       "score": "1:0"
-      }
-     ],
-     "prediction": {
-      "pHome": 0.4064,
-      "pDraw": 0.2464,
-      "pAway": 0.3472,
-      "pOver25": 0.5575,
-      "pBtts": 0.5875,
-      "xgHome": 1.52,
-      "xgAway": 1.39,
-      "tipScore": "1:1",
-      "confidence": "hoch"
-     },
-     "pBtts": 0.5875,
-     "odds": {
-      "h": 2.22,
-      "d": 3.49,
-      "a": 3.4,
-      "src": "Pinnacle"
-     },
-     "value": {
-      "outcome": "2",
-      "edge": 0.062,
-      "modelP": 0.3472,
-      "odds": 3.4
-     },
-     "scorersHome": [],
-     "scorersAway": [
-      {
-       "name": "Amine Gouiri",
-       "goals": 9
-      }
-     ],
-     "scorersPeriod": "Saison",
-     "analysis": "Zwischen Lyon und Marseille deutet das Modell auf ein Duell auf Augenhöhe hin (Sieg Lyon 40 %, Unentschieden 25 %, Sieg Marseille 35 %). In der Tabelle stehen sich Platz 4 und Platz 2 gegenüber. Heim-/Auswärtsbilanz: Lyon gewann 4 der letzten 5 Heimspiele, Marseille 4 der letzten 5 Auswärtsspiele. Das letzte Duell (2026) endete 3:2 (Marseille – Lyon). Das Modell erwartet ein torreiches Spiel (xG 1,5:1,4; über 2,5 Tore: 56 %, beide Teams treffen zu 59 %). Gefährlichste Torschützen: bei Marseille Amine Gouiri (9 Tore). Quoten-Hinweis: Das Modell hält Tipp 2 (Quote 3,40) für 6 Prozentpunkte wahrscheinlicher als der Markt. Personal: Lyon fehlen 24 Spieler (u.a. Abner Vinicius); Marseille fehlen 11 Spieler (u.a. L. Balerdi).",
-     "injuriesHome": [
-      {
-       "name": "Abner Vinicius",
-       "reason": "Rest"
-      },
-      {
-       "name": "R. Kluivert",
-       "reason": "Rest"
-      },
-      {
-       "name": "A. Maitland-Niles",
-       "reason": "Rest"
-      },
-      {
-       "name": "K. Merah",
-       "reason": "Ankle Injury"
-      },
-      {
-       "name": "M. Niakhate",
-       "reason": "Ankle Injury"
-      },
-      {
-       "name": "J. Duranville",
-       "reason": "Muscle Injury"
-      }
-     ],
-     "injuriesAway": [
-      {
-       "name": "L. Balerdi",
-       "reason": "Calf Injury"
-      },
-      {
-       "name": "F. Moumbagna",
-       "reason": "Injury"
-      },
-      {
-       "name": "Q. Timber",
-       "reason": "Yellow Cards"
-      },
-      {
-       "name": "I. Paixao",
-       "reason": "Muscle Injury"
-      },
-      {
-       "name": "G. Kondogbia",
-       "reason": "Thigh Injury"
-      },
-      {
-       "name": "T. Nnadi",
-       "reason": "Knee Injury"
-      }
-     ],
-     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Verletztenliste, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
-    }
-   ],
+   "matches": [],
    "seasonHasStarted": true,
    "isCup": false
   },
@@ -1815,312 +841,7 @@
    "name": "Eredivisie",
    "flag": "🇳🇱",
    "espn": "ned.1",
-   "matches": [
-    {
-     "kickoff": "2026-12-13T17:00:00+01:00",
-     "home": "Twente",
-     "away": "Sparta Rotterdam",
-     "homeIcon": null,
-     "awayIcon": null,
-     "matchday": null,
-     "roundName": "Regular Season - 16",
-     "formHome": [
-      "S",
-      "U",
-      "S",
-      "S",
-      "N"
-     ],
-     "formAway": [
-      "S",
-      "N",
-      "N",
-      "U",
-      "N"
-     ],
-     "formHomeH": [
-      "S",
-      "S",
-      "N",
-      "U",
-      "S"
-     ],
-     "formAwayA": [
-      "N",
-      "U",
-      "S",
-      "N",
-      "U"
-     ],
-     "load14Home": 1,
-     "load14Away": 1,
-     "posHome": 4,
-     "posAway": 15,
-     "nTeams": 18,
-     "h2h": [
-      {
-       "date": "10.05.2026",
-       "home": "Twente",
-       "away": "Sparta Rotterdam",
-       "score": "4:0"
-      },
-      {
-       "date": "19.09.2025",
-       "home": "Sparta Rotterdam",
-       "away": "Twente",
-       "score": "1:5"
-      }
-     ],
-     "prediction": {
-      "pHome": 0.7736,
-      "pDraw": 0.1371,
-      "pAway": 0.0886,
-      "pOver25": 0.7079,
-      "pBtts": 0.5437,
-      "xgHome": 2.8,
-      "xgAway": 0.87,
-      "tipScore": "2:0",
-      "confidence": "hoch"
-     },
-     "pBtts": 0.5437,
-     "odds": null,
-     "value": null,
-     "scorersHome": [
-      {
-       "name": "Wout Weghorst",
-       "goals": 9
-      }
-     ],
-     "scorersAway": [
-      {
-       "name": "Milan Zonneveld",
-       "goals": 8
-      }
-     ],
-     "scorersPeriod": "Saison",
-     "analysis": "Twente geht als klarer Favorit (77 %) in das Heimspiel gegen Sparta Rotterdam. In der Tabelle stehen sich Platz 3 und Platz 15 gegenüber. Die Form spricht für Twente: 3 Siege aus den letzten 5 Spielen, Sparta Rotterdam holte nur 1. Heim-/Auswärtsbilanz: Twente gewann 3 der letzten 5 Heimspiele, Sparta Rotterdam 1 der letzten 5 Auswärtsspiele. Das letzte Duell (2026) endete 4:0 (Twente – Sparta Rotterdam). Das Modell erwartet ein torreiches Spiel (xG 2,8:0,9; über 2,5 Tore: 71 %, beide Teams treffen zu 54 %). Gefährlichste Torschützen: bei Twente Wout Weghorst (9 Tore) und bei Sparta Rotterdam Milan Zonneveld (8 Tore). Personal: Twente fehlen 10 Spieler (u.a. M. Hilgers); Sparta Rotterdam fehlen 9 Spieler (u.a. J. Baas).",
-     "injuriesHome": [
-      {
-       "name": "M. Hilgers",
-       "reason": "Knee Injury"
-      },
-      {
-       "name": "S. Lemkin",
-       "reason": "Injury"
-      },
-      {
-       "name": "K. Hlynsson",
-       "reason": "Inactive"
-      },
-      {
-       "name": "F. Thorvaldsen",
-       "reason": "Inactive"
-      },
-      {
-       "name": "L. Unnerstall",
-       "reason": "Inactive"
-      },
-      {
-       "name": "M. Bruns",
-       "reason": "Inactive"
-      }
-     ],
-     "injuriesAway": [
-      {
-       "name": "J. Baas",
-       "reason": "Yellow Cards"
-      },
-      {
-       "name": "A. Kostic",
-       "reason": "Lacking Match Fitness"
-      },
-      {
-       "name": "R. van Cruijsen",
-       "reason": "Injury"
-      },
-      {
-       "name": "S. Mito",
-       "reason": "Injury"
-      },
-      {
-       "name": "M. van Bergen",
-       "reason": "Inactive"
-      },
-      {
-       "name": "M. Brouwer",
-       "reason": "Injury"
-      }
-     ],
-     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Verletztenliste. Nicht in den Zahlen enthalten: Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
-    },
-    {
-     "kickoff": "2026-12-13T20:00:00+01:00",
-     "home": "Ajax Amsterdam",
-     "away": "SC Cambuur",
-     "homeIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
-     "awayIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/3736.png",
-     "matchday": null,
-     "roundName": null,
-     "formHome": [
-      "S",
-      "U",
-      "S",
-      "U",
-      "S"
-     ],
-     "formAway": [
-      "S",
-      "N",
-      "S",
-      "U",
-      "N"
-     ],
-     "formHomeH": [
-      "U",
-      "U",
-      "S",
-      "S",
-      "S"
-     ],
-     "formAwayA": [
-      "U",
-      "S",
-      "S",
-      "S",
-      "N"
-     ],
-     "load14Home": 1,
-     "load14Away": 1,
-     "posHome": 3,
-     "posAway": 12,
-     "nTeams": 18,
-     "h2h": [],
-     "prediction": {
-      "pHome": 0.6969,
-      "pDraw": 0.1548,
-      "pAway": 0.1475,
-      "pOver25": 0.7888,
-      "pBtts": 0.6896,
-      "xgHome": 2.89,
-      "xgAway": 1.31,
-      "tipScore": "2:1",
-      "confidence": "hoch"
-     },
-     "pBtts": 0.6896,
-     "odds": {
-      "h": 1.3,
-      "d": 5.61,
-      "a": 8.08,
-      "src": "Betsson"
-     },
-     "value": null,
-     "scorersHome": [
-      {
-       "name": "Tolu Arokodare",
-       "goals": 9
-      },
-      {
-       "name": "Julian Brandt",
-       "goals": 8
-      }
-     ],
-     "scorersAway": [
-      {
-       "name": "Rafik El Arguioui",
-       "goals": 8
-      }
-     ],
-     "scorersPeriod": "Saison",
-     "analysis": "Ajax Amsterdam geht als klarer Favorit (70 %) in das Heimspiel gegen SC Cambuur. In der Tabelle stehen sich Platz 2 und Platz 9 gegenüber. Heim-/Auswärtsbilanz: Ajax Amsterdam gewann 3 der letzten 5 Heimspiele, SC Cambuur 3 der letzten 5 Auswärtsspiele. Das Modell erwartet ein torreiches Spiel (xG 2,9:1,3; über 2,5 Tore: 79 %, beide Teams treffen zu 69 %). Gefährlichste Torschützen: bei Ajax Amsterdam Tolu Arokodare (9 Tore) und bei SC Cambuur Rafik El Arguioui (8 Tore). Die Aufstellungen sind offiziell (4-3-3 gegen 4-2-3-1). Personal: Ajax Amsterdam fehlen 21 Spieler (u.a. R. Bounida); SC Cambuur fehlen 11 Spieler (u.a. W. Kooistra).",
-     "injuriesHome": [
-      {
-       "name": "R. Bounida",
-       "reason": "Injury"
-      },
-      {
-       "name": "J. Faberski",
-       "reason": "Knee Injury"
-      },
-      {
-       "name": "A. Kaplan",
-       "reason": "Knee Injury"
-      },
-      {
-       "name": "J. Sutalo",
-       "reason": "Injury"
-      },
-      {
-       "name": "A. van Axel Dongen",
-       "reason": "Thigh Injury"
-      },
-      {
-       "name": "D. Blind",
-       "reason": "Injury"
-      }
-     ],
-     "injuriesAway": [
-      {
-       "name": "W. Kooistra",
-       "reason": "Injury"
-      },
-      {
-       "name": "D. Visser",
-       "reason": "Knee Injury"
-      },
-      {
-       "name": "R. van de Pavert",
-       "reason": "Personal Reasons"
-      },
-      {
-       "name": "W. Asselman",
-       "reason": "Inactive"
-      },
-      {
-       "name": "N. Binder",
-       "reason": "Injury"
-      },
-      {
-       "name": "J. Amofa",
-       "reason": "Injury"
-      }
-     ],
-     "lineups": {
-      "home": {
-       "formation": "4-3-3",
-       "xi": [
-        "M. Paes",
-        "A. Gaaei",
-        "A. Bouwman",
-        "Y. Baas",
-        "Lucas Rosa",
-        "D. Klaassen",
-        "S. Amrabat",
-        "J. Brandt",
-        "Rayane Bounida",
-        "T. Arokodare",
-        "O. Gloukh"
-       ]
-      },
-      "away": {
-       "formation": "4-2-3-1",
-       "xi": [
-        "T. Jansen",
-        "D. Bouah",
-        "I. Baouf",
-        "B. van Duijl",
-        "M. Costarelli",
-        "Daan Visser",
-        "M. Maertens",
-        "J. Çeka",
-        "R. El Arguioui",
-        "Iwan Henstra",
-        "N. Binder"
-       ]
-      }
-     },
-     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Verletztenliste, offizielle Aufstellungen, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
-    }
-   ],
+   "matches": [],
    "seasonHasStarted": true,
    "isCup": false
   },
@@ -2295,9 +1016,9 @@
      },
      "pBtts": 0.6882,
      "odds": {
-      "h": 1.75,
-      "d": 3.9,
-      "a": 3.7,
+      "h": 1.73,
+      "d": 4.0,
+      "a": 3.8,
       "src": "William Hill"
      },
      "value": null,
@@ -2341,100 +1062,6 @@
    "espn": "por.1",
    "matches": [
     {
-     "kickoff": "2026-12-13T21:30:00+01:00",
-     "home": "FC Porto",
-     "away": "Estrela",
-     "homeIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/437.png",
-     "awayIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/21610.png",
-     "matchday": null,
-     "roundName": null,
-     "formHome": [
-      "S",
-      "S",
-      "S",
-      "S",
-      "U"
-     ],
-     "formAway": [
-      "N",
-      "N",
-      "N",
-      "U",
-      "S"
-     ],
-     "formHomeH": [
-      "S",
-      "S",
-      "S",
-      "S",
-      "S"
-     ],
-     "formAwayA": [
-      "S",
-      "U",
-      "N",
-      "N",
-      "U"
-     ],
-     "load14Home": 1,
-     "load14Away": 1,
-     "posHome": 1,
-     "posAway": 13,
-     "nTeams": 18,
-     "h2h": [
-      {
-       "date": "26.04.2026",
-       "home": "Estrela",
-       "away": "Porto",
-       "score": "1:2"
-      },
-      {
-       "date": "15.12.2025",
-       "home": "Porto",
-       "away": "Estrela",
-       "score": "3:1"
-      }
-     ],
-     "prediction": {
-      "pHome": 0.8503,
-      "pDraw": 0.1068,
-      "pAway": 0.0421,
-      "pOver25": 0.6495,
-      "pBtts": 0.373,
-      "xgHome": 2.84,
-      "xgAway": 0.5,
-      "tipScore": "2:0",
-      "confidence": "hoch"
-     },
-     "pBtts": 0.373,
-     "odds": {
-      "h": 1.14,
-      "d": 8.5,
-      "a": 15.0,
-      "src": "William Hill"
-     },
-     "value": null,
-     "scorersHome": [
-      {
-       "name": "Gabri Veiga",
-       "goals": 7
-      },
-      {
-       "name": "Borja Sainz",
-       "goals": 7
-      }
-     ],
-     "scorersAway": [
-      {
-       "name": "Leandro Antonetti",
-       "goals": 5
-      }
-     ],
-     "scorersPeriod": "Saison",
-     "analysis": "FC Porto geht als klarer Favorit (85 %) in das Heimspiel gegen Estrela. In der Tabelle stehen sich Platz 1 und Platz 11 gegenüber. Die Form spricht für FC Porto: 4 Siege aus den letzten 5 Spielen, Estrela holte nur 1. Heim-/Auswärtsbilanz: FC Porto gewann 5 der letzten 5 Heimspiele, Estrela 1 der letzten 5 Auswärtsspiele. Das letzte Duell (2026) endete 1:2 (Estrela – Porto). Das Modell erwartet ein torreiches Spiel (xG 2,8:0,5; über 2,5 Tore: 65 %, beide Teams treffen zu 37 %). Gefährlichste Torschützen: bei FC Porto Gabri Veiga (7 Tore) und bei Estrela Leandro Antonetti (5 Tore).",
-     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: bestätigte Ausfälle, Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
-    },
-    {
      "kickoff": "2026-12-14T21:15:00+01:00",
      "home": "Benfica",
      "away": "Braga",
@@ -2470,8 +1097,8 @@
       "S",
       "U"
      ],
-     "load14Home": 2,
-     "load14Away": 2,
+     "load14Home": 1,
+     "load14Away": 1,
      "posHome": 2,
      "posAway": 6,
      "nTeams": 18,
@@ -2503,8 +1130,8 @@
      "pBtts": 0.513,
      "odds": {
       "h": 1.44,
-      "d": 4.4,
-      "a": 6.0,
+      "d": 4.6,
+      "a": 5.8,
       "src": "William Hill"
      },
      "value": null,
@@ -2575,7 +1202,7 @@
       "S"
      ],
      "load14Home": 1,
-     "load14Away": 2,
+     "load14Away": 1,
      "posHome": 17,
      "posAway": 4,
      "nTeams": 18,
@@ -2606,9 +1233,9 @@
      },
      "pBtts": 0.5318,
      "odds": {
-      "h": 5.5,
-      "d": 4.33,
-      "a": 1.44,
+      "h": 5.0,
+      "d": 4.2,
+      "a": 1.5,
       "src": "William Hill"
      },
      "value": null,
@@ -2702,193 +1329,7 @@
    "name": "Premiership (Schottland)",
    "flag": "🏴󠁧󠁢󠁳󠁣󠁴󠁿",
    "espn": "sco.1",
-   "matches": [
-    {
-     "kickoff": "2026-12-13T13:00:00+01:00",
-     "home": "ST Johnstone",
-     "away": "Rangers",
-     "homeIcon": null,
-     "awayIcon": null,
-     "matchday": null,
-     "roundName": "Regular Season - 18",
-     "formHome": [
-      "S",
-      "N",
-      "S",
-      "N",
-      "N"
-     ],
-     "formAway": [
-      "S",
-      "S",
-      "S",
-      "S",
-      "S"
-     ],
-     "formHomeH": [
-      "U",
-      "U",
-      "U",
-      "S",
-      "N"
-     ],
-     "formAwayA": [
-      "U",
-      "U",
-      "S",
-      "S",
-      "S"
-     ],
-     "load14Home": 2,
-     "load14Away": 2,
-     "posHome": 6,
-     "posAway": 1,
-     "nTeams": 12,
-     "h2h": [
-      {
-       "date": "24.10.2026",
-       "home": "Rangers",
-       "away": "St Johnstone",
-       "score": "4:0"
-      }
-     ],
-     "prediction": {
-      "pHome": 0.1538,
-      "pDraw": 0.1694,
-      "pAway": 0.6764,
-      "pOver25": 0.7277,
-      "pBtts": 0.6424,
-      "xgHome": 1.19,
-      "xgAway": 2.6,
-      "tipScore": "1:2",
-      "confidence": "hoch"
-     },
-     "pBtts": 0.6424,
-     "odds": null,
-     "value": null,
-     "scorersHome": [
-      {
-       "name": "Josh Fowler",
-       "goals": 6
-      },
-      {
-       "name": "Josh Campbell",
-       "goals": 6
-      }
-     ],
-     "scorersAway": [
-      {
-       "name": "Ryan Naderi",
-       "goals": 11
-      }
-     ],
-     "scorersPeriod": "Saison",
-     "analysis": "Rangers reist als klarer Favorit (68 %) zu ST Johnstone. In der Tabelle stehen sich Platz 6 und Platz 1 gegenüber. Die Form spricht für Rangers: 5 Siege aus den letzten 5 Spielen, ST Johnstone holte nur 2. Heim-/Auswärtsbilanz: ST Johnstone gewann 1 der letzten 5 Heimspiele, Rangers 3 der letzten 5 Auswärtsspiele. Das letzte Duell (2026) endete 4:0 (Rangers – St Johnstone). Das Modell erwartet ein torreiches Spiel (xG 1,2:2,6; über 2,5 Tore: 73 %, beide Teams treffen zu 64 %). Gefährlichste Torschützen: bei ST Johnstone Josh Fowler (6 Tore) und bei Rangers Ryan Naderi (11 Tore).",
-     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle. Nicht in den Zahlen enthalten: bestätigte Ausfälle, Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
-    },
-    {
-     "kickoff": "2026-12-13T16:00:00+01:00",
-     "home": "Celtic",
-     "away": "Hibernian",
-     "homeIcon": null,
-     "awayIcon": null,
-     "matchday": null,
-     "roundName": "Regular Season - 18",
-     "formHome": [
-      "S",
-      "S",
-      "N",
-      "S",
-      "S"
-     ],
-     "formAway": [
-      "N",
-      "S",
-      "N",
-      "S",
-      "N"
-     ],
-     "formHomeH": [
-      "S",
-      "U",
-      "S",
-      "S",
-      "S"
-     ],
-     "formAwayA": [
-      "N",
-      "U",
-      "S",
-      "N",
-      "S"
-     ],
-     "load14Home": 2,
-     "load14Away": 2,
-     "posHome": 2,
-     "posAway": 11,
-     "nTeams": 12,
-     "h2h": [
-      {
-       "date": "25.10.2026",
-       "home": "Hibernian",
-       "away": "Celtic",
-       "score": "1:2"
-      },
-      {
-       "date": "03.05.2026",
-       "home": "Hibernian",
-       "away": "Celtic",
-       "score": "1:2"
-      },
-      {
-       "date": "22.02.2026",
-       "home": "Celtic",
-       "away": "Hibernian",
-       "score": "1:2"
-      },
-      {
-       "date": "30.11.2025",
-       "home": "Hibernian",
-       "away": "Celtic",
-       "score": "1:2"
-      },
-      {
-       "date": "27.09.2025",
-       "home": "Celtic",
-       "away": "Hibernian",
-       "score": "0:0"
-      }
-     ],
-     "prediction": {
-      "pHome": 0.6719,
-      "pDraw": 0.1896,
-      "pAway": 0.1384,
-      "pOver25": 0.5918,
-      "pBtts": 0.5196,
-      "xgHome": 2.19,
-      "xgAway": 0.88,
-      "tipScore": "2:0",
-      "confidence": "hoch"
-     },
-     "pBtts": 0.5196,
-     "odds": null,
-     "value": null,
-     "scorersHome": [
-      {
-       "name": "Camilo Durán",
-       "goals": 12
-      },
-      {
-       "name": "Benjamin Nygren",
-       "goals": 6
-      }
-     ],
-     "scorersAway": [],
-     "scorersPeriod": "Saison",
-     "analysis": "Celtic geht als klarer Favorit (67 %) in das Heimspiel gegen Hibernian. In der Tabelle stehen sich Platz 2 und Platz 10 gegenüber. Die Form spricht für Celtic: 4 Siege aus den letzten 5 Spielen, Hibernian holte nur 2. Heim-/Auswärtsbilanz: Celtic gewann 4 der letzten 5 Heimspiele, Hibernian 2 der letzten 5 Auswärtsspiele. Das letzte Duell (2026) endete 1:2 (Hibernian – Celtic). Das Modell erwartet ein torreiches Spiel (xG 2,2:0,9; über 2,5 Tore: 59 %, beide Teams treffen zu 52 %). Gefährlichste Torschützen: bei Celtic Camilo Durán (12 Tore).",
-     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle. Nicht in den Zahlen enthalten: bestätigte Ausfälle, Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
-    }
-   ],
+   "matches": [],
    "seasonHasStarted": true,
    "isCup": false
   },
@@ -3709,57 +2150,16 @@
    "wta": 0
   }
  },
- "tennisFinished": [
-  {
-   "tour": "ATP",
-   "tournament": "Next Gen ATP Finals",
-   "p1": "Darwin Blanch",
-   "p2": "Martin Landaluce",
-   "winner": "Martin Landaluce",
-   "score": "0:4 2:4 4:3 2:4"
-  },
-  {
-   "tour": "WTA",
-   "tournament": "Open BLS de Limoges",
-   "p1": "Min Liu",
-   "p2": "Aneta Kucmova",
-   "winner": "Aneta Kucmova",
-   "score": "2:6 4:6"
-  },
-  {
-   "tour": "WTA",
-   "tournament": "Open BLS de Limoges",
-   "p1": "Liv Boulard",
-   "p2": "Mina Hodzic",
-   "winner": "Liv Boulard",
-   "score": "7:5 6:3"
-  },
-  {
-   "tour": "WTA",
-   "tournament": "Open BLS de Limoges",
-   "p1": "Ekaterina Kazionova",
-   "p2": "Aneta Laboutkova",
-   "winner": "Aneta Laboutkova",
-   "score": "6:1 3:6 4:6"
-  },
-  {
-   "tour": "WTA",
-   "tournament": "Open BLS de Limoges",
-   "p1": "Tina Nadine Smith",
-   "p2": "Diana Martynov",
-   "winner": "Tina Nadine Smith",
-   "score": "6:4 6:3"
-  }
- ],
+ "tennisFinished": [],
  "stats": {
   "overall": {
-   "n": 5181,
-   "correct": 3080,
-   "pct": 0.5945
+   "n": 5183,
+   "correct": 3081,
+   "pct": 0.5944
   },
   "football": {
-   "n": 1598,
-   "correct": 819,
+   "n": 1600,
+   "correct": 820,
    "pct": 0.5125
   },
   "tennis": {
@@ -3768,14 +2168,14 @@
    "pct": 0.631
   },
   "exact": {
-   "n": 1598,
-   "correct": 173
+   "n": 1600,
+   "correct": 174
   },
-  "open": 292,
+  "open": 279,
   "value": {
-   "n": 267,
+   "n": 268,
    "correct": 107,
-   "units": -9.62,
+   "units": -10.62,
    "avgOdds": 2.69
   },
   "recent": [
@@ -3799,6 +2199,17 @@
     "prob": 0.7055,
     "result": "3:1",
     "correct": false,
+    "sport": "fb"
+   },
+   {
+    "date": "2026-12-13",
+    "comp": "1. Bundesliga",
+    "label": "SV Werder Bremen – Bayer 04 Leverkusen",
+    "tipName": "Bayer 04 Leverkusen",
+    "tip": "2",
+    "prob": 0.4631,
+    "result": "0:3",
+    "correct": true,
     "sport": "fb"
    },
    {
@@ -3854,6 +2265,17 @@
     "prob": 0.5637,
     "result": "2:0",
     "correct": true,
+    "sport": "fb"
+   },
+   {
+    "date": "2026-12-13",
+    "comp": "3. Liga",
+    "label": "Hansa Rostock – SC Verl",
+    "tipName": "Hansa Rostock",
+    "tip": "1",
+    "prob": 0.5205,
+    "result": "1:1",
+    "correct": false,
     "sport": "fb"
    },
    {
@@ -4031,28 +2453,6 @@
     "result": "2:1",
     "correct": false,
     "sport": "fb"
-   },
-   {
-    "date": "2026-12-12",
-    "comp": "ATP · Next Gen ATP Finals",
-    "label": "Rei Sakamoto – Martin Landaluce",
-    "tipName": "Martin Landaluce",
-    "tip": "P2",
-    "prob": 0.639,
-    "result": "Sieger: P2",
-    "correct": true,
-    "sport": "tn"
-   },
-   {
-    "date": "2026-12-12",
-    "comp": "ATP · Next Gen ATP Finals",
-    "label": "Darwin Blanch – Jan Kumstat",
-    "tipName": "Darwin Blanch",
-    "tip": "P1",
-    "prob": 0.6069,
-    "result": "Sieger: P1",
-    "correct": true,
-    "sport": "tn"
    }
   ]
  }
