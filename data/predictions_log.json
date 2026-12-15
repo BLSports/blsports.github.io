@@ -120951,7 +120951,7 @@
    "prob": 0.4884,
    "tipScore": "1:2",
    "pOver25": 0.694,
-   "status": "open",
+   "status": "void",
    "result": null,
    "correct": null,
    "exact": null
@@ -120969,7 +120969,7 @@
    "prob": 0.5649,
    "tipScore": "1:1",
    "pOver25": 0.5383,
-   "status": "open",
+   "status": "void",
    "result": null,
    "correct": null,
    "exact": null,
@@ -120994,7 +120994,7 @@
    "prob": 0.4117,
    "tipScore": "1:1",
    "pOver25": 0.4452,
-   "status": "open",
+   "status": "void",
    "result": null,
    "correct": null,
    "exact": null,
@@ -121019,7 +121019,7 @@
    "prob": 0.4635,
    "tipScore": "1:1",
    "pOver25": 0.6058,
-   "status": "open",
+   "status": "void",
    "result": null,
    "correct": null,
    "exact": null
@@ -121037,7 +121037,7 @@
    "prob": 0.6038,
    "tipScore": "1:0",
    "pOver25": 0.5225,
-   "status": "open",
+   "status": "void",
    "result": null,
    "correct": null,
    "exact": null,
@@ -121112,7 +121112,7 @@
    "prob": 0.4402,
    "tipScore": "1:1",
    "pOver25": 0.656,
-   "status": "open",
+   "status": "void",
    "result": null,
    "correct": null,
    "exact": null
@@ -121130,7 +121130,7 @@
    "prob": 0.4313,
    "tipScore": "2:2",
    "pOver25": 0.8097,
-   "status": "open",
+   "status": "void",
    "result": null,
    "correct": null,
    "exact": null
@@ -121148,7 +121148,7 @@
    "prob": 0.4226,
    "tipScore": "1:1",
    "pOver25": 0.7207,
-   "status": "open",
+   "status": "void",
    "result": null,
    "correct": null,
    "exact": null,
@@ -121173,7 +121173,7 @@
    "prob": 0.4132,
    "tipScore": "1:1",
    "pOver25": 0.5437,
-   "status": "open",
+   "status": "void",
    "result": null,
    "correct": null,
    "exact": null,
@@ -121198,7 +121198,7 @@
    "prob": 0.6346,
    "tipScore": "2:1",
    "pOver25": 0.6271,
-   "status": "open",
+   "status": "void",
    "result": null,
    "correct": null,
    "exact": null
@@ -121216,7 +121216,7 @@
    "prob": 0.5041,
    "tipScore": "2:1",
    "pOver25": 0.679,
-   "status": "open",
+   "status": "void",
    "result": null,
    "correct": null,
    "exact": null
@@ -121234,7 +121234,7 @@
    "prob": 0.4081,
    "tipScore": "1:1",
    "pOver25": 0.7371,
-   "status": "open",
+   "status": "void",
    "result": null,
    "correct": null,
    "exact": null,
@@ -121259,7 +121259,7 @@
    "prob": 0.3925,
    "tipScore": "1:1",
    "pOver25": 0.5643,
-   "status": "open",
+   "status": "void",
    "result": null,
    "correct": null,
    "exact": null
@@ -121277,7 +121277,7 @@
    "prob": 0.6842,
    "tipScore": "2:0",
    "pOver25": 0.5902,
-   "status": "open",
+   "status": "void",
    "result": null,
    "correct": null,
    "exact": null
@@ -121295,7 +121295,7 @@
    "prob": 0.7213,
    "tipScore": "2:1",
    "pOver25": 0.7023,
-   "status": "open",
+   "status": "void",
    "result": null,
    "correct": null,
    "exact": null
@@ -121313,7 +121313,7 @@
    "prob": 0.5096,
    "tipScore": "1:1",
    "pOver25": 0.6561,
-   "status": "open",
+   "status": "void",
    "result": null,
    "correct": null,
    "exact": null,
@@ -121338,7 +121338,7 @@
    "prob": 0.5521,
    "tipScore": "2:2",
    "pOver25": 0.8761,
-   "status": "open",
+   "status": "void",
    "result": null,
    "correct": null,
    "exact": null,
@@ -125639,16 +125639,16 @@
    "prob": 0.5935,
    "tipScore": "1:2",
    "pOver25": 0.7726,
-   "status": "open",
-   "result": null,
-   "correct": null,
-   "exact": null,
+   "status": "correct",
+   "result": "2:3",
+   "correct": true,
+   "exact": false,
    "value": {
     "pick": "2",
     "odds": 2.22,
     "edge": 0.1569,
     "modelP": 0.5935,
-    "won": null
+    "won": true
    }
   },
   "fb|ll1|2026-12-11|elche|sevilla": {
@@ -125664,16 +125664,16 @@
    "prob": 0.389,
    "tipScore": "1:1",
    "pOver25": 0.5692,
-   "status": "open",
-   "result": null,
-   "correct": null,
-   "exact": null,
+   "status": "wrong",
+   "result": "0:0",
+   "correct": false,
+   "exact": false,
    "value": {
     "pick": "1",
     "odds": 4.03,
     "edge": 0.1259,
     "modelP": 0.3665,
-    "won": null
+    "won": false
    }
   },
   "fb|ll2|2026-12-11|almeria|albacete": {
@@ -125689,10 +125689,10 @@
    "prob": 0.6305,
    "tipScore": "2:0",
    "pOver25": 0.5988,
-   "status": "open",
-   "result": null,
-   "correct": null,
-   "exact": null
+   "status": "wrong",
+   "result": "3:3",
+   "correct": false,
+   "exact": false
   },
   "fb|fr1|2026-12-11|aj auxerre|toulouse": {
    "sport": "fb",
@@ -125793,10 +125793,10 @@
    "prob": 0.4124,
    "tipScore": "1:1",
    "pOver25": 0.5104,
-   "status": "open",
-   "result": null,
-   "correct": null,
-   "exact": null
+   "status": "wrong",
+   "result": "2:2",
+   "correct": false,
+   "exact": false
   },
   "fb|fr2|2026-12-11|stade laval|dunkerque": {
    "sport": "fb",
@@ -126442,10 +126442,10 @@
    "prob": 0.4258,
    "tipScore": "1:1",
    "pOver25": 0.4407,
-   "status": "open",
-   "result": null,
-   "correct": null,
-   "exact": null
+   "status": "correct",
+   "result": "0:2",
+   "correct": true,
+   "exact": false
   },
   "fb|pl|2026-12-12|ipswich town|newcastle": {
    "sport": "fb",
@@ -126485,10 +126485,10 @@
    "prob": 0.4741,
    "tipScore": "1:1",
    "pOver25": 0.4852,
-   "status": "open",
-   "result": null,
-   "correct": null,
-   "exact": null
+   "status": "wrong",
+   "result": "0:0",
+   "correct": false,
+   "exact": false
   },
   "fb|pl|2026-12-12|man city|chelsea": {
    "sport": "fb",
@@ -126503,10 +126503,10 @@
    "prob": 0.6698,
    "tipScore": "2:1",
    "pOver25": 0.701,
-   "status": "open",
-   "result": null,
-   "correct": null,
-   "exact": null
+   "status": "wrong",
+   "result": "3:3",
+   "correct": false,
+   "exact": false
   },
   "fb|sa|2026-12-12|cagliari|venezia": {
    "sport": "fb",
@@ -126521,16 +126521,16 @@
    "prob": 0.5152,
    "tipScore": "1:0",
    "pOver25": 0.3354,
-   "status": "open",
-   "result": null,
-   "correct": null,
-   "exact": null,
+   "status": "wrong",
+   "result": "0:0",
+   "correct": false,
+   "exact": false,
    "value": {
     "pick": "1",
     "odds": 3.07,
     "edge": 0.1974,
     "modelP": 0.5152,
-    "won": null
+    "won": false
    }
   },
   "fb|sa|2026-12-12|lecce|sassuolo": {
@@ -126546,10 +126546,10 @@
    "prob": 0.3763,
    "tipScore": "1:1",
    "pOver25": 0.4536,
-   "status": "open",
-   "result": null,
-   "correct": null,
-   "exact": null
+   "status": "correct",
+   "result": "0:1",
+   "correct": true,
+   "exact": false
   },
   "fb|sa|2026-12-12|como|bologna": {
    "sport": "fb",
@@ -126564,10 +126564,10 @@
    "prob": 0.5795,
    "tipScore": "1:0",
    "pOver25": 0.3925,
-   "status": "open",
-   "result": null,
-   "correct": null,
-   "exact": null
+   "status": "correct",
+   "result": "2:1",
+   "correct": true,
+   "exact": false
   },
   "fb|ll1|2026-12-12|levante|alaves": {
    "sport": "fb",
@@ -126582,10 +126582,10 @@
    "prob": 0.3934,
    "tipScore": "1:1",
    "pOver25": 0.5428,
-   "status": "open",
-   "result": null,
-   "correct": null,
-   "exact": null
+   "status": "wrong",
+   "result": "3:3",
+   "correct": false,
+   "exact": false
   },
   "fb|ll1|2026-12-12|villarreal|vallecano": {
    "sport": "fb",
@@ -126600,10 +126600,10 @@
    "prob": 0.6219,
    "tipScore": "1:0",
    "pOver25": 0.5544,
-   "status": "open",
-   "result": null,
-   "correct": null,
-   "exact": null
+   "status": "correct",
+   "result": "2:0",
+   "correct": true,
+   "exact": false
   },
   "fb|ll1|2026-12-12|malaga|barcelona": {
    "sport": "fb",
@@ -126618,10 +126618,10 @@
    "prob": 0.9194,
    "tipScore": "0:4",
    "pOver25": 0.8756,
-   "status": "open",
-   "result": null,
-   "correct": null,
-   "exact": null
+   "status": "correct",
+   "result": "0:6",
+   "correct": true,
+   "exact": false
   },
   "fb|ll1|2026-12-12|betis|santander": {
    "sport": "fb",
@@ -126636,10 +126636,10 @@
    "prob": 0.7021,
    "tipScore": "3:1",
    "pOver25": 0.814,
-   "status": "open",
-   "result": null,
-   "correct": null,
-   "exact": null
+   "status": "wrong",
+   "result": "1:1",
+   "correct": false,
+   "exact": false
   },
   "fb|ll2|2026-12-12|leganes|ceuta": {
    "sport": "fb",
@@ -126654,10 +126654,10 @@
    "prob": 0.5284,
    "tipScore": "1:0",
    "pOver25": 0.4715,
-   "status": "open",
-   "result": null,
-   "correct": null,
-   "exact": null
+   "status": "wrong",
+   "result": "3:3",
+   "correct": false,
+   "exact": false
   },
   "fb|ll2|2026-12-12|cadiz|cd sabadell": {
    "sport": "fb",
@@ -126726,16 +126726,16 @@
    "prob": 0.5796,
    "tipScore": "1:1",
    "pOver25": 0.5997,
-   "status": "open",
-   "result": null,
-   "correct": null,
-   "exact": null,
+   "status": "wrong",
+   "result": "1:0",
+   "correct": false,
+   "exact": false,
    "value": {
     "pick": "2",
     "odds": 1.96,
     "edge": 0.0859,
     "modelP": 0.5796,
-    "won": null
+    "won": false
    }
   },
   "fb|fr1|2026-12-12|brest|troyes": {
@@ -126751,16 +126751,16 @@
    "prob": 0.654,
    "tipScore": "2:0",
    "pOver25": 0.5622,
-   "status": "open",
-   "result": null,
-   "correct": null,
-   "exact": null,
+   "status": "wrong",
+   "result": "0:1",
+   "correct": false,
+   "exact": false,
    "value": {
     "pick": "1",
     "odds": 1.76,
     "edge": 0.1034,
     "modelP": 0.654,
-    "won": null
+    "won": false
    }
   },
   "fb|fr1|2026-12-12|le havre ac|le mans": {
@@ -126801,16 +126801,16 @@
    "prob": 0.5092,
    "tipScore": "1:1",
    "pOver25": 0.5983,
-   "status": "open",
-   "result": null,
-   "correct": null,
-   "exact": null,
+   "status": "correct",
+   "result": "1:2",
+   "correct": true,
+   "exact": false,
    "value": {
     "pick": "2",
     "odds": 2.94,
     "edge": 0.179,
     "modelP": 0.5092,
-    "won": null
+    "won": true
    }
   },
   "fb|fr2|2026-12-12|pau|saint-etienne": {
@@ -126912,10 +126912,10 @@
    "prob": 0.5787,
    "tipScore": "2:1",
    "pOver25": 0.6731,
-   "status": "open",
-   "result": null,
-   "correct": null,
-   "exact": null
+   "status": "correct",
+   "result": "3:0",
+   "correct": true,
+   "exact": false
   },
   "fb|nl1|2026-12-12|pec zwolle|excelsior": {
    "sport": "fb",
@@ -126973,10 +126973,10 @@
    "prob": 0.3756,
    "tipScore": "1:1",
    "pOver25": 0.4985,
-   "status": "open",
-   "result": null,
-   "correct": null,
-   "exact": null
+   "status": "wrong",
+   "result": "2:2",
+   "correct": false,
+   "exact": false
   },
   "fb|be1|2026-12-12|waasland-beveren|cercle brugge ksv": {
    "sport": "fb",
@@ -127095,10 +127095,10 @@
    "prob": 0.5275,
    "tipScore": "0:1",
    "pOver25": 0.4386,
-   "status": "open",
-   "result": null,
-   "correct": null,
-   "exact": null
+   "status": "wrong",
+   "result": "2:0",
+   "correct": false,
+   "exact": false
   },
   "fb|pt1|2026-12-12|maritimo|rio ave": {
    "sport": "fb",
@@ -127113,10 +127113,10 @@
    "prob": 0.3808,
    "tipScore": "1:1",
    "pOver25": 0.5449,
-   "status": "open",
-   "result": null,
-   "correct": null,
-   "exact": null
+   "status": "correct",
+   "result": "1:2",
+   "correct": true,
+   "exact": false
   },
   "fb|pt1|2026-12-12|gil vicente|sporting cp": {
    "sport": "fb",
@@ -127156,10 +127156,10 @@
    "prob": 0.4645,
    "tipScore": "1:1",
    "pOver25": 0.5324,
-   "status": "open",
-   "result": null,
-   "correct": null,
-   "exact": null
+   "status": "wrong",
+   "result": "1:2",
+   "correct": false,
+   "exact": false
   },
   "fb|tr1|2026-12-12|eyupspor|galatasaray": {
    "sport": "fb",
@@ -127174,10 +127174,10 @@
    "prob": 0.8216,
    "tipScore": "0:2",
    "pOver25": 0.6667,
-   "status": "open",
-   "result": null,
-   "correct": null,
-   "exact": null
+   "status": "correct",
+   "result": "0:4",
+   "correct": true,
+   "exact": false
   },
   "fb|at1|2026-12-12|wsg wattens|scr altach": {
    "sport": "fb",
@@ -127289,10 +127289,10 @@
    "prob": 0.5788,
    "tipScore": "1:0",
    "pOver25": 0.5303,
-   "status": "open",
-   "result": null,
-   "correct": null,
-   "exact": null
+   "status": "wrong",
+   "result": "0:2",
+   "correct": false,
+   "exact": false
   },
   "fb|sc1|2026-12-12|falkirk|aberdeen": {
    "sport": "fb",
@@ -127307,10 +127307,10 @@
    "prob": 0.4947,
    "tipScore": "1:1",
    "pOver25": 0.4987,
-   "status": "open",
-   "result": null,
-   "correct": null,
-   "exact": null
+   "status": "wrong",
+   "result": "0:0",
+   "correct": false,
+   "exact": false
   },
   "fb|sc1|2026-12-12|kilmarnock|dundee": {
    "sport": "fb",
@@ -127325,10 +127325,10 @@
    "prob": 0.4243,
    "tipScore": "1:1",
    "pOver25": 0.5897,
-   "status": "open",
-   "result": null,
-   "correct": null,
-   "exact": null
+   "status": "correct",
+   "result": "3:1",
+   "correct": true,
+   "exact": false
   },
   "tn|atp|2026-12-11|cina f|landaluce m": {
    "sport": "tn",
@@ -127589,10 +127589,10 @@
    "prob": 0.6186,
    "tipScore": "1:0",
    "pOver25": 0.4489,
-   "status": "open",
-   "result": null,
-   "correct": null,
-   "exact": null
+   "status": "correct",
+   "result": "4:1",
+   "correct": true,
+   "exact": false
   },
   "fb|pl|2026-12-13|brighton|everton": {
    "sport": "fb",
@@ -127607,10 +127607,10 @@
    "prob": 0.6113,
    "tipScore": "1:0",
    "pOver25": 0.4562,
-   "status": "open",
-   "result": null,
-   "correct": null,
-   "exact": null
+   "status": "correct",
+   "result": "2:1",
+   "correct": true,
+   "exact": false
   },
   "fb|pl|2026-12-13|sunderland|nott'm forest": {
    "sport": "fb",
@@ -127625,16 +127625,16 @@
    "prob": 0.3643,
    "tipScore": "0:1",
    "pOver25": 0.332,
-   "status": "open",
-   "result": null,
-   "correct": null,
-   "exact": null,
+   "status": "wrong",
+   "result": "2:2",
+   "correct": false,
+   "exact": false,
    "value": {
     "pick": "1",
     "odds": 3.93,
     "edge": 0.0835,
     "modelP": 0.3304,
-    "won": null
+    "won": false
    }
   },
   "fb|pl|2026-12-13|coventry city|aston villa": {
@@ -127668,10 +127668,10 @@
    "prob": 0.4609,
    "tipScore": "1:1",
    "pOver25": 0.6949,
-   "status": "open",
-   "result": null,
-   "correct": null,
-   "exact": null
+   "status": "wrong",
+   "result": "2:1",
+   "correct": false,
+   "exact": false
   },
   "fb|sa|2026-12-13|lazio|roma": {
    "sport": "fb",
@@ -127686,10 +127686,10 @@
    "prob": 0.458,
    "tipScore": "1:1",
    "pOver25": 0.4838,
-   "status": "open",
-   "result": null,
-   "correct": null,
-   "exact": null
+   "status": "wrong",
+   "result": "2:1",
+   "correct": false,
+   "exact": false
   },
   "fb|sa|2026-12-13|inter|torino": {
    "sport": "fb",
@@ -127704,10 +127704,10 @@
    "prob": 0.8065,
    "tipScore": "3:1",
    "pOver25": 0.8003,
-   "status": "open",
-   "result": null,
-   "correct": null,
-   "exact": null
+   "status": "wrong",
+   "result": "3:3",
+   "correct": false,
+   "exact": false
   },
   "fb|sa|2026-12-13|parma|fiorentina": {
    "sport": "fb",
@@ -127722,10 +127722,10 @@
    "prob": 0.4388,
    "tipScore": "0:1",
    "pOver25": 0.3842,
-   "status": "open",
-   "result": null,
-   "correct": null,
-   "exact": null
+   "status": "wrong",
+   "result": "1:0",
+   "correct": false,
+   "exact": false
   },
   "fb|sa|2026-12-13|napoli|milan": {
    "sport": "fb",
@@ -127740,16 +127740,16 @@
    "prob": 0.363,
    "tipScore": "1:1",
    "pOver25": 0.394,
-   "status": "open",
-   "result": null,
-   "correct": null,
-   "exact": null,
+   "status": "wrong",
+   "result": "1:1",
+   "correct": false,
+   "exact": true,
    "value": {
     "pick": "2",
     "odds": 3.32,
     "edge": 0.0708,
     "modelP": 0.363,
-    "won": null
+    "won": false
    }
   },
   "fb|ll1|2026-12-13|ath madrid|valencia": {
@@ -127765,10 +127765,10 @@
    "prob": 0.6453,
    "tipScore": "2:0",
    "pOver25": 0.5582,
-   "status": "open",
-   "result": null,
-   "correct": null,
-   "exact": null
+   "status": "wrong",
+   "result": "2:2",
+   "correct": false,
+   "exact": false
   },
   "fb|ll1|2026-12-13|sociedad|getafe": {
    "sport": "fb",
@@ -127783,10 +127783,10 @@
    "prob": 0.5578,
    "tipScore": "1:0",
    "pOver25": 0.4333,
-   "status": "open",
-   "result": null,
-   "correct": null,
-   "exact": null
+   "status": "correct",
+   "result": "2:0",
+   "correct": true,
+   "exact": false
   },
   "fb|ll1|2026-12-13|real madrid|osasuna": {
    "sport": "fb",
@@ -127801,10 +127801,10 @@
    "prob": 0.7787,
    "tipScore": "2:0",
    "pOver25": 0.6034,
-   "status": "open",
-   "result": null,
-   "correct": null,
-   "exact": null
+   "status": "correct",
+   "result": "5:0",
+   "correct": true,
+   "exact": false
   },
   "fb|ll2|2026-12-13|eibar|sp gijon": {
    "sport": "fb",
@@ -127819,10 +127819,10 @@
    "prob": 0.5289,
    "tipScore": "1:0",
    "pOver25": 0.4003,
-   "status": "open",
-   "result": null,
-   "correct": null,
-   "exact": null
+   "status": "wrong",
+   "result": "0:0",
+   "correct": false,
+   "exact": false
   },
   "fb|ll2|2026-12-13|granada|girona": {
    "sport": "fb",
@@ -127837,10 +127837,10 @@
    "prob": 0.4291,
    "tipScore": "1:1",
    "pOver25": 0.4631,
-   "status": "open",
-   "result": null,
-   "correct": null,
-   "exact": null
+   "status": "wrong",
+   "result": "0:0",
+   "correct": false,
+   "exact": false
   },
   "fb|ll2|2026-12-13|cordoba|castellon": {
    "sport": "fb",
@@ -127855,16 +127855,16 @@
    "prob": 0.5004,
    "tipScore": "1:1",
    "pOver25": 0.5446,
-   "status": "open",
-   "result": null,
-   "correct": null,
-   "exact": null,
+   "status": "correct",
+   "result": "1:4",
+   "correct": true,
+   "exact": false,
    "value": {
     "pick": "2",
     "odds": 2.16,
     "edge": 0.0878,
     "modelP": 0.5004,
-    "won": null
+    "won": true
    }
   },
   "fb|ll2|2026-12-13|mallorca|burgos": {
@@ -127880,16 +127880,16 @@
    "prob": 0.4486,
    "tipScore": "0:0",
    "pOver25": 0.2003,
-   "status": "open",
-   "result": null,
-   "correct": null,
-   "exact": null,
+   "status": "correct",
+   "result": "1:0",
+   "correct": true,
+   "exact": false,
    "value": {
     "pick": "X",
     "odds": 3.55,
     "edge": 0.0849,
     "modelP": 0.3492,
-    "won": null
+    "won": false
    }
   },
   "fb|ll2|2026-12-13|valladolid|tenerife": {
@@ -127905,10 +127905,10 @@
    "prob": 0.4435,
    "tipScore": "1:1",
    "pOver25": 0.463,
-   "status": "open",
-   "result": null,
-   "correct": null,
-   "exact": null
+   "status": "correct",
+   "result": "2:1",
+   "correct": true,
+   "exact": false
   },
   "fb|fr1|2026-12-13|lorient|lille": {
    "sport": "fb",
@@ -127923,10 +127923,10 @@
    "prob": 0.369,
    "tipScore": "0:0",
    "pOver25": 0.283,
-   "status": "open",
-   "result": null,
-   "correct": null,
-   "exact": null
+   "status": "wrong",
+   "result": "2:0",
+   "correct": false,
+   "exact": false
   },
   "fb|fr1|2026-12-13|lyon|marseille": {
    "sport": "fb",
@@ -127941,16 +127941,16 @@
    "prob": 0.4064,
    "tipScore": "1:1",
    "pOver25": 0.5575,
-   "status": "open",
-   "result": null,
-   "correct": null,
-   "exact": null,
+   "status": "wrong",
+   "result": "1:2",
+   "correct": false,
+   "exact": false,
    "value": {
     "pick": "2",
     "odds": 3.4,
     "edge": 0.062,
     "modelP": 0.3472,
-    "won": null
+    "won": true
    }
   },
   "fb|nl1|2026-12-13|psv eindhoven|telstar": {
@@ -127966,10 +127966,10 @@
    "prob": 0.825,
    "tipScore": "3:0",
    "pOver25": 0.8129,
-   "status": "open",
-   "result": null,
-   "correct": null,
-   "exact": null
+   "status": "correct",
+   "result": "4:1",
+   "correct": true,
+   "exact": false
   },
   "fb|nl1|2026-12-13|fc groningen|feyenoord rotterdam": {
    "sport": "fb",
@@ -128250,10 +128250,10 @@
    "prob": 0.489,
    "tipScore": "1:0",
    "pOver25": 0.2852,
-   "status": "open",
-   "result": null,
-   "correct": null,
-   "exact": null
+   "status": "correct",
+   "result": "2:1",
+   "correct": true,
+   "exact": false
   },
   "fb|tr1|2026-12-13|caykur rizespor|istanbul basaksehir": {
    "sport": "fb",
@@ -128304,10 +128304,10 @@
    "prob": 0.4554,
    "tipScore": "1:1",
    "pOver25": 0.5791,
-   "status": "open",
-   "result": null,
-   "correct": null,
-   "exact": null
+   "status": "correct",
+   "result": "3:1",
+   "correct": true,
+   "exact": false
   },
   "fb|at1|2026-12-13|grazer ak|sk sturm graz": {
    "sport": "fb",
@@ -128691,10 +128691,10 @@
    "prob": 0.5429,
    "tipScore": "1:1",
    "pOver25": 0.5264,
-   "status": "open",
-   "result": null,
-   "correct": null,
-   "exact": null
+   "status": "correct",
+   "result": "3:0",
+   "correct": true,
+   "exact": false
   },
   "fb|sa|2026-12-14|juventus|monza": {
    "sport": "fb",
@@ -128709,10 +128709,10 @@
    "prob": 0.7118,
    "tipScore": "2:1",
    "pOver25": 0.7069,
-   "status": "open",
-   "result": null,
-   "correct": null,
-   "exact": null
+   "status": "wrong",
+   "result": "1:2",
+   "correct": false,
+   "exact": false
   },
   "fb|ll1|2026-12-14|espanol|celta": {
    "sport": "fb",
@@ -128727,10 +128727,10 @@
    "prob": 0.3815,
    "tipScore": "1:0",
    "pOver25": 0.319,
-   "status": "open",
-   "result": null,
-   "correct": null,
-   "exact": null
+   "status": "wrong",
+   "result": "1:1",
+   "correct": false,
+   "exact": false
   },
   "fb|ll2|2026-12-14|eldense|andorra": {
    "sport": "fb",
@@ -128745,10 +128745,10 @@
    "prob": 0.4144,
    "tipScore": "1:1",
    "pOver25": 0.5292,
-   "status": "open",
-   "result": null,
-   "correct": null,
-   "exact": null
+   "status": "wrong",
+   "result": "1:2",
+   "correct": false,
+   "exact": false
   },
   "fb|fr2|2026-12-14|sochaux|montpellier": {
    "sport": "fb",
@@ -128763,16 +128763,16 @@
    "prob": 0.5593,
    "tipScore": "0:1",
    "pOver25": 0.2569,
-   "status": "open",
-   "result": null,
-   "correct": null,
-   "exact": null,
+   "status": "wrong",
+   "result": "0:0",
+   "correct": false,
+   "exact": false,
    "value": {
     "pick": "2",
     "odds": 2.0,
     "edge": 0.1023,
     "modelP": 0.5593,
-    "won": null
+    "won": false
    }
   },
   "fb|nl2|2026-12-14|fc emmen|helmond sport": {
@@ -129116,6 +129116,347 @@
    "status": "open",
    "result": null,
    "correct": null
+  },
+  "fb|ecl|2026-12-17|ajax amsterdam|getafe": {
+   "sport": "fb",
+   "comp": "Conference League",
+   "compId": "ecl",
+   "date": "2026-12-17",
+   "label": "Ajax Amsterdam – Getafe",
+   "homeKey": "ajax amsterdam",
+   "awayKey": "getafe",
+   "tip": "1",
+   "tipName": "Ajax Amsterdam",
+   "prob": 0.7573,
+   "tipScore": "2:0",
+   "pOver25": 0.6266,
+   "status": "open",
+   "result": null,
+   "correct": null,
+   "exact": null
+  },
+  "fb|ecl|2026-12-17|as monaco|lincoln red imps": {
+   "sport": "fb",
+   "comp": "Conference League",
+   "compId": "ecl",
+   "date": "2026-12-17",
+   "label": "AS Monaco – Lincoln Red Imps",
+   "homeKey": "as monaco",
+   "awayKey": "lincoln red imps",
+   "tip": "1",
+   "tipName": "AS Monaco",
+   "prob": 0.4004,
+   "tipScore": "1:1",
+   "pOver25": 0.6016,
+   "status": "open",
+   "result": null,
+   "correct": null,
+   "exact": null
+  },
+  "fb|ecl|2026-12-17|atalanta|mjallby aif": {
+   "sport": "fb",
+   "comp": "Conference League",
+   "compId": "ecl",
+   "date": "2026-12-17",
+   "label": "Atalanta – Mjällby AIF",
+   "homeKey": "atalanta",
+   "awayKey": "mjallby aif",
+   "tip": "1",
+   "tipName": "Atalanta",
+   "prob": 0.525,
+   "tipScore": "1:1",
+   "pOver25": 0.5614,
+   "status": "open",
+   "result": null,
+   "correct": null,
+   "exact": null
+  },
+  "fb|ecl|2026-12-17|borac banja luka|riga fc": {
+   "sport": "fb",
+   "comp": "Conference League",
+   "compId": "ecl",
+   "date": "2026-12-17",
+   "label": "Borac Banja Luka – Riga FC",
+   "homeKey": "borac banja luka",
+   "awayKey": "riga fc",
+   "tip": "1",
+   "tipName": "Borac Banja Luka",
+   "prob": 0.5955,
+   "tipScore": "2:1",
+   "pOver25": 0.5877,
+   "status": "open",
+   "result": null,
+   "correct": null,
+   "exact": null,
+   "value": {
+    "pick": "1",
+    "odds": 2.08,
+    "edge": 0.1424,
+    "modelP": 0.5955,
+    "won": null
+   }
+  },
+  "fb|ecl|2026-12-17|braga|egnatia": {
+   "sport": "fb",
+   "comp": "Conference League",
+   "compId": "ecl",
+   "date": "2026-12-17",
+   "label": "Braga – Egnatia",
+   "homeKey": "braga",
+   "awayKey": "egnatia",
+   "tip": "1",
+   "tipName": "Braga",
+   "prob": 0.456,
+   "tipScore": "1:1",
+   "pOver25": 0.494,
+   "status": "open",
+   "result": null,
+   "correct": null,
+   "exact": null
+  },
+  "fb|ecl|2026-12-17|cska sofia|fc thun": {
+   "sport": "fb",
+   "comp": "Conference League",
+   "compId": "ecl",
+   "date": "2026-12-17",
+   "label": "CSKA Sofia – FC Thun",
+   "homeKey": "cska sofia",
+   "awayKey": "fc thun",
+   "tip": "1",
+   "tipName": "CSKA Sofia",
+   "prob": 0.6114,
+   "tipScore": "2:1",
+   "pOver25": 0.7166,
+   "status": "open",
+   "result": null,
+   "correct": null,
+   "exact": null
+  },
+  "fb|ecl|2026-12-17|fc midtjylland|hajduk split": {
+   "sport": "fb",
+   "comp": "Conference League",
+   "compId": "ecl",
+   "date": "2026-12-17",
+   "label": "FC Midtjylland – Hajduk Split",
+   "homeKey": "fc midtjylland",
+   "awayKey": "hajduk split",
+   "tip": "1",
+   "tipName": "FC Midtjylland",
+   "prob": 0.5389,
+   "tipScore": "1:1",
+   "pOver25": 0.6346,
+   "status": "open",
+   "result": null,
+   "correct": null,
+   "exact": null
+  },
+  "fb|ecl|2026-12-17|fc nordsjaelland|kups kuopio": {
+   "sport": "fb",
+   "comp": "Conference League",
+   "compId": "ecl",
+   "date": "2026-12-17",
+   "label": "FC Nordsjælland – KuPS Kuopio",
+   "homeKey": "fc nordsjaelland",
+   "awayKey": "kups kuopio",
+   "tip": "1",
+   "tipName": "FC Nordsjælland",
+   "prob": 0.6399,
+   "tipScore": "2:0",
+   "pOver25": 0.5939,
+   "status": "open",
+   "result": null,
+   "correct": null,
+   "exact": null
+  },
+  "fb|ecl|2026-12-17|fc twente|kairat almaty": {
+   "sport": "fb",
+   "comp": "Conference League",
+   "compId": "ecl",
+   "date": "2026-12-17",
+   "label": "FC Twente – Kairat Almaty",
+   "homeKey": "fc twente",
+   "awayKey": "kairat almaty",
+   "tip": "1",
+   "tipName": "FC Twente",
+   "prob": 0.597,
+   "tipScore": "2:1",
+   "pOver25": 0.6328,
+   "status": "open",
+   "result": null,
+   "correct": null,
+   "exact": null
+  },
+  "fb|ecl|2026-12-17|inter descaldes|aarhus": {
+   "sport": "fb",
+   "comp": "Conference League",
+   "compId": "ecl",
+   "date": "2026-12-17",
+   "label": "Inter D'Escaldes – AGF",
+   "homeKey": "inter descaldes",
+   "awayKey": "aarhus",
+   "tip": "2",
+   "tipName": "AGF",
+   "prob": 0.4358,
+   "tipScore": "1:1",
+   "pOver25": 0.5741,
+   "status": "open",
+   "result": null,
+   "correct": null,
+   "exact": null
+  },
+  "fb|ecl|2026-12-17|jablonec|iberia 1999": {
+   "sport": "fb",
+   "comp": "Conference League",
+   "compId": "ecl",
+   "date": "2026-12-17",
+   "label": "Jablonec – Iberia 1999",
+   "homeKey": "jablonec",
+   "awayKey": "iberia 1999",
+   "tip": "2",
+   "tipName": "Iberia 1999",
+   "prob": 0.3529,
+   "tipScore": "1:1",
+   "pOver25": 0.3443,
+   "status": "open",
+   "result": null,
+   "correct": null,
+   "exact": null
+  },
+  "fb|ecl|2026-12-17|kaa gent|sk brann": {
+   "sport": "fb",
+   "comp": "Conference League",
+   "compId": "ecl",
+   "date": "2026-12-17",
+   "label": "KAA Gent – SK Brann",
+   "homeKey": "kaa gent",
+   "awayKey": "sk brann",
+   "tip": "1",
+   "tipName": "KAA Gent",
+   "prob": 0.441,
+   "tipScore": "1:1",
+   "pOver25": 0.6236,
+   "status": "open",
+   "result": null,
+   "correct": null,
+   "exact": null,
+   "value": {
+    "pick": "2",
+    "odds": 4.2,
+    "edge": 0.1166,
+    "modelP": 0.3275,
+    "won": null
+   }
+  },
+  "fb|ecl|2026-12-17|kauno zalgiris|sc freiburg": {
+   "sport": "fb",
+   "comp": "Conference League",
+   "compId": "ecl",
+   "date": "2026-12-17",
+   "label": "Kauno Zalgiris – SC Freiburg",
+   "homeKey": "kauno zalgiris",
+   "awayKey": "sc freiburg",
+   "tip": "2",
+   "tipName": "SC Freiburg",
+   "prob": 0.4347,
+   "tipScore": "1:1",
+   "pOver25": 0.5927,
+   "status": "open",
+   "result": null,
+   "correct": null,
+   "exact": null
+  },
+  "fb|ecl|2026-12-17|pafos|heart of midlothian": {
+   "sport": "fb",
+   "comp": "Conference League",
+   "compId": "ecl",
+   "date": "2026-12-17",
+   "label": "Pafos – Heart of Midlothian",
+   "homeKey": "pafos",
+   "awayKey": "heart of midlothian",
+   "tip": "1",
+   "tipName": "Pafos",
+   "prob": 0.39,
+   "tipScore": "1:1",
+   "pOver25": 0.6745,
+   "status": "open",
+   "result": null,
+   "correct": null,
+   "exact": null,
+   "value": {
+    "pick": "2",
+    "odds": 2.8,
+    "edge": 0.0609,
+    "modelP": 0.3863,
+    "won": null
+   }
+  },
+  "fb|ecl|2026-12-17|panathinaikos|brighton": {
+   "sport": "fb",
+   "comp": "Conference League",
+   "compId": "ecl",
+   "date": "2026-12-17",
+   "label": "Panathinaikos – Brighton & Hove Albion",
+   "homeKey": "panathinaikos",
+   "awayKey": "brighton",
+   "tip": "1",
+   "tipName": "Panathinaikos",
+   "prob": 0.4997,
+   "tipScore": "1:0",
+   "pOver25": 0.4473,
+   "status": "open",
+   "result": null,
+   "correct": null,
+   "exact": null,
+   "value": {
+    "pick": "1",
+    "odds": 4.0,
+    "edge": 0.2647,
+    "modelP": 0.4997,
+    "won": null
+   }
+  },
+  "fb|ecl|2026-12-17|universitatea craiova|fc copenhagen": {
+   "sport": "fb",
+   "comp": "Conference League",
+   "compId": "ecl",
+   "date": "2026-12-17",
+   "label": "Universitatea Craiova – F.C. København",
+   "homeKey": "universitatea craiova",
+   "awayKey": "fc copenhagen",
+   "tip": "1",
+   "tipName": "Universitatea Craiova",
+   "prob": 0.6842,
+   "tipScore": "2:0",
+   "pOver25": 0.5716,
+   "status": "open",
+   "result": null,
+   "correct": null,
+   "exact": null,
+   "value": {
+    "pick": "1",
+    "odds": 2.5,
+    "edge": 0.3076,
+    "modelP": 0.6842,
+    "won": null
+   }
+  },
+  "fb|no1|2026-12-17|kongsvinger|ham-kam": {
+   "sport": "fb",
+   "comp": "Eliteserien (Norwegen)",
+   "compId": "no1",
+   "date": "2026-12-17",
+   "label": "Kongsvinger – Ham-Kam",
+   "homeKey": "kongsvinger",
+   "awayKey": "ham-kam",
+   "tip": "1",
+   "tipName": "Kongsvinger",
+   "prob": 0.5545,
+   "tipScore": "2:1",
+   "pOver25": 0.734,
+   "status": "open",
+   "result": null,
+   "correct": null,
+   "exact": null
   }
  }
 }
