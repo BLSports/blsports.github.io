@@ -59,8 +59,8 @@
 <!--[if IE 8]>    <html class="no-js ie8 oldie" lang="en-US"> <![endif]-->
 <!--[if gt IE 8]><!--> <html class="no-js" lang="en-US"> <!
 total 8
-drwxr-xr-x  2 runner runner 4096 Dec 16 14:56 .
-drwxrwxrwt 12 root   root   4096 Dec 16 14:56 ..
+drwxr-xr-x  2 runner runner 4096 Dec 16 16:38 .
+drwxrwxrwt 13 root   root   4096 Dec 16 16:38 ..
   WARN: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/scoreboard?dates=20250701-20250928&limit=1000 nicht erreichbar (HTTP Error 400: Bad Request)
   WARN: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/scoreboard?dates=20250929-20251227&limit=1000 nicht erreichbar (HTTP Error 400: Bad Request)
   WARN: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/scoreboard?dates=20251228-20260327&limit=1000 nicht erreichbar (HTTP Error 400: Bad Request)
@@ -184,7 +184,7 @@ drwxrwxrwt 12 root   root   4096 Dec 16 14:56 ..
   WARN premium: https://tennis-api-atp-wta-itf.p.rapidapi.com/tennis/v2/ms-api/atp/ranking/singles -> HTTP 403: {"message":"You are not subscribed to this API."}
   WARN premium: https://tennis-api-atp-wta-itf.p.rapidapi.com/tennis/v2/wta/ranking/singles -> HTTP 403: {"message":"You are not subscribed to this API."}
   WARN premium: https://tennis-api-atp-wta-itf.p.rapidapi.com/tennis/v2/wta/rankings/singles -> HTTP 403: {"message":"You are not subscribed to this API."}
-  WARN premium: https://tennis-api-atp-wta-itf.p.rapidapi.com/tennis/v2/wta/ranking/singles -> HTTP 429: {"message":"Too many requests"}
+  WARN premium: https://tennis-api-atp-wta-itf.p.rapidapi.com/tennis/v2/wta/ranking/singles -> HTTP 403: {"message":"You are not subscribed to this API."}
   WARN premium: https://tennis-api-atp-wta-itf.p.rapidapi.com/tennis/v2/ms-api/wta/ranking/singles -> HTTP 403: {"message":"You are not subscribed to this API."}
   WARN: https://www.tennis-data.co.uk/2022/2022.xlsx nicht erreichbar (binaer)
   WARN: https://www.tennis-data.co.uk/2023/2023.xlsx nicht erreichbar (binaer)
@@ -300,8 +300,8 @@ fixtures.csv: 9 Spiele mit Quoten
   Elo ATP: 0 Spieler bewertet
   Elo WTA: 0 Spieler bewertet
   Tennis-Quoten zugeordnet: 0
-  10 Tennis-Matches in den naechsten 3 Tagen
-  2 Tennis-Matches heute bereits beendet
-  Tipp-Log: 7775 Eintraege, 5248 ausgewertet, 3112 richtig
+  11 Tennis-Matches in den naechsten 3 Tagen
+  4 Tennis-Matches heute bereits beendet
+  Tipp-Log: 7777 Eintraege, 5250 ausgewertet, 3112 richtig
   Premium-Abrufe: Tennis 10, Fussball 231 (Tennis AKTIV, Fussball AKTIV)
 OK -> /home/runner/work/blsports.github.io/blsports.github.io/scripts/../data/data.json
