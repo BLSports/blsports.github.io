@@ -59,8 +59,8 @@
 <!--[if IE 8]>    <html class="no-js ie8 oldie" lang="en-US"> <![endif]-->
 <!--[if gt IE 8]><!--> <html class="no-js" lang="en-US"> <!
 total 8
-drwxr-xr-x  2 runner runner 4096 Dec 19 20:24 .
-drwxrwxrwt 13 root   root   4096 Dec 19 20:24 ..
+drwxr-xr-x  2 runner runner 4096 Dec 19 20:50 .
+drwxrwxrwt 13 root   root   4096 Dec 19 20:50 ..
   WARN: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/scoreboard?dates=20250701-20250928&limit=1000 nicht erreichbar (HTTP Error 400: Bad Request)
   WARN: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/scoreboard?dates=20250929-20251227&limit=1000 nicht erreichbar (HTTP Error 400: Bad Request)
   WARN: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/scoreboard?dates=20251228-20260327&limit=1000 nicht erreichbar (HTTP Error 400: Bad Request)
@@ -111,7 +111,7 @@ drwxrwxrwt 13 root   root   4096 Dec 19 20:24 ..
   WARN: https://site.api.espn.com/apis/site/v2/sports/soccer/bel.2/scoreboard?dates=20260328-20260625&limit=1000 nicht erreichbar (HTTP Error 400: Bad Request)
   WARN: https://site.api.espn.com/apis/site/v2/sports/soccer/bel.2/scoreboard?dates=20260626-20260923&limit=1000 nicht erreichbar (HTTP Error 400: Bad Request)
   WARN: https://site.api.espn.com/apis/site/v2/sports/soccer/bel.2/scoreboard?dates=20260924-20261219&limit=1000 nicht erreichbar (HTTP Error 400: Bad Request)
-  WARN: https://site.api.espn.com/apis/site/v2/sports/soccer/bel.2/scoreboard?dates=20261219 nicht erreichbar (HTTP Error 504: Gateway Timeout)
+  WARN: https://site.api.espn.com/apis/site/v2/sports/soccer/bel.2/scoreboard?dates=20261219 nicht erreichbar (HTTP Error 400: Bad Request)
   WARN: https://site.api.espn.com/apis/site/v2/sports/soccer/bel.2/scoreboard?dates=20261220 nicht erreichbar (HTTP Error 504: Gateway Timeout)
   WARN: https://site.api.espn.com/apis/site/v2/sports/soccer/bel.2/scoreboard?dates=20261221 nicht erreichbar (HTTP Error 504: Gateway Timeout)
   WARN: https://site.api.espn.com/apis/site/v2/sports/soccer/bel.2/scoreboard?dates=20261219-20270418&limit=50 nicht erreichbar (HTTP Error 400: Bad Request)
@@ -181,10 +181,10 @@ drwxrwxrwt 13 root   root   4096 Dec 19 20:24 ..
   WARN premium: https://tennis-api-atp-wta-itf.p.rapidapi.com/tennis/v2/atp/rankings/singles -> HTTP 429: {"message":"Too many requests"}
   WARN premium: https://tennis-api-atp-wta-itf.p.rapidapi.com/tennis/v2/atp/ranking/singles -> HTTP 403: {"message":"You are not subscribed to this API."}
   WARN premium: https://tennis-api-atp-wta-itf.p.rapidapi.com/tennis/v2/ms-api/atp/ranking/singles -> HTTP 403: {"message":"You are not subscribed to this API."}
-  WARN premium: https://tennis-api-atp-wta-itf.p.rapidapi.com/tennis/v2/wta/ranking/singles -> HTTP 403: {"message":"You are not subscribed to this API."}
-  WARN premium: https://tennis-api-atp-wta-itf.p.rapidapi.com/tennis/v2/wta/rankings/singles -> HTTP 429: {"message":"Too many requests"}
-  WARN premium: https://tennis-api-atp-wta-itf.p.rapidapi.com/tennis/v2/wta/ranking/singles -> HTTP 403: {"message":"You are not subscribed to this API."}
-  WARN premium: https://tennis-api-atp-wta-itf.p.rapidapi.com/tennis/v2/ms-api/wta/ranking/singles -> HTTP 429: {"message":"Too many requests"}
+  WARN premium: https://tennis-api-atp-wta-itf.p.rapidapi.com/tennis/v2/wta/ranking/singles -> HTTP 429: {"message":"Too many requests"}
+  WARN premium: https://tennis-api-atp-wta-itf.p.rapidapi.com/tennis/v2/wta/rankings/singles -> HTTP 403: {"message":"You are not subscribed to this API."}
+  WARN premium: https://tennis-api-atp-wta-itf.p.rapidapi.com/tennis/v2/wta/ranking/singles -> HTTP 429: {"message":"Too many requests"}
+  WARN premium: https://tennis-api-atp-wta-itf.p.rapidapi.com/tennis/v2/ms-api/wta/ranking/singles -> HTTP 403: {"message":"You are not subscribed to this API."}
   WARN: https://www.tennis-data.co.uk/2022/2022.xlsx nicht erreichbar (binaer)
   WARN: https://www.tennis-data.co.uk/2023/2023.xlsx nicht erreichbar (binaer)
   WARN: https://www.tennis-data.co.uk/2024/2024.xlsx nicht erreichbar (binaer)
@@ -256,7 +256,7 @@ fixtures.csv: 179 Spiele mit Quoten
   2 Prognosen via Team-Historie-Fallback erstellt
 == Primeira Liga (Portugal) ==
   431 Ergebnisse geladen
-  6 Spiele in den naechsten 3 Tagen
+  5 Spiele in den naechsten 3 Tagen
 == Süper Lig (Türkei) ==
   441 Ergebnisse geladen
   4 Spiele in den naechsten 3 Tagen
@@ -301,5 +301,5 @@ fixtures.csv: 179 Spiele mit Quoten
   2 Tennis-Matches in den naechsten 3 Tagen
   2 Tennis-Matches heute bereits beendet
   Tipp-Log: 7894 Eintraege, 5281 ausgewertet, 3129 richtig
-  Premium-Abrufe: Tennis 10, Fussball 189 (Tennis AKTIV, Fussball AKTIV)
+  Premium-Abrufe: Tennis 10, Fussball 187 (Tennis AKTIV, Fussball AKTIV)
 OK -> /home/runner/work/blsports.github.io/blsports.github.io/scripts/../data/data.json
