@@ -124499,7 +124499,7 @@
    "prob": 0.4144,
    "tipScore": "1:1",
    "pOver25": 0.6304,
-   "status": "open",
+   "status": "void",
    "result": null,
    "correct": null,
    "exact": null
@@ -124517,7 +124517,7 @@
    "prob": 0.3665,
    "tipScore": "1:1",
    "pOver25": 0.3648,
-   "status": "open",
+   "status": "void",
    "result": null,
    "correct": null,
    "exact": null
@@ -124535,7 +124535,7 @@
    "prob": 0.452,
    "tipScore": "1:1",
    "pOver25": 0.6086,
-   "status": "open",
+   "status": "void",
    "result": null,
    "correct": null,
    "exact": null,
@@ -124560,7 +124560,7 @@
    "prob": 0.4161,
    "tipScore": "1:1",
    "pOver25": 0.5949,
-   "status": "open",
+   "status": "void",
    "result": null,
    "correct": null,
    "exact": null
@@ -124578,7 +124578,7 @@
    "prob": 0.5002,
    "tipScore": "2:1",
    "pOver25": 0.7607,
-   "status": "open",
+   "status": "void",
    "result": null,
    "correct": null,
    "exact": null,
@@ -124603,7 +124603,7 @@
    "prob": 0.5569,
    "tipScore": "1:2",
    "pOver25": 0.6477,
-   "status": "open",
+   "status": "void",
    "result": null,
    "correct": null,
    "exact": null,
@@ -124628,7 +124628,7 @@
    "prob": 0.4308,
    "tipScore": "1:1",
    "pOver25": 0.5689,
-   "status": "open",
+   "status": "void",
    "result": null,
    "correct": null,
    "exact": null
@@ -124646,7 +124646,7 @@
    "prob": 0.5378,
    "tipScore": "2:1",
    "pOver25": 0.6671,
-   "status": "open",
+   "status": "void",
    "result": null,
    "correct": null,
    "exact": null,
@@ -124671,7 +124671,7 @@
    "prob": 0.4316,
    "tipScore": "1:1",
    "pOver25": 0.4704,
-   "status": "open",
+   "status": "void",
    "result": null,
    "correct": null,
    "exact": null,
@@ -124696,7 +124696,7 @@
    "prob": 0.4226,
    "tipScore": "1:1",
    "pOver25": 0.4207,
-   "status": "open",
+   "status": "void",
    "result": null,
    "correct": null,
    "exact": null
@@ -130150,10 +130150,10 @@
    "prob": 0.4052,
    "tipScore": "1:1",
    "pOver25": 0.5759,
-   "status": "open",
-   "result": null,
-   "correct": null,
-   "exact": null
+   "status": "wrong",
+   "result": "2:3",
+   "correct": false,
+   "exact": false
   },
   "fb|bl3|2026-12-19|tsg 1899 hoffenheim ii|sv wehen wiesbaden": {
    "sport": "fb",
@@ -131203,8 +131203,8 @@
    "exact": null,
    "value": {
     "pick": "2",
-    "odds": 3.15,
-    "edge": 0.084,
+    "odds": 3.1,
+    "edge": 0.0754,
     "modelP": 0.3896,
     "won": null
    }
@@ -131219,9 +131219,9 @@
    "awayKey": "eintracht braunschweig",
    "tip": "1",
    "tipName": "1. FC Heidenheim 1846",
-   "prob": 0.5039,
+   "prob": 0.5016,
    "tipScore": "2:1",
-   "pOver25": 0.679,
+   "pOver25": 0.6768,
    "status": "open",
    "result": null,
    "correct": null,
@@ -131237,9 +131237,9 @@
    "awayKey": "1 fc kaiserslautern",
    "tip": "1",
    "tipName": "Hannover 96",
-   "prob": 0.4456,
+   "prob": 0.4436,
    "tipScore": "1:1",
-   "pOver25": 0.4969,
+   "pOver25": 0.4948,
    "status": "open",
    "result": null,
    "correct": null,
@@ -131255,9 +131255,9 @@
    "awayKey": "spvgg greuther furth",
    "tip": "1",
    "tipName": "SV Darmstadt 98",
-   "prob": 0.5475,
+   "prob": 0.5453,
    "tipScore": "1:1",
-   "pOver25": 0.5535,
+   "pOver25": 0.5511,
    "status": "open",
    "result": null,
    "correct": null,
@@ -131265,8 +131265,8 @@
    "value": {
     "pick": "1",
     "odds": 2.05,
-    "edge": 0.125,
-    "modelP": 0.5475,
+    "edge": 0.1211,
+    "modelP": 0.5453,
     "won": null
    }
   },
@@ -131376,7 +131376,14 @@
    "status": "open",
    "result": null,
    "correct": null,
-   "exact": null
+   "exact": null,
+   "value": {
+    "pick": "1",
+    "odds": 2.44,
+    "edge": 0.061,
+    "modelP": 0.4586,
+    "won": null
+   }
   },
   "fb|pl|2026-12-20|arsenal|man united": {
    "sport": "fb",
@@ -131415,8 +131422,8 @@
    "exact": null,
    "value": {
     "pick": "2",
-    "odds": 3.39,
-    "edge": 0.1417,
+    "odds": 3.53,
+    "edge": 0.1527,
     "modelP": 0.4277,
     "won": null
    }
@@ -131458,8 +131465,8 @@
    "exact": null,
    "value": {
     "pick": "2",
-    "odds": 3.22,
-    "edge": 0.2564,
+    "odds": 3.23,
+    "edge": 0.2581,
     "modelP": 0.5581,
     "won": null
    }
@@ -131520,7 +131527,7 @@
    "value": {
     "pick": "1",
     "odds": 1.52,
-    "edge": 0.1221,
+    "edge": 0.1199,
     "modelP": 0.7137,
     "won": null
    }
@@ -131580,8 +131587,8 @@
    "exact": null,
    "value": {
     "pick": "2",
-    "odds": 2.98,
-    "edge": 0.0763,
+    "odds": 3.1,
+    "edge": 0.088,
     "modelP": 0.3868,
     "won": null
    }
@@ -131605,8 +131612,8 @@
    "exact": null,
    "value": {
     "pick": "2",
-    "odds": 2.63,
-    "edge": 0.0832,
+    "odds": 2.58,
+    "edge": 0.0752,
     "modelP": 0.4159,
     "won": null
    }
@@ -131720,8 +131727,8 @@
    "exact": null,
    "value": {
     "pick": "2",
-    "odds": 2.88,
-    "edge": 0.1091,
+    "odds": 3.0,
+    "edge": 0.1214,
     "modelP": 0.4244,
     "won": null
    }
@@ -131760,14 +131767,7 @@
    "status": "open",
    "result": null,
    "correct": null,
-   "exact": null,
-   "value": {
-    "pick": "2",
-    "odds": 1.56,
-    "edge": 0.0901,
-    "modelP": 0.662,
-    "won": null
-   }
+   "exact": null
   },
   "fb|nl1|2026-12-20|psv eindhoven|pec zwolle": {
    "sport": "fb",
@@ -132018,8 +132018,8 @@
    "exact": null,
    "value": {
     "pick": "1",
-    "odds": 3.4,
-    "edge": 0.3447,
+    "odds": 3.1,
+    "edge": 0.3207,
     "modelP": 0.6143,
     "won": null
    }
@@ -132068,8 +132068,8 @@
    "exact": null,
    "value": {
     "pick": "1",
-    "odds": 3.6,
-    "edge": 0.0664,
+    "odds": 3.9,
+    "edge": 0.0867,
     "modelP": 0.321,
     "won": null
    }
@@ -132158,7 +132158,7 @@
    "value": {
     "pick": "2",
     "odds": 3.37,
-    "edge": 0.0668,
+    "edge": 0.0666,
     "modelP": 0.3543,
     "won": null
    }
@@ -132182,8 +132182,8 @@
    "exact": null,
    "value": {
     "pick": "2",
-    "odds": 3.76,
-    "edge": 0.0949,
+    "odds": 3.87,
+    "edge": 0.1024,
     "modelP": 0.3528,
     "won": null
    }
@@ -132273,6 +132273,42 @@
    "status": "open",
    "result": null,
    "correct": null
+  },
+  "fb|pt1|2026-12-22|braga|academico de viseu": {
+   "sport": "fb",
+   "comp": "Primeira Liga (Portugal)",
+   "compId": "pt1",
+   "date": "2026-12-22",
+   "label": "Braga – Académico de Viseu",
+   "homeKey": "braga",
+   "awayKey": "academico de viseu",
+   "tip": "1",
+   "tipName": "Braga",
+   "prob": 0.545,
+   "tipScore": "1:1",
+   "pOver25": 0.5272,
+   "status": "open",
+   "result": null,
+   "correct": null,
+   "exact": null
+  },
+  "fb|pt1|2026-12-22|sporting cp|estoril": {
+   "sport": "fb",
+   "comp": "Primeira Liga (Portugal)",
+   "compId": "pt1",
+   "date": "2026-12-22",
+   "label": "Sporting CP – Estoril",
+   "homeKey": "sporting cp",
+   "awayKey": "estoril",
+   "tip": "1",
+   "tipName": "Sporting CP",
+   "prob": 0.7269,
+   "tipScore": "2:0",
+   "pOver25": 0.5866,
+   "status": "open",
+   "result": null,
+   "correct": null,
+   "exact": null
   }
  }
 }
