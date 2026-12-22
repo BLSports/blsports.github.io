@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T14:24:38.631502+01:00",
+ "generatedAt": "2026-12-22T21:09:46.660212+01:00",
  "windowDays": 3,
  "days": [
   "2026-12-22",
@@ -194,83 +194,6 @@
    "espn": "por.1",
    "matches": [
     {
-     "kickoff": "2026-12-22T19:45:00+01:00",
-     "home": "Braga",
-     "away": "Académico de Viseu",
-     "homeIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/2994.png",
-     "awayIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/21607.png",
-     "matchday": null,
-     "roundName": null,
-     "formHome": [
-      "S",
-      "S",
-      "U",
-      "S",
-      "N"
-     ],
-     "formAway": [
-      "S",
-      "N",
-      "N",
-      "N",
-      "U"
-     ],
-     "formHomeH": [
-      "S",
-      "N",
-      "N",
-      "S",
-      "S"
-     ],
-     "formAwayA": [
-      "S",
-      "S",
-      "S",
-      "N",
-      "N"
-     ],
-     "load14Home": 1,
-     "load14Away": 1,
-     "posHome": 7,
-     "posAway": 8,
-     "nTeams": 18,
-     "h2h": [],
-     "prediction": {
-      "pHome": 0.5368,
-      "pDraw": 0.2377,
-      "pAway": 0.2255,
-      "pOver25": 0.5209,
-      "pBtts": 0.5293,
-      "xgHome": 1.73,
-      "xgAway": 1.03,
-      "tipScore": "1:1",
-      "confidence": "hoch"
-     },
-     "pBtts": 0.5293,
-     "odds": {
-      "h": 1.44,
-      "d": 4.33,
-      "a": 6.5,
-      "src": "William Hill"
-     },
-     "value": null,
-     "scorersHome": [
-      {
-       "name": "Pau Víctor",
-       "goals": 6
-      }
-     ],
-     "scorersAway": [
-      {
-       "name": "André Clóvis",
-       "goals": 5
-      }
-     ],
-     "scorersPeriod": "Saison",
-     "analysis": "Braga ist gegen Académico de Viseu leicht favorisiert (53 % zu 23 %). In der Tabelle stehen sich Platz 7 und Platz 8 gegenüber. Die Form spricht für Braga: 3 Siege aus den letzten 5 Spielen, Académico de Viseu holte nur 1. Heim-/Auswärtsbilanz: Braga gewann 3 der letzten 5 Heimspiele, Académico de Viseu 3 der letzten 5 Auswärtsspiele. Das Modell erwartet eine offene Tor-Ausbeute (xG 1,7:1,0; über 2,5 Tore: 52 %, beide Teams treffen zu 53 %). Gefährlichste Torschützen: bei Braga Pau Víctor (6 Tore).",
-     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: bestätigte Ausfälle, Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
-    },
-    {
      "kickoff": "2026-12-22T21:45:00+01:00",
      "home": "Sporting CP",
      "away": "Estoril",
@@ -365,7 +288,41 @@
      "scorersAway": [],
      "scorersPeriod": "Saison",
      "analysis": "Sporting CP geht als klarer Favorit (73 %) in das Heimspiel gegen Estoril. In der Tabelle stehen sich Platz 3 und Platz 18 gegenüber. Die Form spricht für Sporting CP: 3 Siege aus den letzten 5 Spielen, Estoril holte nur 1. Das letzte Duell (2026) endete 3:0 (Sporting CP – Estoril). Das Modell erwartet ein torreiches Spiel (xG 2,3:0,7; über 2,5 Tore: 59 %, beide Teams treffen zu 47 %). Gefährlichste Torschützen: bei Sporting CP Luis Suárez (9 Tore).",
-     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: bestätigte Ausfälle, Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
+     "lineups": {
+      "home": {
+       "formation": "4-2-3-1",
+       "xi": [
+        "Kaique",
+        "Iván Fresneda",
+        "Gonçalo Inácio",
+        "Eduardo Felicíssimo",
+        "Salvador Blopa",
+        "S. Andersen",
+        "Sergi Altimira",
+        "Luis Guilherme",
+        "R. Zalazar",
+        "Flávio Gonçalves",
+        "L. Suárez"
+       ]
+      },
+      "away": {
+       "formation": "3-5-2",
+       "xi": [
+        "M. Turk",
+        "S. Andreou",
+        "Ferro",
+        "S. Amissah",
+        "Ricard Sánchez",
+        "J. Holsgrove",
+        "João Carvalho",
+        "A. Tsoungui",
+        "A. Camblan",
+        "Y. Begraoui",
+        "R. Guitane"
+       ]
+      }
+     },
+     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, offizielle Aufstellungen, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: bestätigte Ausfälle, xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
     }
    ],
    "seasonHasStarted": true,
