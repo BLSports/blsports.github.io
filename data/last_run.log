@@ -59,8 +59,8 @@
 <!--[if IE 8]>    <html class="no-js ie8 oldie" lang="en-US"> <![endif]-->
 <!--[if gt IE 8]><!--> <html class="no-js" lang="en-US"> <!
 total 8
-drwxr-xr-x  2 runner runner 4096 Dec 24 13:09 .
-drwxrwxrwt 13 root   root   4096 Dec 24 13:09 ..
+drwxr-xr-x  2 runner runner 4096 Dec 24 19:45 .
+drwxrwxrwt 13 root   root   4096 Dec 24 19:45 ..
   WARN: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/scoreboard?dates=20250701-20250928&limit=1000 nicht erreichbar (HTTP Error 400: Bad Request)
   WARN: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/scoreboard?dates=20250929-20251227&limit=1000 nicht erreichbar (HTTP Error 400: Bad Request)
   WARN: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/scoreboard?dates=20251228-20260327&limit=1000 nicht erreichbar (HTTP Error 400: Bad Request)
@@ -193,10 +193,10 @@ drwxrwxrwt 13 root   root   4096 Dec 24 13:09 ..
   WARN: https://site.api.espn.com/apis/site/v2/sports/soccer/irl.1/scoreboard?dates=20261223-20261224&limit=1000 nicht erreichbar (HTTP Error 400: Bad Request)
   WARN: https://site.api.espn.com/apis/site/v2/sports/soccer/irl.1/scoreboard?dates=20261224-20270423&limit=50 nicht erreichbar (HTTP Error 400: Bad Request)
   WARN premium: https://tennis-api-atp-wta-itf.p.rapidapi.com/tennis/v2/atp/ranking/singles -> HTTP 403: {"message":"You are not subscribed to this API."}
-  WARN premium: https://tennis-api-atp-wta-itf.p.rapidapi.com/tennis/v2/atp/rankings/singles -> HTTP 429: {"message":"Too many requests"}
-  WARN premium: https://tennis-api-atp-wta-itf.p.rapidapi.com/tennis/v2/atp/ranking/singles -> HTTP 403: {"message":"You are not subscribed to this API."}
-  WARN premium: https://tennis-api-atp-wta-itf.p.rapidapi.com/tennis/v2/ms-api/atp/ranking/singles -> HTTP 429: {"message":"Too many requests"}
-  WARN premium: https://tennis-api-atp-wta-itf.p.rapidapi.com/tennis/v2/wta/ranking/singles -> HTTP 403: {"message":"You are not subscribed to this API."}
+  WARN premium: https://tennis-api-atp-wta-itf.p.rapidapi.com/tennis/v2/atp/rankings/singles -> HTTP 403: {"message":"You are not subscribed to this API."}
+  WARN premium: https://tennis-api-atp-wta-itf.p.rapidapi.com/tennis/v2/atp/ranking/singles -> HTTP 429: {"message":"Too many requests"}
+  WARN premium: https://tennis-api-atp-wta-itf.p.rapidapi.com/tennis/v2/ms-api/atp/ranking/singles -> HTTP 403: {"message":"You are not subscribed to this API."}
+  WARN premium: https://tennis-api-atp-wta-itf.p.rapidapi.com/tennis/v2/wta/ranking/singles -> HTTP 429: {"message":"Too many requests"}
   WARN premium: https://tennis-api-atp-wta-itf.p.rapidapi.com/tennis/v2/wta/rankings/singles -> HTTP 403: {"message":"You are not subscribed to this API."}
   WARN premium: https://tennis-api-atp-wta-itf.p.rapidapi.com/tennis/v2/wta/ranking/singles -> HTTP 429: {"message":"Too many requests"}
   WARN premium: https://tennis-api-atp-wta-itf.p.rapidapi.com/tennis/v2/ms-api/wta/ranking/singles -> HTTP 403: {"message":"You are not subscribed to this API."}
@@ -211,8 +211,8 @@ drwxrwxrwt 13 root   root   4096 Dec 24 13:09 ..
   WARN: https://www.tennis-data.co.uk/2025w/2025.xlsx nicht erreichbar (binaer)
   WARN: https://www.tennis-data.co.uk/2026w/2026.xlsx nicht erreichbar (binaer)
   WARN premium: https://tennis-api-atp-wta-itf.p.rapidapi.com/tennis/v2/atp/fixtures/2026-12-24 -> HTTP 403: {"message":"You are not subscribed to this API."}
-  WARN premium: https://tennis-api-atp-wta-itf.p.rapidapi.com/tennis/v2/wta/fixtures/2026-12-24 -> HTTP 429: {"message":"Too many requests"}
-fixtures.csv: 10 Spiele mit Quoten
+  WARN premium: https://tennis-api-atp-wta-itf.p.rapidapi.com/tennis/v2/wta/fixtures/2026-12-24 -> HTTP 403: {"message":"You are not subscribed to this API."}
+fixtures.csv: 96 Spiele mit Quoten
 == WM ==
   0 Ergebnisse geladen
   0 Spiele in den naechsten 3 Tagen
@@ -301,7 +301,7 @@ fixtures.csv: 10 Spiele mit Quoten
 == Premier Division (Irland) ==
   0 Ergebnisse geladen
   0 Spiele in den naechsten 3 Tagen
-  Kicker-News: 36 Schlagzeilen geladen
+  Kicker-News: 35 Schlagzeilen geladen
 == Tennis ==
   Rankings: ATP 150, WTA 150
   Tiefe Rankings (MatchStat): ATP 0, WTA 0
