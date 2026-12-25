@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-24T23:04:49.996302+01:00",
+ "generatedAt": "2026-12-25T00:52:41.826987+01:00",
  "windowDays": 3,
  "days": [
-  "2026-12-24",
   "2026-12-25",
-  "2026-12-26"
+  "2026-12-26",
+  "2026-12-27"
  ],
  "football": [
   {
@@ -172,8 +172,8 @@
      "pBtts": 0.5383,
      "odds": {
       "h": 2.1,
-      "d": 3.45,
-      "a": 3.15,
+      "d": 3.55,
+      "a": 3.1,
       "src": "Winamax (DE)"
      },
      "value": null,
@@ -454,8 +454,8 @@
      },
      "pBtts": 0.4176,
      "odds": {
-      "h": 3.75,
-      "d": 3.55,
+      "h": 3.95,
+      "d": 3.63,
       "a": 1.81,
       "src": "Betclic (FR)"
      },
@@ -578,12 +578,17 @@
      },
      "pBtts": 0.5844,
      "odds": {
-      "h": 4.3,
+      "h": 4.2,
       "d": 4.3,
       "a": 1.64,
       "src": "Winamax (DE)"
      },
-     "value": null,
+     "value": {
+      "outcome": "2",
+      "edge": 0.0847,
+      "modelP": 0.6491,
+      "odds": 1.64
+     },
      "scorersHome": [],
      "scorersAway": [
       {
@@ -592,7 +597,7 @@
       }
      ],
      "scorersPeriod": "Saison",
-     "analysis": "Brentford reist als klarer Favorit (65 %) zu Ipswich Town. In der Tabelle stehen sich Platz 19 und Platz 6 gegenüber. Die Form spricht für Brentford: 2 Siege aus den letzten 5 Spielen, Ipswich Town holte nur 0. Heim-/Auswärtsbilanz: Ipswich Town gewann 1 der letzten 5 Heimspiele, Brentford 2 der letzten 5 Auswärtsspiele. Das Modell erwartet ein torreiches Spiel (xG 1,1:2,3; über 2,5 Tore: 65 %, beide Teams treffen zu 58 %). Personal: Ipswich Town fehlen 9 Spieler (u.a. A. Matusiwa); Brentford fehlen 18 Spieler (u.a. A. Milambo).",
+     "analysis": "Brentford reist als klarer Favorit (65 %) zu Ipswich Town. In der Tabelle stehen sich Platz 19 und Platz 6 gegenüber. Die Form spricht für Brentford: 2 Siege aus den letzten 5 Spielen, Ipswich Town holte nur 0. Heim-/Auswärtsbilanz: Ipswich Town gewann 1 der letzten 5 Heimspiele, Brentford 2 der letzten 5 Auswärtsspiele. Das Modell erwartet ein torreiches Spiel (xG 1,1:2,3; über 2,5 Tore: 65 %, beide Teams treffen zu 58 %). Quoten-Hinweis: Das Modell hält Tipp 2 (Quote 1,64) für 8 Prozentpunkte wahrscheinlicher als der Markt. Personal: Ipswich Town fehlen 9 Spieler (u.a. A. Matusiwa); Brentford fehlen 18 Spieler (u.a. A. Milambo).",
      "injuriesHome": [
       {
        "name": "A. Matusiwa",
@@ -849,9 +854,9 @@
      },
      "pBtts": 0.4687,
      "odds": {
-      "h": 5.93,
-      "d": 4.54,
-      "a": 1.55,
+      "h": 6.02,
+      "d": 4.58,
+      "a": 1.54,
       "src": "Pinnacle"
      },
      "value": null,
@@ -997,9 +1002,9 @@
      },
      "pBtts": 0.611,
      "odds": {
-      "h": 3.8,
-      "d": 4.17,
-      "a": 1.88,
+      "h": 3.84,
+      "d": 4.12,
+      "a": 1.89,
       "src": "Pinnacle"
      },
      "value": null,
@@ -1067,6 +1072,414 @@
       {
        "name": "A. Khusanov",
        "reason": "Knock"
+      }
+     ],
+     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Verletztenliste, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
+    },
+    {
+     "kickoff": "2026-12-27T15:00:00+01:00",
+     "home": "Coventry City",
+     "away": "Chelsea",
+     "homeIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
+     "awayIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
+     "matchday": null,
+     "roundName": null,
+     "formHome": [
+      "N",
+      "S",
+      "N",
+      "N",
+      "U"
+     ],
+     "formAway": [
+      "N",
+      "S",
+      "S",
+      "U",
+      "N"
+     ],
+     "formHomeH": [
+      "N",
+      "S",
+      "S",
+      "S",
+      "N"
+     ],
+     "formAwayA": [
+      "N",
+      "S",
+      "N",
+      "N",
+      "U"
+     ],
+     "load14Home": 2,
+     "load14Away": 2,
+     "posHome": 15,
+     "posAway": 10,
+     "nTeams": 20,
+     "h2h": [],
+     "prediction": {
+      "pHome": 0.2364,
+      "pDraw": 0.1996,
+      "pAway": 0.5639,
+      "pOver25": 0.7117,
+      "pBtts": 0.6798,
+      "xgHome": 1.42,
+      "xgAway": 2.26,
+      "tipScore": "1:2",
+      "confidence": "hoch"
+     },
+     "pBtts": 0.6798,
+     "odds": {
+      "h": 4.73,
+      "d": 4.44,
+      "a": 1.68,
+      "src": "Pinnacle"
+     },
+     "value": null,
+     "scorersHome": [],
+     "scorersAway": [
+      {
+       "name": "Morgan Rogers",
+       "goals": 6
+      }
+     ],
+     "scorersPeriod": "Saison",
+     "analysis": "Chelsea reist als klarer Favorit (56 %) zu Coventry City. In der Tabelle stehen sich Platz 15 und Platz 10 gegenüber. Heim-/Auswärtsbilanz: Coventry City gewann 3 der letzten 5 Heimspiele, Chelsea 1 der letzten 5 Auswärtsspiele. Das Modell erwartet ein torreiches Spiel (xG 1,4:2,3; über 2,5 Tore: 71 %, beide Teams treffen zu 68 %). Gefährlichste Torschützen: bei Chelsea Morgan Rogers (6 Tore). Personal: Coventry City fehlen 13 Spieler (u.a. K. Kesler-Hayden); Chelsea fehlen 18 Spieler (u.a. A. Anselmino).",
+     "injuriesHome": [
+      {
+       "name": "K. Kesler-Hayden",
+       "reason": "Muscle Injury"
+      },
+      {
+       "name": "Y. Gboho",
+       "reason": "Transfer negotiations"
+      },
+      {
+       "name": "S. Mfuni",
+       "reason": "Loan agreement"
+      },
+      {
+       "name": "T. Awoniyi",
+       "reason": "Red Card"
+      },
+      {
+       "name": "A. Amenda",
+       "reason": "Calf Injury"
+      },
+      {
+       "name": "F. Onyeka",
+       "reason": "Groin Injury"
+      }
+     ],
+     "injuriesAway": [
+      {
+       "name": "A. Anselmino",
+       "reason": "Inactive"
+      },
+      {
+       "name": "M. Caicedo",
+       "reason": "Injury"
+      },
+      {
+       "name": "E. Emegha",
+       "reason": "Hamstring Injury"
+      },
+      {
+       "name": "W. Fofana",
+       "reason": "Red Card"
+      },
+      {
+       "name": "J. Henderson",
+       "reason": "Wrist Injury"
+      },
+      {
+       "name": "M. Sarr",
+       "reason": "Transfer negotiations"
+      }
+     ],
+     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Verletztenliste, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
+    },
+    {
+     "kickoff": "2026-12-27T17:30:00+01:00",
+     "home": "Manchester United",
+     "away": "Nottingham Forest",
+     "homeIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
+     "awayIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
+     "matchday": null,
+     "roundName": null,
+     "formHome": [
+      "N",
+      "N",
+      "S",
+      "N",
+      "N"
+     ],
+     "formAway": [
+      "S",
+      "U",
+      "U",
+      "U",
+      "S"
+     ],
+     "formHomeH": [
+      "U",
+      "N",
+      "U",
+      "N",
+      "S"
+     ],
+     "formAwayA": [
+      "U",
+      "N",
+      "N",
+      "U",
+      "U"
+     ],
+     "load14Home": 2,
+     "load14Away": 2,
+     "posHome": 20,
+     "posAway": 13,
+     "nTeams": 20,
+     "h2h": [
+      {
+       "date": "17.05.2026",
+       "home": "Man United",
+       "away": "Nott'm Forest",
+       "score": "3:2"
+      },
+      {
+       "date": "01.11.2025",
+       "home": "Nott'm Forest",
+       "away": "Man United",
+       "score": "2:2"
+      }
+     ],
+     "prediction": {
+      "pHome": 0.4414,
+      "pDraw": 0.2394,
+      "pAway": 0.3192,
+      "pOver25": 0.5822,
+      "pBtts": 0.6034,
+      "xgHome": 1.65,
+      "xgAway": 1.37,
+      "tipScore": "1:1",
+      "confidence": "hoch"
+     },
+     "pBtts": 0.6034,
+     "odds": {
+      "h": 2.08,
+      "d": 3.76,
+      "a": 3.52,
+      "src": "Pinnacle"
+     },
+     "value": null,
+     "scorersHome": [
+      {
+       "name": "Bruno Fernandes",
+       "goals": 7
+      }
+     ],
+     "scorersAway": [
+      {
+       "name": "L. Delap",
+       "goals": 5
+      }
+     ],
+     "scorersPeriod": "Saison",
+     "analysis": "Manchester United ist gegen Nottingham Forest leicht favorisiert (44 % zu 32 %). In der Tabelle stehen sich Platz 20 und Platz 13 gegenüber. Heim-/Auswärtsbilanz: Manchester United gewann 1 der letzten 5 Heimspiele, Nottingham Forest 0 der letzten 5 Auswärtsspiele. Das letzte Duell (2026) endete 3:2 (Man United – Nott'm Forest). Das Modell erwartet ein torreiches Spiel (xG 1,6:1,4; über 2,5 Tore: 58 %, beide Teams treffen zu 60 %). Gefährlichste Torschützen: bei Manchester United Bruno Fernandes (7 Tore). Personal: Manchester United fehlen 22 Spieler (u.a. T. Heaton); Nottingham Forest fehlen 15 Spieler (u.a. R. Yates).",
+     "injuriesHome": [
+      {
+       "name": "T. Heaton",
+       "reason": "Injury"
+      },
+      {
+       "name": "M. Mount",
+       "reason": "Foot Injury"
+      },
+      {
+       "name": "M. de Ligt",
+       "reason": "Back Injury"
+      },
+      {
+       "name": "C. Baleba",
+       "reason": "Ankle Injury"
+      },
+      {
+       "name": "A. Diallo",
+       "reason": "Injury"
+      },
+      {
+       "name": "L. Shaw",
+       "reason": "Injury"
+      }
+     ],
+     "injuriesAway": [
+      {
+       "name": "R. Yates",
+       "reason": "Injury"
+      },
+      {
+       "name": "I. Sangare",
+       "reason": "Calf Injury"
+      },
+      {
+       "name": "N. Milenkovic",
+       "reason": "Knee Injury"
+      },
+      {
+       "name": "Igor Jesus",
+       "reason": "Calf Injury"
+      },
+      {
+       "name": "M. Gibbs-White",
+       "reason": "Injury"
+      },
+      {
+       "name": "N. Domínguez",
+       "reason": "Muscle Bruise"
+      }
+     ],
+     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Verletztenliste, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
+    },
+    {
+     "kickoff": "2026-12-27T20:00:00+01:00",
+     "home": "Crystal Palace",
+     "away": "Arsenal",
+     "homeIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
+     "awayIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+     "matchday": null,
+     "roundName": null,
+     "formHome": [
+      "N",
+      "N",
+      "U",
+      "S",
+      "U"
+     ],
+     "formAway": [
+      "U",
+      "U",
+      "U",
+      "S",
+      "S"
+     ],
+     "formHomeH": [
+      "S",
+      "N",
+      "N",
+      "N",
+      "S"
+     ],
+     "formAwayA": [
+      "S",
+      "S",
+      "U",
+      "U",
+      "U"
+     ],
+     "load14Home": 2,
+     "load14Away": 2,
+     "posHome": 18,
+     "posAway": 1,
+     "nTeams": 20,
+     "h2h": [
+      {
+       "date": "24.05.2026",
+       "home": "Crystal Palace",
+       "away": "Arsenal",
+       "score": "1:2"
+      },
+      {
+       "date": "26.10.2025",
+       "home": "Arsenal",
+       "away": "Crystal Palace",
+       "score": "1:0"
+      }
+     ],
+     "prediction": {
+      "pHome": 0.1243,
+      "pDraw": 0.1858,
+      "pAway": 0.6898,
+      "pOver25": 0.5752,
+      "pBtts": 0.4909,
+      "xgHome": 0.81,
+      "xgAway": 2.19,
+      "tipScore": "0:2",
+      "confidence": "hoch"
+     },
+     "pBtts": 0.4909,
+     "odds": {
+      "h": 7.47,
+      "d": 5.01,
+      "a": 1.43,
+      "src": "Pinnacle"
+     },
+     "value": null,
+     "scorersHome": [
+      {
+       "name": "J. Mateta",
+       "goals": 5
+      }
+     ],
+     "scorersAway": [
+      {
+       "name": "K. Havertz",
+       "goals": 6
+      }
+     ],
+     "scorersPeriod": "Saison",
+     "analysis": "Arsenal reist als klarer Favorit (69 %) zu Crystal Palace. In der Tabelle stehen sich Platz 18 und Platz 1 gegenüber. Heim-/Auswärtsbilanz: Crystal Palace gewann 2 der letzten 5 Heimspiele, Arsenal 2 der letzten 5 Auswärtsspiele. Das letzte Duell (2026) endete 1:2 (Crystal Palace – Arsenal). Das Modell erwartet ein torreiches Spiel (xG 0,8:2,2; über 2,5 Tore: 58 %, beide Teams treffen zu 49 %). Personal: Crystal Palace fehlen 14 Spieler (u.a. I. Sarr); Arsenal fehlen 14 Spieler (u.a. Bruno Guimaraes).",
+     "injuriesHome": [
+      {
+       "name": "I. Sarr",
+       "reason": "Injury"
+      },
+      {
+       "name": "E. Nketiah",
+       "reason": "Injury"
+      },
+      {
+       "name": "A. Disasi",
+       "reason": "Red Card"
+      },
+      {
+       "name": "D. Henderson",
+       "reason": "Foot Injury"
+      },
+      {
+       "name": "B. Chilwell",
+       "reason": "Injury"
+      },
+      {
+       "name": "J. Larsen",
+       "reason": "Ankle Injury"
+      }
+     ],
+     "injuriesAway": [
+      {
+       "name": "Bruno Guimaraes",
+       "reason": "Thigh Injury"
+      },
+      {
+       "name": "W. Saliba",
+       "reason": "Back Injury"
+      },
+      {
+       "name": "J. Timber",
+       "reason": "Ankle Injury"
+      },
+      {
+       "name": "Gabriel Jesus",
+       "reason": "Transfer negotiations"
+      },
+      {
+       "name": "G. Martinelli",
+       "reason": "Transfer negotiations"
+      },
+      {
+       "name": "C. Mosquera",
+       "reason": "Muscle Injury"
       }
      ],
      "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Verletztenliste, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
@@ -1575,6 +1988,293 @@
      "scorersPeriod": "Saison",
      "analysis": "Union St.-Gilloise ist bei Standard Liege leicht favorisiert (48 % zu 29 %). In der Tabelle stehen sich Platz 7 und Platz 1 gegenüber. Das letzte Duell (2026) endete 1:1 (Standard Liege – Union St. Gilloise). Das Modell erwartet ein torreiches Spiel (xG 1,3:1,8; über 2,5 Tore: 60 %, beide Teams treffen zu 61 %). Gefährlichste Torschützen: bei Standard Liege Dennis Dargahi (8 Tore) und bei Union St.-Gilloise R. Florucz (6 Tore).",
      "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: bestätigte Ausfälle, Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
+    },
+    {
+     "kickoff": "2026-12-27T13:30:00+01:00",
+     "home": "Anderlecht",
+     "away": "Sint-Truidense",
+     "homeIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/441.png",
+     "awayIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/936.png",
+     "matchday": null,
+     "roundName": null,
+     "formHome": [
+      "U",
+      "S",
+      "S",
+      "S",
+      "S"
+     ],
+     "formAway": [],
+     "formHomeH": [
+      "U",
+      "S",
+      "S",
+      "S",
+      "S"
+     ],
+     "formAwayA": [],
+     "load14Home": 2,
+     "load14Away": 0,
+     "posHome": 3,
+     "posAway": null,
+     "nTeams": 18,
+     "h2h": [],
+     "prediction": null,
+     "pBtts": null,
+     "odds": null,
+     "value": null,
+     "scorersHome": [],
+     "scorersAway": [
+      {
+       "name": "Samed Bazdar",
+       "goals": 8
+      }
+     ],
+     "scorersPeriod": "Saison",
+     "analysis": "Gefährlichste Torschützen: bei Sint-Truidense Samed Bazdar (8 Tore).",
+     "basis": "Datenbasis: Heim/Auswärts-Form, Tabelle. Nicht in den Zahlen enthalten: bestätigte Ausfälle, Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
+    },
+    {
+     "kickoff": "2026-12-27T16:00:00+01:00",
+     "home": "Racing Genk",
+     "away": "Lommel SK",
+     "homeIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/938.png",
+     "awayIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/22269.png",
+     "matchday": null,
+     "roundName": null,
+     "formHome": [
+      "N",
+      "S",
+      "U",
+      "N",
+      "S"
+     ],
+     "formAway": [
+      "U",
+      "N",
+      "N",
+      "U",
+      "U"
+     ],
+     "formHomeH": [
+      "U",
+      "S",
+      "S",
+      "S",
+      "N"
+     ],
+     "formAwayA": [
+      "N",
+      "S",
+      "U",
+      "U",
+      "U"
+     ],
+     "load14Home": 1,
+     "load14Away": 2,
+     "posHome": 6,
+     "posAway": 9,
+     "nTeams": 18,
+     "h2h": [],
+     "prediction": {
+      "pHome": 0.4935,
+      "pDraw": 0.246,
+      "pAway": 0.2605,
+      "pOver25": 0.5179,
+      "pBtts": 0.5408,
+      "xgHome": 1.63,
+      "xgAway": 1.12,
+      "tipScore": "1:1",
+      "confidence": "hoch"
+     },
+     "pBtts": 0.5408,
+     "odds": null,
+     "value": null,
+     "scorersHome": [
+      {
+       "name": "Rafiu Durosinmi",
+       "goals": 9
+      }
+     ],
+     "scorersAway": [
+      {
+       "name": "Don-Angelo Konadu",
+       "goals": 8
+      }
+     ],
+     "scorersPeriod": "Saison",
+     "analysis": "Racing Genk ist gegen Lommel SK leicht favorisiert (49 % zu 26 %). In der Tabelle stehen sich Platz 6 und Platz 9 gegenüber. Die Form spricht für Racing Genk: 2 Siege aus den letzten 5 Spielen, Lommel SK holte nur 0. Heim-/Auswärtsbilanz: Racing Genk gewann 3 der letzten 5 Heimspiele, Lommel SK 1 der letzten 5 Auswärtsspiele. Das Modell erwartet eine offene Tor-Ausbeute (xG 1,6:1,1; über 2,5 Tore: 52 %, beide Teams treffen zu 54 %). Gefährlichste Torschützen: bei Racing Genk Rafiu Durosinmi (9 Tore) und bei Lommel SK Don-Angelo Konadu (8 Tore).",
+     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle. Nicht in den Zahlen enthalten: bestätigte Ausfälle, Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
+    },
+    {
+     "kickoff": "2026-12-27T18:30:00+01:00",
+     "home": "KAA Gent",
+     "away": "Antwerp",
+     "homeIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/3611.png",
+     "awayIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/17544.png",
+     "matchday": null,
+     "roundName": null,
+     "formHome": [
+      "S",
+      "N",
+      "N",
+      "U",
+      "N"
+     ],
+     "formAway": [
+      "U",
+      "U",
+      "N",
+      "U",
+      "S"
+     ],
+     "formHomeH": [
+      "S",
+      "S",
+      "S",
+      "S",
+      "U"
+     ],
+     "formAwayA": [
+      "N",
+      "N",
+      "N",
+      "U",
+      "U"
+     ],
+     "load14Home": 2,
+     "load14Away": 2,
+     "posHome": 4,
+     "posAway": 14,
+     "nTeams": 18,
+     "h2h": [
+      {
+       "date": "14.12.2025",
+       "home": "Gent",
+       "away": "Antwerp",
+       "score": "0:2"
+      },
+      {
+       "date": "14.09.2025",
+       "home": "Antwerp",
+       "away": "Gent",
+       "score": "1:2"
+      }
+     ],
+     "prediction": {
+      "pHome": 0.5266,
+      "pDraw": 0.2477,
+      "pAway": 0.2257,
+      "pOver25": 0.4806,
+      "pBtts": 0.499,
+      "xgHome": 1.62,
+      "xgAway": 0.97,
+      "tipScore": "1:0",
+      "confidence": "hoch"
+     },
+     "pBtts": 0.499,
+     "odds": {
+      "h": 1.7,
+      "d": 3.6,
+      "a": 4.5,
+      "src": "William Hill"
+     },
+     "value": null,
+     "scorersHome": [],
+     "scorersAway": [
+      {
+       "name": "M. Frey",
+       "goals": 5
+      }
+     ],
+     "scorersPeriod": "Saison",
+     "analysis": "KAA Gent ist gegen Antwerp leicht favorisiert (52 % zu 23 %). In der Tabelle stehen sich Platz 4 und Platz 14 gegenüber. Heim-/Auswärtsbilanz: KAA Gent gewann 4 der letzten 5 Heimspiele, Antwerp 0 der letzten 5 Auswärtsspiele. Das letzte Duell (2025) endete 0:2 (Gent – Antwerp). Das Modell erwartet eine offene Tor-Ausbeute (xG 1,6:1,0; über 2,5 Tore: 48 %, beide Teams treffen zu 50 %).",
+     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: bestätigte Ausfälle, Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
+    },
+    {
+     "kickoff": "2026-12-27T19:15:00+01:00",
+     "home": "KV Mechelen",
+     "away": "Zulte-Waregem",
+     "homeIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/7879.png",
+     "awayIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/4691.png",
+     "matchday": null,
+     "roundName": null,
+     "formHome": [
+      "N",
+      "N",
+      "N",
+      "N",
+      "U"
+     ],
+     "formAway": [
+      "N",
+      "U",
+      "S",
+      "S",
+      "U"
+     ],
+     "formHomeH": [
+      "N",
+      "S",
+      "S",
+      "N",
+      "N"
+     ],
+     "formAwayA": [
+      "N",
+      "N",
+      "N",
+      "S",
+      "U"
+     ],
+     "load14Home": 2,
+     "load14Away": 2,
+     "posHome": 16,
+     "posAway": 8,
+     "nTeams": 18,
+     "h2h": [
+      {
+       "date": "28.02.2026",
+       "home": "Mechelen",
+       "away": "Waregem",
+       "score": "2:1"
+      },
+      {
+       "date": "26.07.2025",
+       "home": "Waregem",
+       "away": "Mechelen",
+       "score": "1:1"
+      }
+     ],
+     "prediction": {
+      "pHome": 0.2989,
+      "pDraw": 0.2294,
+      "pAway": 0.4717,
+      "pOver25": 0.6196,
+      "pBtts": 0.6282,
+      "xgHome": 1.4,
+      "xgAway": 1.8,
+      "tipScore": "1:1",
+      "confidence": "hoch"
+     },
+     "pBtts": 0.6282,
+     "odds": {
+      "h": 2.8,
+      "d": 3.25,
+      "a": 2.3,
+      "src": "William Hill"
+     },
+     "value": null,
+     "scorersHome": [],
+     "scorersAway": [
+      {
+       "name": "Tobias Hedl",
+       "goals": 8
+      }
+     ],
+     "scorersPeriod": "Saison",
+     "analysis": "Zulte-Waregem ist bei KV Mechelen leicht favorisiert (47 % zu 30 %). In der Tabelle stehen sich Platz 16 und Platz 8 gegenüber. Die Form spricht für Zulte-Waregem: 2 Siege aus den letzten 5 Spielen, KV Mechelen holte nur 0. Heim-/Auswärtsbilanz: KV Mechelen gewann 2 der letzten 5 Heimspiele, Zulte-Waregem 1 der letzten 5 Auswärtsspiele. Das letzte Duell (2026) endete 2:1 (Mechelen – Waregem). Das Modell erwartet ein torreiches Spiel (xG 1,4:1,8; über 2,5 Tore: 62 %, beide Teams treffen zu 63 %). Gefährlichste Torschützen: bei Zulte-Waregem Tobias Hedl (8 Tore).",
+     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: bestätigte Ausfälle, Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
     }
    ],
    "seasonHasStarted": true,
@@ -1594,7 +2294,98 @@
    "name": "Primeira Liga (Portugal)",
    "flag": "🇵🇹",
    "espn": "por.1",
-   "matches": [],
+   "matches": [
+    {
+     "kickoff": "2026-12-27T16:30:00+01:00",
+     "home": "Santa Clara",
+     "away": "Estrela",
+     "homeIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/12215.png",
+     "awayIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/21610.png",
+     "matchday": null,
+     "roundName": null,
+     "formHome": [
+      "N",
+      "S",
+      "U",
+      "N",
+      "U"
+     ],
+     "formAway": [
+      "N",
+      "U",
+      "S",
+      "N",
+      "U"
+     ],
+     "formHomeH": [
+      "U",
+      "N",
+      "N",
+      "U",
+      "U"
+     ],
+     "formAwayA": [
+      "U",
+      "N",
+      "N",
+      "U",
+      "N"
+     ],
+     "load14Home": 2,
+     "load14Away": 2,
+     "posHome": 4,
+     "posAway": 14,
+     "nTeams": 18,
+     "h2h": [
+      {
+       "date": "07.02.2026",
+       "home": "Estrela",
+       "away": "Santa Clara",
+       "score": "1:0"
+      },
+      {
+       "date": "31.08.2025",
+       "home": "Santa Clara",
+       "away": "Estrela",
+       "score": "0:0"
+      }
+     ],
+     "prediction": {
+      "pHome": 0.5234,
+      "pDraw": 0.2544,
+      "pAway": 0.2222,
+      "pOver25": 0.4516,
+      "pBtts": 0.4755,
+      "xgHome": 1.56,
+      "xgAway": 0.92,
+      "tipScore": "1:0",
+      "confidence": "hoch"
+     },
+     "pBtts": 0.4755,
+     "odds": {
+      "h": 2.0,
+      "d": 3.3,
+      "a": 3.5,
+      "src": "William Hill"
+     },
+     "value": null,
+     "scorersHome": [
+      {
+       "name": "Gonçalo Paciência",
+       "goals": 5
+      }
+     ],
+     "scorersAway": [
+      {
+       "name": "Leandro Antonetti",
+       "goals": 6
+      }
+     ],
+     "scorersPeriod": "Saison",
+     "analysis": "Santa Clara ist gegen Estrela leicht favorisiert (53 % zu 22 %). In der Tabelle stehen sich Platz 4 und Platz 14 gegenüber. Heim-/Auswärtsbilanz: Santa Clara gewann 0 der letzten 5 Heimspiele, Estrela 0 der letzten 5 Auswärtsspiele. Das letzte Duell (2026) endete 1:0 (Estrela – Santa Clara). Das Modell erwartet eine offene Tor-Ausbeute (xG 1,6:0,9; über 2,5 Tore: 45 %, beide Teams treffen zu 48 %). Gefährlichste Torschützen: bei Estrela Leandro Antonetti (6 Tore).",
+     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: bestätigte Ausfälle, Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
+    }
+   ],
    "seasonHasStarted": true,
    "isCup": false
   },
@@ -2139,6 +2930,108 @@
      "scorersPeriod": "Saison",
      "analysis": "Rangers reist als klarer Favorit (70 %) zu Kilmarnock. In der Tabelle stehen sich Platz 12 und Platz 1 gegenüber. Die Form spricht für Rangers: 5 Siege aus den letzten 5 Spielen, Kilmarnock holte nur 3. Heim-/Auswärtsbilanz: Kilmarnock gewann 2 der letzten 5 Heimspiele, Rangers 3 der letzten 5 Auswärtsspiele. Das letzte Duell (2026) endete 3:1 (Rangers – Kilmarnock). Das Modell erwartet ein torreiches Spiel (xG 1,0:2,5; über 2,5 Tore: 67 %, beide Teams treffen zu 58 %). Gefährlichste Torschützen: bei Kilmarnock Greg Kiltie (7 Tore) und bei Rangers Ryan Naderi (12 Tore).",
      "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: bestätigte Ausfälle, Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
+    },
+    {
+     "kickoff": "2026-12-27T13:00:00+01:00",
+     "home": "Heart of Midlothian",
+     "away": "Hibernian",
+     "homeIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/262.png",
+     "awayIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/258.png",
+     "matchday": null,
+     "roundName": null,
+     "formHome": [
+      "S",
+      "S",
+      "S",
+      "S",
+      "N"
+     ],
+     "formAway": [
+      "S",
+      "N",
+      "S",
+      "N",
+      "U"
+     ],
+     "formHomeH": [],
+     "formAwayA": [
+      "N",
+      "U",
+      "S",
+      "N",
+      "S"
+     ],
+     "load14Home": 0,
+     "load14Away": 1,
+     "posHome": 3,
+     "posAway": 10,
+     "nTeams": 12,
+     "h2h": [
+      {
+       "date": "01.11.2026",
+       "home": "Heart Of Midlothian",
+       "away": "Hibernian",
+       "score": "1:2"
+      },
+      {
+       "date": "03.09.2026",
+       "home": "Hibernian",
+       "away": "Heart Of Midlothian",
+       "score": "1:3"
+      },
+      {
+       "date": "26.04.2026",
+       "home": "Hibernian",
+       "away": "Heart Of Midlothian",
+       "score": "1:2"
+      },
+      {
+       "date": "10.02.2026",
+       "home": "Heart Of Midlothian",
+       "away": "Hibernian",
+       "score": "1:0"
+      },
+      {
+       "date": "27.12.2025",
+       "home": "Hibernian",
+       "away": "Heart Of Midlothian",
+       "score": "3:2"
+      }
+     ],
+     "prediction": {
+      "pHome": 0.6456,
+      "pDraw": 0.1751,
+      "pAway": 0.1789,
+      "pOver25": 0.7491,
+      "pBtts": 0.6794,
+      "xgHome": 2.59,
+      "xgAway": 1.33,
+      "tipScore": "2:1",
+      "confidence": "mittel"
+     },
+     "pBtts": 0.6794,
+     "odds": {
+      "h": 1.57,
+      "d": 4.0,
+      "a": 5.0,
+      "src": "William Hill"
+     },
+     "value": null,
+     "scorersHome": [
+      {
+       "name": "Cláudio Braga",
+       "goals": 11
+      }
+     ],
+     "scorersAway": [
+      {
+       "name": "Owen Elding",
+       "goals": 6
+      }
+     ],
+     "scorersPeriod": "Saison",
+     "analysis": "Heart of Midlothian geht als klarer Favorit (64 %) in das Heimspiel gegen Hibernian. In der Tabelle stehen sich Platz 3 und Platz 10 gegenüber. Die Form spricht für Heart of Midlothian: 4 Siege aus den letzten 5 Spielen, Hibernian holte nur 2. Das letzte Duell (2026) endete 1:2 (Heart Of Midlothian – Hibernian). Das Modell erwartet ein torreiches Spiel (xG 2,6:1,3; über 2,5 Tore: 75 %, beide Teams treffen zu 68 %). Gefährlichste Torschützen: bei Heart of Midlothian Cláudio Braga (11 Tore) und bei Hibernian Owen Elding (6 Tore).",
+     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: bestätigte Ausfälle, Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
     }
    ],
    "seasonHasStarted": true,
@@ -2237,7 +3130,7 @@
    "n": 1731,
    "correct": 179
   },
-  "open": 96,
+  "open": 97,
   "value": {
    "n": 303,
    "correct": 121,
