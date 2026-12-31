@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-30T23:51:15.778431+01:00",
+ "generatedAt": "2026-12-31T03:06:36.345436+01:00",
  "windowDays": 3,
  "days": [
-  "2026-12-30",
   "2026-12-31",
-  "2027-01-01"
+  "2027-01-01",
+  "2027-01-02"
  ],
  "football": [
   {
@@ -141,7 +141,7 @@
      ],
      "load14Home": 2,
      "load14Away": 2,
-     "posHome": 4,
+     "posHome": 5,
      "posAway": 14,
      "nTeams": 20,
      "h2h": [
@@ -171,9 +171,9 @@
      },
      "pBtts": 0.4426,
      "odds": {
-      "h": 1.83,
-      "d": 3.59,
-      "a": 4.4,
+      "h": 1.84,
+      "d": 3.61,
+      "a": 4.7,
       "src": "Pinnacle"
      },
      "value": null,
@@ -244,6 +244,974 @@
       }
      ],
      "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Verletztenliste, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
+    },
+    {
+     "kickoff": "2027-01-02T13:30:00+01:00",
+     "home": "Brighton & Hove Albion",
+     "away": "Manchester United",
+     "homeIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+     "awayIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
+     "matchday": null,
+     "roundName": null,
+     "formHome": [
+      "U",
+      "U",
+      "S",
+      "S",
+      "S"
+     ],
+     "formAway": [
+      "N",
+      "S",
+      "N",
+      "N",
+      "S"
+     ],
+     "formHomeH": [
+      "S",
+      "S",
+      "N",
+      "S",
+      "S"
+     ],
+     "formAwayA": [
+      "N",
+      "N",
+      "N",
+      "N",
+      "N"
+     ],
+     "load14Home": 2,
+     "load14Away": 2,
+     "posHome": 3,
+     "posAway": 15,
+     "nTeams": 20,
+     "h2h": [
+      {
+       "date": "24.05.2026",
+       "home": "Brighton",
+       "away": "Man United",
+       "score": "0:3"
+      },
+      {
+       "date": "25.10.2025",
+       "home": "Man United",
+       "away": "Brighton",
+       "score": "4:2"
+      }
+     ],
+     "prediction": {
+      "pHome": 0.6817,
+      "pDraw": 0.1813,
+      "pAway": 0.1368,
+      "pOver25": 0.6277,
+      "pBtts": 0.5455,
+      "xgHome": 2.31,
+      "xgAway": 0.93,
+      "tipScore": "2:0",
+      "confidence": "hoch"
+     },
+     "pBtts": 0.5455,
+     "odds": {
+      "h": 1.82,
+      "d": 4.27,
+      "a": 4.02,
+      "src": "Pinnacle"
+     },
+     "value": {
+      "outcome": "1",
+      "edge": 0.1495,
+      "modelP": 0.6817,
+      "odds": 1.82
+     },
+     "scorersHome": [
+      {
+       "name": "C. Kostoulas",
+       "goals": 6
+      },
+      {
+       "name": "P. Groß",
+       "goals": 6
+      }
+     ],
+     "scorersAway": [
+      {
+       "name": "Bruno Fernandes",
+       "goals": 7
+      }
+     ],
+     "scorersPeriod": "Saison",
+     "analysis": "Brighton & Hove Albion geht als klarer Favorit (68 %) in das Heimspiel gegen Manchester United. In der Tabelle stehen sich Platz 3 und Platz 17 gegenüber. Heim-/Auswärtsbilanz: Brighton & Hove Albion gewann 4 der letzten 5 Heimspiele, Manchester United 0 der letzten 5 Auswärtsspiele. Das letzte Duell (2026) endete 0:3 (Brighton – Man United). Das Modell erwartet ein torreiches Spiel (xG 2,3:0,9; über 2,5 Tore: 63 %, beide Teams treffen zu 55 %). Gefährlichste Torschützen: bei Manchester United Bruno Fernandes (7 Tore). Quoten-Hinweis: Das Modell hält Tipp 1 (Quote 1,82) für 15 Prozentpunkte wahrscheinlicher als der Markt. Personal: Brighton & Hove Albion fehlen 22 Spieler (u.a. C. Baleba); Manchester United fehlen 24 Spieler (u.a. T. Heaton).",
+     "injuriesHome": [
+      {
+       "name": "C. Baleba",
+       "reason": "Ankle Injury"
+      },
+      {
+       "name": "Y. Minteh",
+       "reason": "Injury"
+      },
+      {
+       "name": "M. O'Riley",
+       "reason": "Illness"
+      },
+      {
+       "name": "J. Hinshelwood",
+       "reason": "Injury"
+      },
+      {
+       "name": "M. Orozco",
+       "reason": "Injury"
+      },
+      {
+       "name": "G. Rutter",
+       "reason": "Injury"
+      }
+     ],
+     "injuriesAway": [
+      {
+       "name": "T. Heaton",
+       "reason": "Injury"
+      },
+      {
+       "name": "M. Mount",
+       "reason": "Foot Injury"
+      },
+      {
+       "name": "M. de Ligt",
+       "reason": "Back Injury"
+      },
+      {
+       "name": "C. Baleba",
+       "reason": "Ankle Injury"
+      },
+      {
+       "name": "A. Diallo",
+       "reason": "Injury"
+      },
+      {
+       "name": "L. Shaw",
+       "reason": "Injury"
+      }
+     ],
+     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Verletztenliste, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
+    },
+    {
+     "kickoff": "2027-01-02T16:00:00+01:00",
+     "home": "Arsenal",
+     "away": "Ipswich Town",
+     "homeIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+     "awayIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
+     "matchday": null,
+     "roundName": null,
+     "formHome": [
+      "U",
+      "U",
+      "S",
+      "S",
+      "U"
+     ],
+     "formAway": [
+      "N",
+      "N",
+      "N",
+      "N",
+      "U"
+     ],
+     "formHomeH": [
+      "S",
+      "S",
+      "U",
+      "S",
+      "S"
+     ],
+     "formAwayA": [
+      "U",
+      "N",
+      "N",
+      "N",
+      "N"
+     ],
+     "load14Home": 2,
+     "load14Away": 2,
+     "posHome": 1,
+     "posAway": 20,
+     "nTeams": 20,
+     "h2h": [],
+     "prediction": {
+      "pHome": 0.8539,
+      "pDraw": 0.1029,
+      "pAway": 0.0422,
+      "pOver25": 0.6723,
+      "pBtts": 0.3916,
+      "xgHome": 2.93,
+      "xgAway": 0.53,
+      "tipScore": "2:0",
+      "confidence": "hoch"
+     },
+     "pBtts": 0.3916,
+     "odds": {
+      "h": 1.19,
+      "d": 7.72,
+      "a": 13.67,
+      "src": "Pinnacle"
+     },
+     "value": null,
+     "scorersHome": [
+      {
+       "name": "Kai Havertz",
+       "goals": 7
+      }
+     ],
+     "scorersAway": [],
+     "scorersPeriod": "Saison",
+     "analysis": "Arsenal geht als klarer Favorit (86 %) in das Heimspiel gegen Ipswich Town. In der Tabelle stehen sich Platz 1 und Platz 20 gegenüber. Die Form spricht für Arsenal: 2 Siege aus den letzten 5 Spielen, Ipswich Town holte nur 0. Heim-/Auswärtsbilanz: Arsenal gewann 4 der letzten 5 Heimspiele, Ipswich Town 0 der letzten 5 Auswärtsspiele. Das Modell erwartet ein torreiches Spiel (xG 2,9:0,5; über 2,5 Tore: 67 %, beide Teams treffen zu 39 %). Gefährlichste Torschützen: bei Arsenal Kai Havertz (7 Tore). Personal: Arsenal fehlen 15 Spieler (u.a. Bruno Guimaraes); Ipswich Town fehlen 8 Spieler (u.a. A. Matusiwa).",
+     "injuriesHome": [
+      {
+       "name": "Bruno Guimaraes",
+       "reason": "Thigh Injury"
+      },
+      {
+       "name": "W. Saliba",
+       "reason": "Back Injury"
+      },
+      {
+       "name": "J. Timber",
+       "reason": "Ankle Injury"
+      },
+      {
+       "name": "Gabriel Jesus",
+       "reason": "Transfer negotiations"
+      },
+      {
+       "name": "G. Martinelli",
+       "reason": "Transfer negotiations"
+      },
+      {
+       "name": "C. Mosquera",
+       "reason": "Muscle Injury"
+      }
+     ],
+     "injuriesAway": [
+      {
+       "name": "A. Matusiwa",
+       "reason": "Injury"
+      },
+      {
+       "name": "J. Taylor",
+       "reason": "Knee Injury"
+      },
+      {
+       "name": "Florentino",
+       "reason": "Inactive"
+      },
+      {
+       "name": "J. Philogene",
+       "reason": "Ankle Injury"
+      },
+      {
+       "name": "I. Fatawu",
+       "reason": "Red Card"
+      },
+      {
+       "name": "S. Lukic",
+       "reason": "Groin Injury"
+      }
+     ],
+     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Verletztenliste, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
+    },
+    {
+     "kickoff": "2027-01-02T16:00:00+01:00",
+     "home": "Brentford",
+     "away": "Crystal Palace",
+     "homeIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
+     "awayIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
+     "matchday": null,
+     "roundName": null,
+     "formHome": [
+      "U",
+      "U",
+      "S",
+      "N",
+      "U"
+     ],
+     "formAway": [
+      "N",
+      "U",
+      "S",
+      "U",
+      "U"
+     ],
+     "formHomeH": [
+      "S",
+      "S",
+      "U",
+      "U",
+      "N"
+     ],
+     "formAwayA": [
+      "N",
+      "N",
+      "N",
+      "U",
+      "U"
+     ],
+     "load14Home": 2,
+     "load14Away": 2,
+     "posHome": 6,
+     "posAway": 19,
+     "nTeams": 20,
+     "h2h": [
+      {
+       "date": "17.05.2026",
+       "home": "Brentford",
+       "away": "Crystal Palace",
+       "score": "2:2"
+      },
+      {
+       "date": "01.11.2025",
+       "home": "Crystal Palace",
+       "away": "Brentford",
+       "score": "2:0"
+      }
+     ],
+     "prediction": {
+      "pHome": 0.6841,
+      "pDraw": 0.1799,
+      "pAway": 0.1358,
+      "pOver25": 0.6318,
+      "pBtts": 0.5477,
+      "xgHome": 2.32,
+      "xgAway": 0.93,
+      "tipScore": "2:0",
+      "confidence": "hoch"
+     },
+     "pBtts": 0.5477,
+     "odds": {
+      "h": 1.63,
+      "d": 4.45,
+      "a": 5.11,
+      "src": "Pinnacle"
+     },
+     "value": {
+      "outcome": "1",
+      "edge": 0.0907,
+      "modelP": 0.6841,
+      "odds": 1.63
+     },
+     "scorersHome": [
+      {
+       "name": "K. Lewis-Potter",
+       "goals": 5
+      }
+     ],
+     "scorersAway": [],
+     "scorersPeriod": "Saison",
+     "analysis": "Brentford geht als klarer Favorit (68 %) in das Heimspiel gegen Crystal Palace. In der Tabelle stehen sich Platz 7 und Platz 19 gegenüber. Heim-/Auswärtsbilanz: Brentford gewann 2 der letzten 5 Heimspiele, Crystal Palace 0 der letzten 5 Auswärtsspiele. Das letzte Duell (2026) endete 2:2 (Brentford – Crystal Palace). Das Modell erwartet ein torreiches Spiel (xG 2,3:0,9; über 2,5 Tore: 63 %, beide Teams treffen zu 55 %). Quoten-Hinweis: Das Modell hält Tipp 1 (Quote 1,63) für 9 Prozentpunkte wahrscheinlicher als der Markt. Personal: Brentford fehlen 18 Spieler (u.a. A. Milambo); Crystal Palace fehlen 15 Spieler (u.a. I. Sarr).",
+     "injuriesHome": [
+      {
+       "name": "A. Milambo",
+       "reason": "Knee Injury"
+      },
+      {
+       "name": "S. van den Berg",
+       "reason": "Injury"
+      },
+      {
+       "name": "M. Jensen",
+       "reason": "Muscle Injury"
+      },
+      {
+       "name": "N. Collins",
+       "reason": "Calf Injury"
+      },
+      {
+       "name": "M. Damsgaard",
+       "reason": "Ankle Injury"
+      },
+      {
+       "name": "J. Schuster",
+       "reason": "Ankle Injury"
+      }
+     ],
+     "injuriesAway": [
+      {
+       "name": "I. Sarr",
+       "reason": "Injury"
+      },
+      {
+       "name": "E. Nketiah",
+       "reason": "Injury"
+      },
+      {
+       "name": "A. Disasi",
+       "reason": "Red Card"
+      },
+      {
+       "name": "D. Henderson",
+       "reason": "Foot Injury"
+      },
+      {
+       "name": "B. Chilwell",
+       "reason": "Injury"
+      },
+      {
+       "name": "J. Larsen",
+       "reason": "Ankle Injury"
+      }
+     ],
+     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Verletztenliste, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
+    },
+    {
+     "kickoff": "2027-01-02T16:00:00+01:00",
+     "home": "Liverpool",
+     "away": "Coventry City",
+     "homeIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+     "awayIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
+     "matchday": null,
+     "roundName": null,
+     "formHome": [
+      "S",
+      "N",
+      "U",
+      "S",
+      "U"
+     ],
+     "formAway": [
+      "S",
+      "N",
+      "N",
+      "U",
+      "N"
+     ],
+     "formHomeH": [
+      "N",
+      "S",
+      "S",
+      "U",
+      "S"
+     ],
+     "formAwayA": [
+      "N",
+      "N",
+      "N",
+      "N",
+      "U"
+     ],
+     "load14Home": 2,
+     "load14Away": 2,
+     "posHome": 4,
+     "posAway": 17,
+     "nTeams": 20,
+     "h2h": [],
+     "prediction": {
+      "pHome": 0.7659,
+      "pDraw": 0.1423,
+      "pAway": 0.0913,
+      "pOver25": 0.6902,
+      "pBtts": 0.5335,
+      "xgHome": 2.72,
+      "xgAway": 0.85,
+      "tipScore": "2:0",
+      "confidence": "hoch"
+     },
+     "pBtts": 0.5335,
+     "odds": {
+      "h": 1.25,
+      "d": 6.87,
+      "a": 10.18,
+      "src": "Pinnacle"
+     },
+     "value": null,
+     "scorersHome": [
+      {
+       "name": "Alexander Isak",
+       "goals": 7
+      }
+     ],
+     "scorersAway": [],
+     "scorersPeriod": "Saison",
+     "analysis": "Liverpool geht als klarer Favorit (77 %) in das Heimspiel gegen Coventry City. In der Tabelle stehen sich Platz 4 und Platz 16 gegenüber. Heim-/Auswärtsbilanz: Liverpool gewann 3 der letzten 5 Heimspiele, Coventry City 0 der letzten 5 Auswärtsspiele. Das Modell erwartet ein torreiches Spiel (xG 2,7:0,8; über 2,5 Tore: 69 %, beide Teams treffen zu 53 %). Gefährlichste Torschützen: bei Liverpool Alexander Isak (7 Tore). Personal: Liverpool fehlen 20 Spieler (u.a. J. Gomez); Coventry City fehlen 13 Spieler (u.a. K. Kesler-Hayden).",
+     "injuriesHome": [
+      {
+       "name": "J. Gomez",
+       "reason": "Injury"
+      },
+      {
+       "name": "S. Bajcetic",
+       "reason": "Hamstring Injury"
+      },
+      {
+       "name": "F. Chiesa",
+       "reason": "Back Injury"
+      },
+      {
+       "name": "H. Elliott",
+       "reason": "Coach's decision"
+      },
+      {
+       "name": "C. Gakpo",
+       "reason": "Ankle Injury"
+      },
+      {
+       "name": "A. Isak",
+       "reason": "Thigh Injury"
+      }
+     ],
+     "injuriesAway": [
+      {
+       "name": "K. Kesler-Hayden",
+       "reason": "Muscle Injury"
+      },
+      {
+       "name": "Y. Gboho",
+       "reason": "Transfer negotiations"
+      },
+      {
+       "name": "S. Mfuni",
+       "reason": "Loan agreement"
+      },
+      {
+       "name": "T. Awoniyi",
+       "reason": "Red Card"
+      },
+      {
+       "name": "A. Amenda",
+       "reason": "Calf Injury"
+      },
+      {
+       "name": "F. Onyeka",
+       "reason": "Groin Injury"
+      }
+     ],
+     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Verletztenliste, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren.",
+     "news": [
+      {
+       "title": "Platzverweis als Wendepunkt: Drei Wirtz-Scorerpunkte bei Liverpools Comeback-Sieg",
+       "link": "https://www.kicker.de/villa-gegen-liverpool-2026-premier-league-5213440/spielbericht#omrss"
+      }
+     ]
+    },
+    {
+     "kickoff": "2027-01-02T16:00:00+01:00",
+     "home": "Nottingham Forest",
+     "away": "Fulham",
+     "homeIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
+     "awayIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
+     "matchday": null,
+     "roundName": null,
+     "formHome": [
+      "U",
+      "U",
+      "U",
+      "S",
+      "N"
+     ],
+     "formAway": [
+      "U",
+      "U",
+      "N",
+      "N",
+      "N"
+     ],
+     "formHomeH": [
+      "N",
+      "S",
+      "S",
+      "U",
+      "S"
+     ],
+     "formAwayA": [
+      "U",
+      "U",
+      "U",
+      "U",
+      "N"
+     ],
+     "load14Home": 2,
+     "load14Away": 2,
+     "posHome": 13,
+     "posAway": 18,
+     "nTeams": 20,
+     "h2h": [
+      {
+       "date": "15.03.2026",
+       "home": "Nott'm Forest",
+       "away": "Fulham",
+       "score": "0:0"
+      },
+      {
+       "date": "22.12.2025",
+       "home": "Fulham",
+       "away": "Nott'm Forest",
+       "score": "1:0"
+      }
+     ],
+     "prediction": {
+      "pHome": 0.4887,
+      "pDraw": 0.273,
+      "pAway": 0.2383,
+      "pOver25": 0.3995,
+      "pBtts": 0.4423,
+      "xgHome": 1.4,
+      "xgAway": 0.89,
+      "tipScore": "1:0",
+      "confidence": "hoch"
+     },
+     "pBtts": 0.4423,
+     "odds": {
+      "h": 1.91,
+      "d": 3.59,
+      "a": 4.36,
+      "src": "Pinnacle"
+     },
+     "value": null,
+     "scorersHome": [
+      {
+       "name": "L. Delap",
+       "goals": 5
+      }
+     ],
+     "scorersAway": [],
+     "scorersPeriod": "Saison",
+     "analysis": "Nottingham Forest ist gegen Fulham leicht favorisiert (49 % zu 24 %). In der Tabelle stehen sich Platz 13 und Platz 18 gegenüber. Heim-/Auswärtsbilanz: Nottingham Forest gewann 3 der letzten 5 Heimspiele, Fulham 0 der letzten 5 Auswärtsspiele. Das letzte Duell (2026) endete 0:0 (Nott'm Forest – Fulham). Das Modell erwartet eher wenige Tore (xG 1,4:0,9; über 2,5 Tore: 40 %, beide Teams treffen zu 44 %). Personal: Nottingham Forest fehlen 19 Spieler (u.a. R. Yates); Fulham fehlen 13 Spieler (u.a. J. Andersen).",
+     "injuriesHome": [
+      {
+       "name": "R. Yates",
+       "reason": "Injury"
+      },
+      {
+       "name": "I. Sangare",
+       "reason": "Calf Injury"
+      },
+      {
+       "name": "N. Milenkovic",
+       "reason": "Knee Injury"
+      },
+      {
+       "name": "Igor Jesus",
+       "reason": "Calf Injury"
+      },
+      {
+       "name": "M. Gibbs-White",
+       "reason": "Injury"
+      },
+      {
+       "name": "N. Domínguez",
+       "reason": "Muscle Bruise"
+      }
+     ],
+     "injuriesAway": [
+      {
+       "name": "J. Andersen",
+       "reason": "Red Card"
+      },
+      {
+       "name": "T. Cairney",
+       "reason": "Knee Injury"
+      },
+      {
+       "name": "L. De Fougerolles",
+       "reason": "Injury"
+      },
+      {
+       "name": "K. Tete",
+       "reason": "Concussion"
+      },
+      {
+       "name": "A. Robinson",
+       "reason": "Ankle Injury"
+      },
+      {
+       "name": "H. Larsson",
+       "reason": "Groin Injury"
+      }
+     ],
+     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Verletztenliste, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
+    },
+    {
+     "kickoff": "2027-01-02T16:00:00+01:00",
+     "home": "Sunderland",
+     "away": "Hull City",
+     "homeIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
+     "awayIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
+     "matchday": null,
+     "roundName": null,
+     "formHome": [
+      "N",
+      "S",
+      "U",
+      "U",
+      "S"
+     ],
+     "formAway": [
+      "U",
+      "S",
+      "S",
+      "N",
+      "U"
+     ],
+     "formHomeH": [
+      "U",
+      "S",
+      "N",
+      "U",
+      "U"
+     ],
+     "formAwayA": [
+      "N",
+      "N",
+      "S",
+      "S",
+      "N"
+     ],
+     "load14Home": 2,
+     "load14Away": 2,
+     "posHome": 16,
+     "posAway": 11,
+     "nTeams": 20,
+     "h2h": [],
+     "prediction": {
+      "pHome": 0.2534,
+      "pDraw": 0.2949,
+      "pAway": 0.4517,
+      "pOver25": 0.3409,
+      "pBtts": 0.4013,
+      "xgHome": 0.84,
+      "xgAway": 1.23,
+      "tipScore": "0:1",
+      "confidence": "hoch"
+     },
+     "pBtts": 0.4013,
+     "odds": {
+      "h": 1.92,
+      "d": 3.2,
+      "a": 3.7,
+      "src": "Unibet (FR)"
+     },
+     "value": {
+      "outcome": "2",
+      "edge": 0.2068,
+      "modelP": 0.4517,
+      "odds": 3.7
+     },
+     "scorersHome": [],
+     "scorersAway": [
+      {
+       "name": "O. McBurnie",
+       "goals": 7
+      }
+     ],
+     "scorersPeriod": "Saison",
+     "analysis": "Hull City ist bei Sunderland leicht favorisiert (46 % zu 25 %). In der Tabelle stehen sich Platz 15 und Platz 9 gegenüber. Heim-/Auswärtsbilanz: Sunderland gewann 1 der letzten 5 Heimspiele, Hull City 2 der letzten 5 Auswärtsspiele. Das Modell erwartet eher wenige Tore (xG 0,8:1,2; über 2,5 Tore: 34 %, beide Teams treffen zu 40 %). Quoten-Hinweis: Das Modell hält Tipp 2 (Quote 3,70) für 21 Prozentpunkte wahrscheinlicher als der Markt. Personal: Sunderland fehlen 19 Spieler (u.a. S. Adingra); Hull City fehlen 23 Spieler (u.a. J. Butland).",
+     "injuriesHome": [
+      {
+       "name": "S. Adingra",
+       "reason": "Foot Injury"
+      },
+      {
+       "name": "D. Methalie",
+       "reason": "Yellow Cards"
+      },
+      {
+       "name": "H. Diarra",
+       "reason": "Hamstring Injury"
+      },
+      {
+       "name": "R. Mandava",
+       "reason": "Red Card"
+      },
+      {
+       "name": "B. Brobbey",
+       "reason": "Muscle Injury"
+      },
+      {
+       "name": "W. Isidor",
+       "reason": "Injury"
+      }
+     ],
+     "injuriesAway": [
+      {
+       "name": "J. Butland",
+       "reason": "Arm Injury"
+      },
+      {
+       "name": "J. Gelhardt",
+       "reason": "Ankle Injury"
+      },
+      {
+       "name": "D. Gyabi",
+       "reason": "Groin Injury"
+      },
+      {
+       "name": "M. Jacob",
+       "reason": "Hip Injury"
+      },
+      {
+       "name": "H. Morita",
+       "reason": "Calf Injury"
+      },
+      {
+       "name": "O. Zambrano",
+       "reason": "Hamstring Injury"
+      }
+     ],
+     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Verletztenliste, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
+    },
+    {
+     "kickoff": "2027-01-02T18:30:00+01:00",
+     "home": "AFC Bournemouth",
+     "away": "Aston Villa",
+     "homeIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
+     "awayIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+     "matchday": null,
+     "roundName": null,
+     "formHome": [
+      "U",
+      "N",
+      "N",
+      "U",
+      "N"
+     ],
+     "formAway": [
+      "S",
+      "U",
+      "S",
+      "S",
+      "S"
+     ],
+     "formHomeH": [
+      "S",
+      "S",
+      "U",
+      "N",
+      "U"
+     ],
+     "formAwayA": [
+      "S",
+      "U",
+      "U",
+      "S",
+      "S"
+     ],
+     "load14Home": 2,
+     "load14Away": 2,
+     "posHome": 10,
+     "posAway": 8,
+     "nTeams": 20,
+     "h2h": [
+      {
+       "date": "07.02.2026",
+       "home": "Bournemouth",
+       "away": "Aston Villa",
+       "score": "1:1"
+      },
+      {
+       "date": "09.11.2025",
+       "home": "Aston Villa",
+       "away": "Bournemouth",
+       "score": "4:0"
+      }
+     ],
+     "prediction": {
+      "pHome": 0.3739,
+      "pDraw": 0.244,
+      "pAway": 0.3821,
+      "pOver25": 0.5717,
+      "pBtts": 0.5996,
+      "xgHome": 1.48,
+      "xgAway": 1.5,
+      "tipScore": "1:1",
+      "confidence": "hoch"
+     },
+     "pBtts": 0.5996,
+     "odds": {
+      "h": 2.35,
+      "d": 3.77,
+      "a": 2.95,
+      "src": "Pinnacle"
+     },
+     "value": {
+      "outcome": "2",
+      "edge": 0.0529,
+      "modelP": 0.3821,
+      "odds": 2.95
+     },
+     "scorersHome": [
+      {
+       "name": "Evanilson",
+       "goals": 6
+      },
+      {
+       "name": "M. Tavernier",
+       "goals": 6
+      }
+     ],
+     "scorersAway": [
+      {
+       "name": "Nicolas Jackson",
+       "goals": 10
+      },
+      {
+       "name": "Alysson",
+       "goals": 8
+      }
+     ],
+     "scorersPeriod": "Saison",
+     "analysis": "Zwischen AFC Bournemouth und Aston Villa deutet das Modell auf ein Duell auf Augenhöhe hin (Sieg AFC Bournemouth 37 %, Unentschieden 24 %, Sieg Aston Villa 39 %). In der Tabelle stehen sich Platz 12 und Platz 5 gegenüber. Die Form spricht für Aston Villa: 4 Siege aus den letzten 5 Spielen, AFC Bournemouth holte nur 0. Heim-/Auswärtsbilanz: AFC Bournemouth gewann 2 der letzten 5 Heimspiele, Aston Villa 3 der letzten 5 Auswärtsspiele. Das letzte Duell (2026) endete 1:1 (Bournemouth – Aston Villa). Das Modell erwartet ein torreiches Spiel (xG 1,5:1,5; über 2,5 Tore: 57 %, beide Teams treffen zu 60 %). Gefährlichste Torschützen: bei Aston Villa Nicolas Jackson (10 Tore). Quoten-Hinweis: Das Modell hält Tipp 2 (Quote 2,95) für 5 Prozentpunkte wahrscheinlicher als der Markt. Personal: AFC Bournemouth fehlen 15 Spieler (u.a. A. Adli); Aston Villa fehlen 22 Spieler (u.a. T. Abraham).",
+     "injuriesHome": [
+      {
+       "name": "A. Adli",
+       "reason": "Injury"
+      },
+      {
+       "name": "R. Christie",
+       "reason": "Red Card"
+      },
+      {
+       "name": "E. J. Kroupi",
+       "reason": "Foot Injury"
+      },
+      {
+       "name": "V. Milosavljevic",
+       "reason": "Injury"
+      },
+      {
+       "name": "J. Soler",
+       "reason": "Lacking Match Fitness"
+      },
+      {
+       "name": "J. Kluivert",
+       "reason": "Muscle Injury"
+      }
+     ],
+     "injuriesAway": [
+      {
+       "name": "T. Abraham",
+       "reason": "Injury"
+      },
+      {
+       "name": "L. Bailey",
+       "reason": "Muscle Injury"
+      },
+      {
+       "name": "B. Madjo",
+       "reason": "Ankle Injury"
+      },
+      {
+       "name": "J. Manzambi",
+       "reason": "Knee Injury"
+      },
+      {
+       "name": "E. Martinez",
+       "reason": "Finger Injury"
+      },
+      {
+       "name": "O. Watkins",
+       "reason": "Inactive"
+      }
+     ],
+     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Verletztenliste, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
     }
    ],
    "seasonHasStarted": true,
@@ -254,7 +1222,679 @@
    "name": "Serie A",
    "flag": "🇮🇹",
    "espn": "ita.1",
-   "matches": [],
+   "matches": [
+    {
+     "kickoff": "2027-01-02T12:30:00+01:00",
+     "home": "Cagliari",
+     "away": "Genoa",
+     "homeIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
+     "awayIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png",
+     "matchday": null,
+     "roundName": null,
+     "formHome": [
+      "N",
+      "N",
+      "N",
+      "U",
+      "N"
+     ],
+     "formAway": [
+      "S",
+      "N",
+      "U",
+      "N",
+      "N"
+     ],
+     "formHomeH": [
+      "U",
+      "N",
+      "S",
+      "N",
+      "U"
+     ],
+     "formAwayA": [
+      "N",
+      "S",
+      "S",
+      "N",
+      "N"
+     ],
+     "load14Home": 1,
+     "load14Away": 1,
+     "posHome": 13,
+     "posAway": 14,
+     "nTeams": 20,
+     "h2h": [
+      {
+       "date": "12.01.2026",
+       "home": "Genoa",
+       "away": "Cagliari",
+       "score": "3:0"
+      },
+      {
+       "date": "22.11.2025",
+       "home": "Cagliari",
+       "away": "Genoa",
+       "score": "3:3"
+      }
+     ],
+     "prediction": {
+      "pHome": 0.3516,
+      "pDraw": 0.3128,
+      "pAway": 0.3356,
+      "pOver25": 0.311,
+      "pBtts": 0.3889,
+      "xgHome": 0.99,
+      "xgAway": 0.96,
+      "tipScore": "0:0",
+      "confidence": "hoch"
+     },
+     "pBtts": 0.3889,
+     "odds": {
+      "h": 2.77,
+      "d": 3.02,
+      "a": 2.96,
+      "src": "Pinnacle"
+     },
+     "value": null,
+     "scorersHome": [],
+     "scorersAway": [
+      {
+       "name": "M. Osmajić",
+       "goals": 6
+      }
+     ],
+     "scorersPeriod": "Saison",
+     "analysis": "Zwischen Cagliari und Genoa deutet das Modell auf ein Duell auf Augenhöhe hin (Sieg Cagliari 35 %, Unentschieden 31 %, Sieg Genoa 34 %). In der Tabelle stehen sich Platz 13 und Platz 14 gegenüber. Heim-/Auswärtsbilanz: Cagliari gewann 1 der letzten 5 Heimspiele, Genoa 2 der letzten 5 Auswärtsspiele. Das letzte Duell (2026) endete 3:0 (Genoa – Cagliari). Das Modell erwartet eher wenige Tore (xG 1,0:1,0; über 2,5 Tore: 31 %, beide Teams treffen zu 39 %). Personal: Cagliari fehlen 17 Spieler (u.a. A. Albarracin); Genoa fehlen 14 Spieler (u.a. E. Havel).",
+     "injuriesHome": [
+      {
+       "name": "A. Albarracin",
+       "reason": "Inactive"
+      },
+      {
+       "name": "S. Esposito",
+       "reason": "Injury"
+      },
+      {
+       "name": "Kevin",
+       "reason": "Personal Reasons"
+      },
+      {
+       "name": "Y. Mina",
+       "reason": "Calf Injury"
+      },
+      {
+       "name": "Y. Sugawara",
+       "reason": "Inactive"
+      },
+      {
+       "name": "M&apos;Bala Nzola",
+       "reason": "Fitness"
+      }
+     ],
+     "injuriesAway": [
+      {
+       "name": "E. Havel",
+       "reason": "Thigh Injury"
+      },
+      {
+       "name": "H. J. Traore",
+       "reason": "Muscle Injury"
+      },
+      {
+       "name": "C. Drameh",
+       "reason": "Inactive"
+      },
+      {
+       "name": "L. Venturino",
+       "reason": "Jumpers Knee"
+      },
+      {
+       "name": "J. Vasquez",
+       "reason": "Red Card"
+      },
+      {
+       "name": "Amorim",
+       "reason": "Ankle Injury"
+      }
+     ],
+     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Verletztenliste, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
+    },
+    {
+     "kickoff": "2027-01-02T15:00:00+01:00",
+     "home": "Fiorentina",
+     "away": "Lazio",
+     "homeIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
+     "awayIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png",
+     "matchday": null,
+     "roundName": null,
+     "formHome": [
+      "N",
+      "N",
+      "S",
+      "N",
+      "N"
+     ],
+     "formAway": [
+      "S",
+      "S",
+      "U",
+      "S",
+      "S"
+     ],
+     "formHomeH": [
+      "N",
+      "U",
+      "U",
+      "S",
+      "N"
+     ],
+     "formAwayA": [
+      "S",
+      "S",
+      "U",
+      "S",
+      "S"
+     ],
+     "load14Home": 1,
+     "load14Away": 1,
+     "posHome": 17,
+     "posAway": 1,
+     "nTeams": 20,
+     "h2h": [
+      {
+       "date": "13.04.2026",
+       "home": "Fiorentina",
+       "away": "Lazio",
+       "score": "1:0"
+      },
+      {
+       "date": "07.01.2026",
+       "home": "Lazio",
+       "away": "Fiorentina",
+       "score": "2:2"
+      }
+     ],
+     "prediction": {
+      "pHome": 0.1694,
+      "pDraw": 0.2076,
+      "pAway": 0.623,
+      "pOver25": 0.5728,
+      "pBtts": 0.5337,
+      "xgHome": 0.95,
+      "xgAway": 2.03,
+      "tipScore": "0:2",
+      "confidence": "hoch"
+     },
+     "pBtts": 0.5337,
+     "odds": {
+      "h": 3.48,
+      "d": 3.97,
+      "a": 2.03,
+      "src": "Pinnacle"
+     },
+     "value": {
+      "outcome": "2",
+      "edge": 0.1456,
+      "modelP": 0.623,
+      "odds": 2.03
+     },
+     "scorersHome": [
+      {
+       "name": "Mateo Pellegrino",
+       "goals": 7
+      }
+     ],
+     "scorersAway": [
+      {
+       "name": "Tijjani Noslin",
+       "goals": 7
+      }
+     ],
+     "scorersPeriod": "Saison",
+     "analysis": "Lazio reist als klarer Favorit (62 %) zu Fiorentina. In der Tabelle stehen sich Platz 17 und Platz 1 gegenüber. Die Form spricht für Lazio: 4 Siege aus den letzten 5 Spielen, Fiorentina holte nur 1. Heim-/Auswärtsbilanz: Fiorentina gewann 1 der letzten 5 Heimspiele, Lazio 4 der letzten 5 Auswärtsspiele. Das letzte Duell (2026) endete 1:0 (Fiorentina – Lazio). Das Modell erwartet ein torreiches Spiel (xG 0,9:2,0; über 2,5 Tore: 57 %, beide Teams treffen zu 53 %). Gefährlichste Torschützen: bei Fiorentina Mateo Pellegrino (7 Tore) und bei Lazio Tijjani Noslin (7 Tore). Quoten-Hinweis: Das Modell hält Tipp 2 (Quote 2,03) für 15 Prozentpunkte wahrscheinlicher als der Markt. Personal: Fiorentina fehlen 11 Spieler (u.a. M. Kean); Lazio fehlen 18 Spieler (u.a. D. Cataldi).",
+     "injuriesHome": [
+      {
+       "name": "M. Kean",
+       "reason": "Transfer negotiations"
+      },
+      {
+       "name": "R. Sottil",
+       "reason": "Back Injury"
+      },
+      {
+       "name": "F. Parisi",
+       "reason": "Jumpers Knee"
+      },
+      {
+       "name": "A. Atta",
+       "reason": "Abdominal strain"
+      },
+      {
+       "name": "L. Ranieri",
+       "reason": "Leg Injury"
+      },
+      {
+       "name": "M. Pongracic",
+       "reason": "Muscle Injury"
+      }
+     ],
+     "injuriesAway": [
+      {
+       "name": "D. Cataldi",
+       "reason": "Groin Injury"
+      },
+      {
+       "name": "S. Gigot",
+       "reason": "Inactive"
+      },
+      {
+       "name": "N. Rovella",
+       "reason": "Wound"
+      },
+      {
+       "name": "L. Pellegrini",
+       "reason": "Wound"
+      },
+      {
+       "name": "A. Marušić",
+       "reason": "Muscle Bruise"
+      },
+      {
+       "name": "Patric",
+       "reason": "Sprained Ankle"
+      }
+     ],
+     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Verletztenliste, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
+    },
+    {
+     "kickoff": "2027-01-02T15:00:00+01:00",
+     "home": "Torino",
+     "away": "Venezia",
+     "homeIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/239.png",
+     "awayIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/17530.png",
+     "matchday": null,
+     "roundName": null,
+     "formHome": [
+      "N",
+      "N",
+      "U",
+      "U",
+      "S"
+     ],
+     "formAway": [
+      "N",
+      "U",
+      "S",
+      "U",
+      "N"
+     ],
+     "formHomeH": [
+      "S",
+      "N",
+      "U",
+      "N",
+      "S"
+     ],
+     "formAwayA": [
+      "N",
+      "N",
+      "N",
+      "N",
+      "U"
+     ],
+     "load14Home": 1,
+     "load14Away": 1,
+     "posHome": 11,
+     "posAway": 19,
+     "nTeams": 20,
+     "h2h": [],
+     "prediction": {
+      "pHome": 0.598,
+      "pDraw": 0.2389,
+      "pAway": 0.1631,
+      "pOver25": 0.4373,
+      "pBtts": 0.4277,
+      "xgHome": 1.68,
+      "xgAway": 0.75,
+      "tipScore": "1:0",
+      "confidence": "hoch"
+     },
+     "pBtts": 0.4277,
+     "odds": {
+      "h": 2.31,
+      "d": 3.28,
+      "a": 3.41,
+      "src": "Pinnacle"
+     },
+     "value": {
+      "outcome": "1",
+      "edge": 0.1781,
+      "modelP": 0.598,
+      "odds": 2.31
+     },
+     "scorersHome": [
+      {
+       "name": "C. Adams",
+       "goals": 6
+      }
+     ],
+     "scorersAway": [],
+     "scorersPeriod": "Saison",
+     "analysis": "Torino geht als klarer Favorit (60 %) in das Heimspiel gegen Venezia. In der Tabelle stehen sich Platz 11 und Platz 19 gegenüber. Heim-/Auswärtsbilanz: Torino gewann 2 der letzten 5 Heimspiele, Venezia 0 der letzten 5 Auswärtsspiele. Das Modell erwartet eher wenige Tore (xG 1,7:0,8; über 2,5 Tore: 44 %, beide Teams treffen zu 43 %). Quoten-Hinweis: Das Modell hält Tipp 1 (Quote 2,31) für 18 Prozentpunkte wahrscheinlicher als der Markt. Personal: Torino fehlen 16 Spieler (u.a. F. Anjorin); Venezia fehlen 19 Spieler (u.a. A. Duncan).",
+     "injuriesHome": [
+      {
+       "name": "F. Anjorin",
+       "reason": "Hip Injury"
+      },
+      {
+       "name": "E. Comert",
+       "reason": "Red Card"
+      },
+      {
+       "name": "C. Biraghi",
+       "reason": "Illness"
+      },
+      {
+       "name": "F. Israel",
+       "reason": "Shoulder Injury"
+      },
+      {
+       "name": "C. Casadei",
+       "reason": "Rest"
+      },
+      {
+       "name": "P. Pellegri",
+       "reason": "Jumpers Knee"
+      }
+     ],
+     "injuriesAway": [
+      {
+       "name": "A. Duncan",
+       "reason": "Injury"
+      },
+      {
+       "name": "M. Moreno",
+       "reason": "Health problems"
+      },
+      {
+       "name": "M. Dagasso",
+       "reason": "Inactive"
+      },
+      {
+       "name": "R. Haps",
+       "reason": "Inactive"
+      },
+      {
+       "name": "B. Franjić",
+       "reason": "Wound"
+      },
+      {
+       "name": "A. Adorante",
+       "reason": "Inguinal Hernia"
+      }
+     ],
+     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Verletztenliste, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
+    },
+    {
+     "kickoff": "2027-01-02T18:00:00+01:00",
+     "home": "AS Roma",
+     "away": "Frosinone",
+     "homeIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
+     "awayIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/4057.png",
+     "matchday": null,
+     "roundName": null,
+     "formHome": [
+      "S",
+      "S",
+      "N",
+      "N",
+      "N"
+     ],
+     "formAway": [
+      "N",
+      "S",
+      "U",
+      "S",
+      "N"
+     ],
+     "formHomeH": [
+      "S",
+      "S",
+      "S",
+      "S",
+      "N"
+     ],
+     "formAwayA": [
+      "N",
+      "U",
+      "N",
+      "N",
+      "S"
+     ],
+     "load14Home": 1,
+     "load14Away": 1,
+     "posHome": 4,
+     "posAway": 7,
+     "nTeams": 20,
+     "h2h": [],
+     "prediction": {
+      "pHome": 0.7147,
+      "pDraw": 0.138,
+      "pAway": 0.1449,
+      "pOver25": 0.8648,
+      "pBtts": 0.761,
+      "xgHome": 3.34,
+      "xgAway": 1.56,
+      "tipScore": "3:1",
+      "confidence": "hoch"
+     },
+     "pBtts": 0.761,
+     "odds": {
+      "h": 1.46,
+      "d": 5.64,
+      "a": 5.77,
+      "src": "Pinnacle"
+     },
+     "value": null,
+     "scorersHome": [
+      {
+       "name": "Donyell Malen",
+       "goals": 14
+      }
+     ],
+     "scorersAway": [
+      {
+       "name": "Antonio Raimondo",
+       "goals": 9
+      }
+     ],
+     "scorersPeriod": "Saison",
+     "analysis": "AS Roma geht als klarer Favorit (72 %) in das Heimspiel gegen Frosinone. In der Tabelle stehen sich Platz 4 und Platz 7 gegenüber. Heim-/Auswärtsbilanz: AS Roma gewann 4 der letzten 5 Heimspiele, Frosinone 1 der letzten 5 Auswärtsspiele. Das Modell erwartet ein torreiches Spiel (xG 3,3:1,6; über 2,5 Tore: 86 %, beide Teams treffen zu 76 %). Gefährlichste Torschützen: bei AS Roma Donyell Malen (14 Tore) und bei Frosinone Antonio Raimondo (9 Tore). Personal: AS Roma fehlen 14 Spieler (u.a. L. Pellegrini); Frosinone fehlen 8 Spieler (u.a. F. Ghedjemis).",
+     "injuriesHome": [
+      {
+       "name": "L. Pellegrini",
+       "reason": "Thigh Injury"
+      },
+      {
+       "name": "D. Rensch",
+       "reason": "Muscle Injury"
+      },
+      {
+       "name": "M. Bah",
+       "reason": "Jumpers Knee"
+      },
+      {
+       "name": "E. Ndicka",
+       "reason": "Illness"
+      },
+      {
+       "name": "B. Cristante",
+       "reason": "Knee Injury"
+      },
+      {
+       "name": "K. Koulierakis",
+       "reason": "Knock"
+      }
+     ],
+     "injuriesAway": [
+      {
+       "name": "F. Ghedjemis",
+       "reason": "Calf Injury"
+      },
+      {
+       "name": "F. Grillitsch",
+       "reason": "Thigh Injury"
+      },
+      {
+       "name": "D. Birligea",
+       "reason": "Muscle Injury"
+      },
+      {
+       "name": "G. Bracaglia",
+       "reason": "Yellow Cards"
+      },
+      {
+       "name": "A. Raimondo",
+       "reason": "Ankle Injury"
+      },
+      {
+       "name": "G. Kvernadze",
+       "reason": "Calf Injury"
+      }
+     ],
+     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Verletztenliste, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
+    },
+    {
+     "kickoff": "2027-01-02T20:45:00+01:00",
+     "home": "Monza",
+     "away": "AC Milan",
+     "homeIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
+     "awayIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
+     "matchday": null,
+     "roundName": null,
+     "formHome": [
+      "S",
+      "N",
+      "S",
+      "S",
+      "S"
+     ],
+     "formAway": [
+      "S",
+      "S",
+      "S",
+      "U",
+      "U"
+     ],
+     "formHomeH": [
+      "S",
+      "N",
+      "N",
+      "S",
+      "S"
+     ],
+     "formAwayA": [
+      "U",
+      "S",
+      "S",
+      "S",
+      "U"
+     ],
+     "load14Home": 1,
+     "load14Away": 1,
+     "posHome": 12,
+     "posAway": 3,
+     "nTeams": 20,
+     "h2h": [],
+     "prediction": {
+      "pHome": 0.2175,
+      "pDraw": 0.2075,
+      "pAway": 0.575,
+      "pOver25": 0.6485,
+      "pBtts": 0.6221,
+      "xgHome": 1.23,
+      "xgAway": 2.11,
+      "tipScore": "1:2",
+      "confidence": "hoch"
+     },
+     "pBtts": 0.6221,
+     "odds": {
+      "h": 4.69,
+      "d": 3.82,
+      "a": 1.79,
+      "src": "Pinnacle"
+     },
+     "value": null,
+     "scorersHome": [
+      {
+       "name": "Gustavo Varela",
+       "goals": 13
+      }
+     ],
+     "scorersAway": [
+      {
+       "name": "Christian Pulisic",
+       "goals": 7
+      }
+     ],
+     "scorersPeriod": "Saison",
+     "analysis": "AC Milan reist als klarer Favorit (57 %) zu Monza. In der Tabelle stehen sich Platz 12 und Platz 3 gegenüber. Heim-/Auswärtsbilanz: Monza gewann 3 der letzten 5 Heimspiele, AC Milan 3 der letzten 5 Auswärtsspiele. Das Modell erwartet ein torreiches Spiel (xG 1,2:2,1; über 2,5 Tore: 65 %, beide Teams treffen zu 62 %). Gefährlichste Torschützen: bei Monza Gustavo Varela (13 Tore) und bei AC Milan Christian Pulisic (7 Tore). Personal: Monza fehlen 17 Spieler (u.a. E. Akinsanmiro); AC Milan fehlen 17 Spieler (u.a. Y. Fofana).",
+     "injuriesHome": [
+      {
+       "name": "E. Akinsanmiro",
+       "reason": "Muscle Injury"
+      },
+      {
+       "name": "L. Colombo",
+       "reason": "Injury"
+      },
+      {
+       "name": "D. Mota",
+       "reason": "Suspended"
+      },
+      {
+       "name": "D. Thiam",
+       "reason": "Yellow Cards"
+      },
+      {
+       "name": "I. Toure",
+       "reason": "Knee Injury"
+      },
+      {
+       "name": "G. Varela",
+       "reason": "Thigh Injury"
+      }
+     ],
+     "injuriesAway": [
+      {
+       "name": "Y. Fofana",
+       "reason": "Transfer negotiations"
+      },
+      {
+       "name": "S. Gimenez",
+       "reason": "Ankle Injury"
+      },
+      {
+       "name": "R. Leao",
+       "reason": "Muscle Injury"
+      },
+      {
+       "name": "C. Nkunku",
+       "reason": "Inactive"
+      },
+      {
+       "name": "F. Tomori",
+       "reason": "Transfer negotiations"
+      },
+      {
+       "name": "M. Gabbia",
+       "reason": "Ankle Injury"
+      }
+     ],
+     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Verletztenliste, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
+    }
+   ],
    "seasonHasStarted": true,
    "isCup": false
   },
@@ -263,7 +1903,574 @@
    "name": "La Liga",
    "flag": "🇪🇸",
    "espn": "esp.1",
-   "matches": [],
+   "matches": [
+    {
+     "kickoff": "2027-01-02T14:00:00+01:00",
+     "home": "Rayo Vallecano",
+     "away": "Atlético Madrid",
+     "homeIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
+     "awayIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
+     "matchday": null,
+     "roundName": null,
+     "formHome": [
+      "N",
+      "S",
+      "S",
+      "N",
+      "S"
+     ],
+     "formAway": [
+      "S",
+      "N",
+      "N",
+      "U",
+      "S"
+     ],
+     "formHomeH": [
+      "N",
+      "S",
+      "N",
+      "S",
+      "S"
+     ],
+     "formAwayA": [
+      "S",
+      "S",
+      "S",
+      "N",
+      "S"
+     ],
+     "load14Home": 1,
+     "load14Away": 1,
+     "posHome": 11,
+     "posAway": 3,
+     "nTeams": 20,
+     "h2h": [
+      {
+       "date": "15.02.2026",
+       "home": "Vallecano",
+       "away": "Ath Madrid",
+       "score": "3:0"
+      },
+      {
+       "date": "24.09.2025",
+       "home": "Ath Madrid",
+       "away": "Vallecano",
+       "score": "3:2"
+      }
+     ],
+     "prediction": {
+      "pHome": 0.2519,
+      "pDraw": 0.2369,
+      "pAway": 0.5111,
+      "pOver25": 0.5498,
+      "pBtts": 0.5621,
+      "xgHome": 1.15,
+      "xgAway": 1.73,
+      "tipScore": "1:1",
+      "confidence": "hoch"
+     },
+     "pBtts": 0.5621,
+     "odds": {
+      "h": 4.88,
+      "d": 4.16,
+      "a": 1.75,
+      "src": "1xBet"
+     },
+     "value": null,
+     "scorersHome": [
+      {
+       "name": "Sergio Camello",
+       "goals": 7
+      }
+     ],
+     "scorersAway": [
+      {
+       "name": "Alejandro Grimaldo",
+       "goals": 8
+      }
+     ],
+     "scorersPeriod": "Saison",
+     "analysis": "Atlético Madrid ist bei Rayo Vallecano leicht favorisiert (51 % zu 25 %). In der Tabelle stehen sich Platz 11 und Platz 3 gegenüber. Heim-/Auswärtsbilanz: Rayo Vallecano gewann 3 der letzten 5 Heimspiele, Atlético Madrid 4 der letzten 5 Auswärtsspiele. Das letzte Duell (2026) endete 3:0 (Vallecano – Ath Madrid). Das Modell erwartet eine offene Tor-Ausbeute (xG 1,1:1,7; über 2,5 Tore: 55 %, beide Teams treffen zu 56 %). Gefährlichste Torschützen: bei Atlético Madrid Alejandro Grimaldo (8 Tore). Personal: Rayo Vallecano fehlen 17 Spieler (u.a. M. Kumbulla); Atlético Madrid fehlen 15 Spieler (u.a. J. Alvarez).",
+     "injuriesHome": [
+      {
+       "name": "M. Kumbulla",
+       "reason": "Muscle Injury"
+      },
+      {
+       "name": "Luiz Felipe",
+       "reason": "Hamstring Injury"
+      },
+      {
+       "name": "D. Mendez",
+       "reason": "Knee Injury"
+      },
+      {
+       "name": "A. Batalla",
+       "reason": "Broken calfbone"
+      },
+      {
+       "name": "I. Palazon",
+       "reason": "Muscle Injury"
+      },
+      {
+       "name": "J. Vertrouwd",
+       "reason": "Muscle Injury"
+      }
+     ],
+     "injuriesAway": [
+      {
+       "name": "J. Alvarez",
+       "reason": "Lacking Match Fitness"
+      },
+      {
+       "name": "T. Lemar",
+       "reason": "Injury"
+      },
+      {
+       "name": "C. Romero",
+       "reason": "Injury"
+      },
+      {
+       "name": "A. Sorloth",
+       "reason": "Muscle Injury"
+      },
+      {
+       "name": "O. Vargas",
+       "reason": "Coach's decision"
+      },
+      {
+       "name": "R. Le Normand",
+       "reason": "Red Card"
+      }
+     ],
+     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Verletztenliste, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
+    },
+    {
+     "kickoff": "2027-01-02T16:15:00+01:00",
+     "home": "Levante",
+     "away": "Valencia",
+     "homeIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/1538.png",
+     "awayIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/94.png",
+     "matchday": null,
+     "roundName": null,
+     "formHome": [
+      "U",
+      "N",
+      "N",
+      "U",
+      "N"
+     ],
+     "formAway": [
+      "S",
+      "U",
+      "S",
+      "U",
+      "N"
+     ],
+     "formHomeH": [
+      "S",
+      "N",
+      "U",
+      "N",
+      "U"
+     ],
+     "formAwayA": [
+      "U",
+      "S",
+      "S",
+      "S",
+      "U"
+     ],
+     "load14Home": 1,
+     "load14Away": 1,
+     "posHome": 18,
+     "posAway": 15,
+     "nTeams": 20,
+     "h2h": [
+      {
+       "date": "15.02.2026",
+       "home": "Levante",
+       "away": "Valencia",
+       "score": "0:2"
+      },
+      {
+       "date": "21.11.2025",
+       "home": "Valencia",
+       "away": "Levante",
+       "score": "1:0"
+      }
+     ],
+     "prediction": {
+      "pHome": 0.4302,
+      "pDraw": 0.2631,
+      "pAway": 0.3067,
+      "pOver25": 0.4735,
+      "pBtts": 0.518,
+      "xgHome": 1.42,
+      "xgAway": 1.15,
+      "tipScore": "1:1",
+      "confidence": "hoch"
+     },
+     "pBtts": 0.518,
+     "odds": {
+      "h": 2.63,
+      "d": 3.43,
+      "a": 2.91,
+      "src": "1xBet"
+     },
+     "value": null,
+     "scorersHome": [],
+     "scorersAway": [],
+     "scorersPeriod": "Saison",
+     "analysis": "Levante ist gegen Valencia leicht favorisiert (43 % zu 31 %). In der Tabelle stehen sich Platz 18 und Platz 15 gegenüber. Die Form spricht für Valencia: 2 Siege aus den letzten 5 Spielen, Levante holte nur 0. Heim-/Auswärtsbilanz: Levante gewann 1 der letzten 5 Heimspiele, Valencia 3 der letzten 5 Auswärtsspiele. Das letzte Duell (2026) endete 0:2 (Levante – Valencia). Das Modell erwartet eine offene Tor-Ausbeute (xG 1,4:1,1; über 2,5 Tore: 47 %, beide Teams treffen zu 52 %). Personal: Levante fehlen 11 Spieler (u.a. R. Brugue); Valencia fehlen 20 Spieler (u.a. S. Canos).",
+     "injuriesHome": [
+      {
+       "name": "R. Brugue",
+       "reason": "Red Card"
+      },
+      {
+       "name": "A. Primo",
+       "reason": "Shoulder Injury"
+      },
+      {
+       "name": "K. Etta Eyong",
+       "reason": "Injury"
+      },
+      {
+       "name": "H. Sotelo",
+       "reason": "Knee Injury"
+      },
+      {
+       "name": "E. Bardeli",
+       "reason": "Muscle Injury"
+      },
+      {
+       "name": "Dela",
+       "reason": "Overload"
+      }
+     ],
+     "injuriesAway": [
+      {
+       "name": "S. Canos",
+       "reason": "Knee Injury"
+      },
+      {
+       "name": "J. Copete",
+       "reason": "Ankle Injury"
+      },
+      {
+       "name": "D. Foulquier",
+       "reason": "Knee Injury"
+      },
+      {
+       "name": "D. Lopez",
+       "reason": "Knee Injury"
+      },
+      {
+       "name": "A. Mari",
+       "reason": "Leg Injury"
+      },
+      {
+       "name": "L. Rioja",
+       "reason": "Muscle Injury"
+      }
+     ],
+     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Verletztenliste, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
+    },
+    {
+     "kickoff": "2027-01-02T18:30:00+01:00",
+     "home": "Real Sociedad",
+     "away": "Osasuna",
+     "homeIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
+     "awayIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
+     "matchday": null,
+     "roundName": null,
+     "formHome": [
+      "N",
+      "N",
+      "N",
+      "S",
+      "N"
+     ],
+     "formAway": [
+      "S",
+      "U",
+      "S",
+      "N",
+      "N"
+     ],
+     "formHomeH": [
+      "S",
+      "S",
+      "N",
+      "N",
+      "S"
+     ],
+     "formAwayA": [
+      "N",
+      "N",
+      "N",
+      "U",
+      "N"
+     ],
+     "load14Home": 1,
+     "load14Away": 1,
+     "posHome": 8,
+     "posAway": 14,
+     "nTeams": 20,
+     "h2h": [
+      {
+       "date": "15.03.2026",
+       "home": "Sociedad",
+       "away": "Osasuna",
+       "score": "3:1"
+      },
+      {
+       "date": "22.11.2025",
+       "home": "Osasuna",
+       "away": "Sociedad",
+       "score": "1:3"
+      }
+     ],
+     "prediction": {
+      "pHome": 0.5422,
+      "pDraw": 0.2168,
+      "pAway": 0.241,
+      "pOver25": 0.6323,
+      "pBtts": 0.6204,
+      "xgHome": 1.99,
+      "xgAway": 1.27,
+      "tipScore": "1:1",
+      "confidence": "hoch"
+     },
+     "pBtts": 0.6204,
+     "odds": {
+      "h": 1.69,
+      "d": 4.31,
+      "a": 5.18,
+      "src": "1xBet"
+     },
+     "value": null,
+     "scorersHome": [
+      {
+       "name": "L. Sučić",
+       "goals": 6
+      }
+     ],
+     "scorersAway": [
+      {
+       "name": "Ante Budimir",
+       "goals": 10
+      }
+     ],
+     "scorersPeriod": "Saison",
+     "analysis": "Real Sociedad ist gegen Osasuna leicht favorisiert (54 % zu 24 %). In der Tabelle stehen sich Platz 8 und Platz 14 gegenüber. Heim-/Auswärtsbilanz: Real Sociedad gewann 3 der letzten 5 Heimspiele, Osasuna 0 der letzten 5 Auswärtsspiele. Das letzte Duell (2026) endete 3:1 (Sociedad – Osasuna). Das Modell erwartet ein torreiches Spiel (xG 2,0:1,3; über 2,5 Tore: 63 %, beide Teams treffen zu 62 %). Gefährlichste Torschützen: bei Osasuna Ante Budimir (10 Tore). Personal: Real Sociedad fehlen 17 Spieler (u.a. J. Gorrotxategi); Osasuna fehlen 12 Spieler (u.a. V. Rosier).",
+     "injuriesHome": [
+      {
+       "name": "J. Gorrotxategi",
+       "reason": "Groin Injury"
+      },
+      {
+       "name": "G. Guedes",
+       "reason": "Injury"
+      },
+      {
+       "name": "P. Marin",
+       "reason": "Injury"
+      },
+      {
+       "name": "A. Odriozola",
+       "reason": "Knee Injury"
+      },
+      {
+       "name": "H. Fort",
+       "reason": "Coach's decision"
+      },
+      {
+       "name": "J. Pacheco",
+       "reason": "Coach's decision"
+      }
+     ],
+     "injuriesAway": [
+      {
+       "name": "V. Rosier",
+       "reason": "Hamstring Injury"
+      },
+      {
+       "name": "J. Herrando",
+       "reason": "Muscle Injury"
+      },
+      {
+       "name": "A. Oroz",
+       "reason": "Muscle Injury"
+      },
+      {
+       "name": "M. Gomez",
+       "reason": "Hamstring Injury"
+      },
+      {
+       "name": "K. Barja",
+       "reason": "Muscle Injury"
+      },
+      {
+       "name": "A. Bonel",
+       "reason": "Inactive"
+      }
+     ],
+     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Verletztenliste, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
+    },
+    {
+     "kickoff": "2027-01-02T21:00:00+01:00",
+     "home": "Espanyol",
+     "away": "Barcelona",
+     "homeIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/88.png",
+     "awayIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/83.png",
+     "matchday": null,
+     "roundName": null,
+     "formHome": [
+      "S",
+      "U",
+      "U",
+      "U",
+      "S"
+     ],
+     "formAway": [
+      "S",
+      "S",
+      "S",
+      "S",
+      "S"
+     ],
+     "formHomeH": [
+      "N",
+      "N",
+      "U",
+      "U",
+      "U"
+     ],
+     "formAwayA": [
+      "S",
+      "S",
+      "S",
+      "S",
+      "S"
+     ],
+     "load14Home": 1,
+     "load14Away": 1,
+     "posHome": 10,
+     "posAway": 1,
+     "nTeams": 20,
+     "h2h": [
+      {
+       "date": "11.04.2026",
+       "home": "Barcelona",
+       "away": "Espanol",
+       "score": "4:1"
+      },
+      {
+       "date": "03.01.2026",
+       "home": "Espanol",
+       "away": "Barcelona",
+       "score": "0:2"
+      }
+     ],
+     "prediction": {
+      "pHome": 0.1083,
+      "pDraw": 0.1657,
+      "pAway": 0.7258,
+      "pOver25": 0.6262,
+      "pBtts": 0.5088,
+      "xgHome": 0.82,
+      "xgAway": 2.41,
+      "tipScore": "0:2",
+      "confidence": "hoch"
+     },
+     "pBtts": 0.5088,
+     "odds": {
+      "h": 15.0,
+      "d": 8.75,
+      "a": 1.2,
+      "src": "1xBet"
+     },
+     "value": null,
+     "scorersHome": [
+      {
+       "name": "Roberto Fernández",
+       "goals": 9
+      }
+     ],
+     "scorersAway": [
+      {
+       "name": "Raphinha",
+       "goals": 24
+      },
+      {
+       "name": "Lamine Yamal",
+       "goals": 12
+      },
+      {
+       "name": "Fermín López",
+       "goals": 10
+      }
+     ],
+     "scorersPeriod": "Saison",
+     "analysis": "Barcelona reist als klarer Favorit (72 %) zu Espanyol. In der Tabelle stehen sich Platz 10 und Platz 1 gegenüber. Die Form spricht für Barcelona: 5 Siege aus den letzten 5 Spielen, Espanyol holte nur 2. Heim-/Auswärtsbilanz: Espanyol gewann 0 der letzten 5 Heimspiele, Barcelona 5 der letzten 5 Auswärtsspiele. Das letzte Duell (2026) endete 4:1 (Barcelona – Espanol). Das Modell erwartet ein torreiches Spiel (xG 0,8:2,4; über 2,5 Tore: 63 %, beide Teams treffen zu 51 %). Gefährlichste Torschützen: bei Espanyol Roberto Fernández (9 Tore) und bei Barcelona Raphinha (24 Tore). Personal: Espanyol fehlen 12 Spieler (u.a. K. Garcia); Barcelona fehlen 20 Spieler (u.a. A. Balde).",
+     "injuriesHome": [
+      {
+       "name": "K. Garcia",
+       "reason": "Hamstring Injury"
+      },
+      {
+       "name": "J. Puado",
+       "reason": "Knee Injury"
+      },
+      {
+       "name": "L. Cabrera",
+       "reason": "Red Card"
+      },
+      {
+       "name": "B. Zaragoza",
+       "reason": "Knee Injury"
+      },
+      {
+       "name": "A. Gorosabel",
+       "reason": "Injury"
+      },
+      {
+       "name": "Jofre",
+       "reason": "Groin Injury"
+      }
+     ],
+     "injuriesAway": [
+      {
+       "name": "A. Balde",
+       "reason": "Coach's decision"
+      },
+      {
+       "name": "R. Bardghji",
+       "reason": "Knee Injury"
+      },
+      {
+       "name": "J. Bisiwu",
+       "reason": "Inactive"
+      },
+      {
+       "name": "M. Casado",
+       "reason": "Coach's decision"
+      },
+      {
+       "name": "H. Fort",
+       "reason": "Coach's decision"
+      },
+      {
+       "name": "Rodri",
+       "reason": "Lacking Match Fitness"
+      }
+     ],
+     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Verletztenliste, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
+    }
+   ],
    "seasonHasStarted": true,
    "isCup": false
   },
@@ -272,7 +2479,362 @@
    "name": "La Liga 2",
    "flag": "🇪🇸",
    "espn": "esp.2",
-   "matches": [],
+   "matches": [
+    {
+     "kickoff": "2027-01-02T14:00:00+01:00",
+     "home": "Eibar",
+     "away": "Real Sociedad II",
+     "homeIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/3752.png",
+     "awayIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/20983.png",
+     "matchday": null,
+     "roundName": null,
+     "formHome": [
+      "S",
+      "U",
+      "N",
+      "U",
+      "S"
+     ],
+     "formAway": [
+      "N",
+      "S",
+      "N",
+      "N",
+      "U"
+     ],
+     "formHomeH": [
+      "U",
+      "U",
+      "U",
+      "S",
+      "U"
+     ],
+     "formAwayA": [],
+     "load14Home": 1,
+     "load14Away": 0,
+     "posHome": 4,
+     "posAway": 19,
+     "nTeams": 22,
+     "h2h": [
+      {
+       "date": "29.07.2026",
+       "home": "Real Sociedad II",
+       "away": "Eibar",
+       "score": "0:1"
+      },
+      {
+       "date": "02.04.2026",
+       "home": "Real Sociedad II",
+       "away": "Eibar",
+       "score": "0:1"
+      },
+      {
+       "date": "21.09.2025",
+       "home": "Eibar",
+       "away": "Real Sociedad II",
+       "score": "2:1"
+      },
+      {
+       "date": "31.12.2021",
+       "home": "Eibar",
+       "away": "Real Sociedad II",
+       "score": "3:2"
+      },
+      {
+       "date": "11.09.2021",
+       "home": "Real Sociedad II",
+       "away": "Eibar",
+       "score": "2:3"
+      }
+     ],
+     "prediction": {
+      "pHome": 0.5446,
+      "pDraw": 0.2452,
+      "pAway": 0.2102,
+      "pOver25": 0.4739,
+      "pBtts": 0.4863,
+      "xgHome": 1.65,
+      "xgAway": 0.92,
+      "tipScore": "1:0",
+      "confidence": "mittel"
+     },
+     "pBtts": 0.4863,
+     "odds": {
+      "h": 1.67,
+      "d": 3.75,
+      "a": 4.6,
+      "src": "William Hill"
+     },
+     "value": null,
+     "scorersHome": [
+      {
+       "name": "Jon Guruzeta",
+       "goals": 5
+      }
+     ],
+     "scorersAway": [],
+     "scorersPeriod": "Saison",
+     "analysis": "Eibar ist gegen Real Sociedad II leicht favorisiert (54 % zu 21 %). In der Tabelle stehen sich Platz 4 und Platz 19 gegenüber. Das letzte Duell (2026) endete 0:1 (Real Sociedad II – Eibar). Das Modell erwartet eine offene Tor-Ausbeute (xG 1,6:0,9; über 2,5 Tore: 47 %, beide Teams treffen zu 49 %). Gefährlichste Torschützen: bei Eibar Jon Guruzeta (5 Tore).",
+     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: bestätigte Ausfälle, Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
+    },
+    {
+     "kickoff": "2027-01-02T16:15:00+01:00",
+     "home": "Girona",
+     "away": "CD Sabadell",
+     "homeIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/9812.png",
+     "awayIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/11487.png",
+     "matchday": null,
+     "roundName": null,
+     "formHome": [
+      "S",
+      "N",
+      "S",
+      "U",
+      "N"
+     ],
+     "formAway": [
+      "U",
+      "U",
+      "U",
+      "U",
+      "S"
+     ],
+     "formHomeH": [
+      "S",
+      "S",
+      "N",
+      "S",
+      "S"
+     ],
+     "formAwayA": [
+      "N",
+      "N",
+      "N",
+      "U",
+      "U"
+     ],
+     "load14Home": 1,
+     "load14Away": 1,
+     "posHome": 7,
+     "posAway": 13,
+     "nTeams": 22,
+     "h2h": [],
+     "prediction": {
+      "pHome": 0.5136,
+      "pDraw": 0.2998,
+      "pAway": 0.1866,
+      "pOver25": 0.2876,
+      "pBtts": 0.3304,
+      "xgHome": 1.24,
+      "xgAway": 0.62,
+      "tipScore": "1:0",
+      "confidence": "hoch"
+     },
+     "pBtts": 0.3304,
+     "odds": {
+      "h": 1.85,
+      "d": 3.3,
+      "a": 4.0,
+      "src": "William Hill"
+     },
+     "value": null,
+     "scorersHome": [
+      {
+       "name": "Vladyslav Vanat",
+       "goals": 7
+      }
+     ],
+     "scorersAway": [],
+     "scorersPeriod": "Saison",
+     "analysis": "Girona ist gegen CD Sabadell leicht favorisiert (51 % zu 19 %). In der Tabelle stehen sich Platz 7 und Platz 13 gegenüber. Heim-/Auswärtsbilanz: Girona gewann 4 der letzten 5 Heimspiele, CD Sabadell 0 der letzten 5 Auswärtsspiele. Das Modell erwartet eher wenige Tore (xG 1,2:0,6; über 2,5 Tore: 29 %, beide Teams treffen zu 33 %). Gefährlichste Torschützen: bei Girona Vladyslav Vanat (7 Tore).",
+     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: bestätigte Ausfälle, Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
+    },
+    {
+     "kickoff": "2027-01-02T18:30:00+01:00",
+     "home": "Real Valladolid",
+     "away": "Burgos",
+     "homeIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/95.png",
+     "awayIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/12597.png",
+     "matchday": null,
+     "roundName": null,
+     "formHome": [
+      "U",
+      "S",
+      "N",
+      "S",
+      "S"
+     ],
+     "formAway": [
+      "S",
+      "N",
+      "S",
+      "N",
+      "S"
+     ],
+     "formHomeH": [
+      "N",
+      "S",
+      "N",
+      "S",
+      "S"
+     ],
+     "formAwayA": [
+      "N",
+      "S",
+      "N",
+      "N",
+      "N"
+     ],
+     "load14Home": 1,
+     "load14Away": 1,
+     "posHome": 9,
+     "posAway": 3,
+     "nTeams": 22,
+     "h2h": [
+      {
+       "date": "28.03.2026",
+       "home": "Valladolid",
+       "away": "Burgos",
+       "score": "0:1"
+      },
+      {
+       "date": "12.10.2025",
+       "home": "Burgos",
+       "away": "Valladolid",
+       "score": "0:1"
+      }
+     ],
+     "prediction": {
+      "pHome": 0.3585,
+      "pDraw": 0.2761,
+      "pAway": 0.3654,
+      "pOver25": 0.4321,
+      "pBtts": 0.4897,
+      "xgHome": 1.2,
+      "xgAway": 1.21,
+      "tipScore": "1:1",
+      "confidence": "hoch"
+     },
+     "pBtts": 0.4897,
+     "odds": {
+      "h": 1.77,
+      "d": 3.5,
+      "a": 4.2,
+      "src": "Tipico"
+     },
+     "value": {
+      "outcome": "2",
+      "edge": 0.1467,
+      "modelP": 0.3654,
+      "odds": 4.2
+     },
+     "scorersHome": [
+      {
+       "name": "Adrián Arnun",
+       "goals": 10
+      }
+     ],
+     "scorersAway": [
+      {
+       "name": "Álex Forés",
+       "goals": 5
+      }
+     ],
+     "scorersPeriod": "Saison",
+     "analysis": "Zwischen Real Valladolid und Burgos deutet das Modell auf ein Duell auf Augenhöhe hin (Sieg Real Valladolid 36 %, Unentschieden 28 %, Sieg Burgos 36 %). In der Tabelle stehen sich Platz 9 und Platz 3 gegenüber. Heim-/Auswärtsbilanz: Real Valladolid gewann 3 der letzten 5 Heimspiele, Burgos 1 der letzten 5 Auswärtsspiele. Das letzte Duell (2026) endete 0:1 (Valladolid – Burgos). Das Modell erwartet eher wenige Tore (xG 1,2:1,2; über 2,5 Tore: 43 %, beide Teams treffen zu 49 %). Gefährlichste Torschützen: bei Real Valladolid Adrián Arnun (10 Tore). Quoten-Hinweis: Das Modell hält Tipp 2 (Quote 4,20) für 15 Prozentpunkte wahrscheinlicher als der Markt.",
+     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: bestätigte Ausfälle, Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
+    },
+    {
+     "kickoff": "2027-01-02T21:00:00+01:00",
+     "home": "Granada",
+     "away": "Almería",
+     "homeIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/3747.png",
+     "awayIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/6832.png",
+     "matchday": null,
+     "roundName": null,
+     "formHome": [
+      "S",
+      "U",
+      "N",
+      "U",
+      "N"
+     ],
+     "formAway": [
+      "S",
+      "S",
+      "N",
+      "U",
+      "N"
+     ],
+     "formHomeH": [
+      "S",
+      "S",
+      "S",
+      "N",
+      "U"
+     ],
+     "formAwayA": [
+      "S",
+      "U",
+      "S",
+      "S",
+      "N"
+     ],
+     "load14Home": 1,
+     "load14Away": 1,
+     "posHome": 6,
+     "posAway": 2,
+     "nTeams": 22,
+     "h2h": [
+      {
+       "date": "26.04.2026",
+       "home": "Granada",
+       "away": "Almeria",
+       "score": "2:4"
+      },
+      {
+       "date": "03.01.2026",
+       "home": "Almeria",
+       "away": "Granada",
+       "score": "3:2"
+      }
+     ],
+     "prediction": {
+      "pHome": 0.3721,
+      "pDraw": 0.2508,
+      "pAway": 0.3771,
+      "pOver25": 0.54,
+      "pBtts": 0.5749,
+      "xgHome": 1.41,
+      "xgAway": 1.43,
+      "tipScore": "1:1",
+      "confidence": "hoch"
+     },
+     "pBtts": 0.5749,
+     "odds": {
+      "h": 2.55,
+      "d": 3.0,
+      "a": 2.75,
+      "src": "Tipico"
+     },
+     "value": null,
+     "scorersHome": [
+      {
+       "name": "Jorge Pascual Medina",
+       "goals": 6
+      }
+     ],
+     "scorersAway": [
+      {
+       "name": "Miguel de la Fuente",
+       "goals": 9
+      }
+     ],
+     "scorersPeriod": "Saison",
+     "analysis": "Zwischen Granada und Almería deutet das Modell auf ein Duell auf Augenhöhe hin (Sieg Granada 37 %, Unentschieden 25 %, Sieg Almería 38 %). In der Tabelle stehen sich Platz 6 und Platz 2 gegenüber. Heim-/Auswärtsbilanz: Granada gewann 3 der letzten 5 Heimspiele, Almería 3 der letzten 5 Auswärtsspiele. Das letzte Duell (2026) endete 2:4 (Granada – Almeria). Das Modell erwartet eine offene Tor-Ausbeute (xG 1,4:1,4; über 2,5 Tore: 54 %, beide Teams treffen zu 57 %). Gefährlichste Torschützen: bei Granada Jorge Pascual Medina (6 Tore) und bei Almería Miguel de la Fuente (9 Tore).",
+     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: bestätigte Ausfälle, Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
+    }
+   ],
    "seasonHasStarted": true,
    "isCup": false
   },
@@ -281,7 +2843,655 @@
    "name": "Ligue 1",
    "flag": "🇫🇷",
    "espn": "fra.1",
-   "matches": [],
+   "matches": [
+    {
+     "kickoff": "2027-01-02T17:00:00+01:00",
+     "home": "Brest",
+     "away": "Marseille",
+     "homeIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/6997.png",
+     "awayIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/176.png",
+     "matchday": null,
+     "roundName": null,
+     "formHome": [
+      "S",
+      "S",
+      "S",
+      "N",
+      "N"
+     ],
+     "formAway": [
+      "S",
+      "N",
+      "S",
+      "S",
+      "S"
+     ],
+     "formHomeH": [
+      "S",
+      "N",
+      "S",
+      "S",
+      "N"
+     ],
+     "formAwayA": [
+      "S",
+      "S",
+      "S",
+      "S",
+      "S"
+     ],
+     "load14Home": 0,
+     "load14Away": 0,
+     "posHome": 9,
+     "posAway": 2,
+     "nTeams": 18,
+     "h2h": [
+      {
+       "date": "20.02.2026",
+       "home": "Brest",
+       "away": "Marseille",
+       "score": "2:0"
+      },
+      {
+       "date": "08.11.2025",
+       "home": "Marseille",
+       "away": "Brest",
+       "score": "3:0"
+      }
+     ],
+     "prediction": {
+      "pHome": 0.3233,
+      "pDraw": 0.2331,
+      "pAway": 0.4436,
+      "pOver25": 0.6137,
+      "pBtts": 0.628,
+      "xgHome": 1.44,
+      "xgAway": 1.73,
+      "tipScore": "1:1",
+      "confidence": "hoch"
+     },
+     "pBtts": 0.628,
+     "odds": {
+      "h": 2.67,
+      "d": 3.68,
+      "a": 2.6,
+      "src": "Pinnacle"
+     },
+     "value": {
+      "outcome": "2",
+      "edge": 0.0705,
+      "modelP": 0.4436,
+      "odds": 2.6
+     },
+     "scorersHome": [
+      {
+       "name": "Ludovic Ajorque",
+       "goals": 6
+      }
+     ],
+     "scorersAway": [
+      {
+       "name": "Amine Gouiri",
+       "goals": 11
+      }
+     ],
+     "scorersPeriod": "Saison",
+     "analysis": "Marseille ist bei Brest leicht favorisiert (45 % zu 32 %). In der Tabelle stehen sich Platz 9 und Platz 2 gegenüber. Heim-/Auswärtsbilanz: Brest gewann 3 der letzten 5 Heimspiele, Marseille 5 der letzten 5 Auswärtsspiele. Das letzte Duell (2026) endete 2:0 (Brest – Marseille). Das Modell erwartet ein torreiches Spiel (xG 1,4:1,7; über 2,5 Tore: 61 %, beide Teams treffen zu 63 %). Gefährlichste Torschützen: bei Brest Ludovic Ajorque (6 Tore) und bei Marseille Amine Gouiri (11 Tore). Quoten-Hinweis: Das Modell hält Tipp 2 (Quote 2,60) für 7 Prozentpunkte wahrscheinlicher als der Markt. Personal: Brest fehlen 9 Spieler (u.a. H. Magnetti); Marseille fehlen 11 Spieler (u.a. L. Balerdi).",
+     "injuriesHome": [
+      {
+       "name": "H. Magnetti",
+       "reason": "Muscle Injury"
+      },
+      {
+       "name": "J. Bourgault",
+       "reason": "Knee Injury"
+      },
+      {
+       "name": "R. Cagnon",
+       "reason": "Shoulder Injury"
+      },
+      {
+       "name": "M. Diambou",
+       "reason": "Ankle Injury"
+      },
+      {
+       "name": "M. Balde",
+       "reason": "Injury"
+      },
+      {
+       "name": "N. Edjouma",
+       "reason": "Muscle Injury"
+      }
+     ],
+     "injuriesAway": [
+      {
+       "name": "L. Balerdi",
+       "reason": "Calf Injury"
+      },
+      {
+       "name": "F. Moumbagna",
+       "reason": "Injury"
+      },
+      {
+       "name": "Q. Timber",
+       "reason": "Yellow Cards"
+      },
+      {
+       "name": "I. Paixao",
+       "reason": "Muscle Injury"
+      },
+      {
+       "name": "G. Kondogbia",
+       "reason": "Thigh Injury"
+      },
+      {
+       "name": "T. Nnadi",
+       "reason": "Knee Injury"
+      }
+     ],
+     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Verletztenliste, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
+    },
+    {
+     "kickoff": "2027-01-02T21:00:00+01:00",
+     "home": "AS Monaco",
+     "away": "Nice",
+     "homeIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/174.png",
+     "awayIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/2502.png",
+     "matchday": null,
+     "roundName": null,
+     "formHome": [
+      "U",
+      "U",
+      "S",
+      "S",
+      "N"
+     ],
+     "formAway": [
+      "S",
+      "N",
+      "S",
+      "N",
+      "N"
+     ],
+     "formHomeH": [
+      "S",
+      "U",
+      "U",
+      "U",
+      "S"
+     ],
+     "formAwayA": [
+      "N",
+      "N",
+      "S",
+      "S",
+      "N"
+     ],
+     "load14Home": 0,
+     "load14Away": 0,
+     "posHome": 5,
+     "posAway": 11,
+     "nTeams": 18,
+     "h2h": [
+      {
+       "date": "08.02.2026",
+       "home": "Nice",
+       "away": "Monaco",
+       "score": "0:0"
+      },
+      {
+       "date": "05.10.2025",
+       "home": "Monaco",
+       "away": "Nice",
+       "score": "2:2"
+      }
+     ],
+     "prediction": {
+      "pHome": 0.5465,
+      "pDraw": 0.2174,
+      "pAway": 0.236,
+      "pOver25": 0.6237,
+      "pBtts": 0.6117,
+      "xgHome": 1.98,
+      "xgAway": 1.24,
+      "tipScore": "1:1",
+      "confidence": "hoch"
+     },
+     "pBtts": 0.6117,
+     "odds": {
+      "h": 1.97,
+      "d": 3.79,
+      "a": 3.83,
+      "src": "Pinnacle"
+     },
+     "value": null,
+     "scorersHome": [
+      {
+       "name": "M. Abline",
+       "goals": 4
+      }
+     ],
+     "scorersAway": [
+      {
+       "name": "Elye Wahi",
+       "goals": 9
+      }
+     ],
+     "scorersPeriod": "Saison",
+     "analysis": "AS Monaco ist gegen Nice leicht favorisiert (54 % zu 24 %). In der Tabelle stehen sich Platz 5 und Platz 11 gegenüber. Heim-/Auswärtsbilanz: AS Monaco gewann 2 der letzten 5 Heimspiele, Nice 2 der letzten 5 Auswärtsspiele. Das letzte Duell (2026) endete 0:0 (Nice – Monaco). Das Modell erwartet ein torreiches Spiel (xG 2,0:1,2; über 2,5 Tore: 62 %, beide Teams treffen zu 61 %). Gefährlichste Torschützen: bei Nice Elye Wahi (9 Tore). Personal: AS Monaco fehlen 19 Spieler (u.a. M. Abline); Nice fehlen 11 Spieler (u.a. T. Moffi).",
+     "injuriesHome": [
+      {
+       "name": "M. Abline",
+       "reason": "Foot Injury"
+      },
+      {
+       "name": "F. Balogun",
+       "reason": "Injury"
+      },
+      {
+       "name": "E. Diop",
+       "reason": "Injury"
+      },
+      {
+       "name": "A. Fati",
+       "reason": "Calf Injury"
+      },
+      {
+       "name": "C. Mawissa",
+       "reason": "Yellow Cards"
+      },
+      {
+       "name": "T. Minamino",
+       "reason": "Knee Injury"
+      }
+     ],
+     "injuriesAway": [
+      {
+       "name": "T. Moffi",
+       "reason": "Inactive"
+      },
+      {
+       "name": "A. Witsel",
+       "reason": "Inactive"
+      },
+      {
+       "name": "A. Abdi",
+       "reason": "Surgery"
+      },
+      {
+       "name": "M. Sanson",
+       "reason": "Surgery"
+      },
+      {
+       "name": "A. Seidu",
+       "reason": "Loan agreement"
+      },
+      {
+       "name": "M. Lumpungu",
+       "reason": "Leg Injury"
+      }
+     ],
+     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Verletztenliste, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
+    },
+    {
+     "kickoff": "2027-01-02T21:00:00+01:00",
+     "home": "Lorient",
+     "away": "AJ Auxerre",
+     "homeIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/273.png",
+     "awayIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/172.png",
+     "matchday": null,
+     "roundName": null,
+     "formHome": [
+      "S",
+      "U",
+      "N",
+      "S",
+      "S"
+     ],
+     "formAway": [
+      "N",
+      "U",
+      "N",
+      "U",
+      "U"
+     ],
+     "formHomeH": [
+      "S",
+      "S",
+      "N",
+      "U",
+      "S"
+     ],
+     "formAwayA": [
+      "N",
+      "S",
+      "N",
+      "U",
+      "U"
+     ],
+     "load14Home": 0,
+     "load14Away": 0,
+     "posHome": 8,
+     "posAway": 16,
+     "nTeams": 18,
+     "h2h": [
+      {
+       "date": "01.03.2026",
+       "home": "Lorient",
+       "away": "Auxerre",
+       "score": "2:2"
+      },
+      {
+       "date": "17.08.2025",
+       "home": "Auxerre",
+       "away": "Lorient",
+       "score": "1:0"
+      }
+     ],
+     "prediction": {
+      "pHome": 0.5537,
+      "pDraw": 0.2571,
+      "pAway": 0.1892,
+      "pOver25": 0.4082,
+      "pBtts": 0.4246,
+      "xgHome": 1.54,
+      "xgAway": 0.78,
+      "tipScore": "1:0",
+      "confidence": "hoch"
+     },
+     "pBtts": 0.4246,
+     "odds": {
+      "h": 1.72,
+      "d": 3.83,
+      "a": 5.25,
+      "src": "Pinnacle"
+     },
+     "value": null,
+     "scorersHome": [],
+     "scorersAway": [
+      {
+       "name": "Cameron Archer",
+       "goals": 7
+      }
+     ],
+     "scorersPeriod": "Saison",
+     "analysis": "Lorient geht als klarer Favorit (55 %) in das Heimspiel gegen AJ Auxerre. In der Tabelle stehen sich Platz 7 und Platz 16 gegenüber. Die Form spricht für Lorient: 3 Siege aus den letzten 5 Spielen, AJ Auxerre holte nur 0. Heim-/Auswärtsbilanz: Lorient gewann 3 der letzten 5 Heimspiele, AJ Auxerre 1 der letzten 5 Auswärtsspiele. Das letzte Duell (2026) endete 2:2 (Lorient – Auxerre). Das Modell erwartet eher wenige Tore (xG 1,5:0,8; über 2,5 Tore: 41 %, beide Teams treffen zu 42 %). Gefährlichste Torschützen: bei AJ Auxerre Cameron Archer (7 Tore). Personal: Lorient fehlen 7 Spieler (u.a. M. Bamba); AJ Auxerre fehlen 20 Spieler (u.a. T. Bair).",
+     "injuriesHome": [
+      {
+       "name": "M. Bamba",
+       "reason": "Lacking Match Fitness"
+      },
+      {
+       "name": "B. Fadiga",
+       "reason": "Injury"
+      },
+      {
+       "name": "N. Mbamba",
+       "reason": "Muscle Injury"
+      },
+      {
+       "name": "P. Katseris",
+       "reason": "Hamstring Injury"
+      },
+      {
+       "name": "I. Baldé",
+       "reason": "Achilles Tendon Problems"
+      },
+      {
+       "name": "I. Toure",
+       "reason": "Groin Injury"
+      }
+     ],
+     "injuriesAway": [
+      {
+       "name": "T. Bair",
+       "reason": "Suspended"
+      },
+      {
+       "name": "S. Fofana",
+       "reason": "Groin Injury"
+      },
+      {
+       "name": "R. Labeau Lascary",
+       "reason": "Loan agreement"
+      },
+      {
+       "name": "M. Senaya",
+       "reason": "Injury"
+      },
+      {
+       "name": "F. Sierralta",
+       "reason": "Injury"
+      },
+      {
+       "name": "T. Siwe",
+       "reason": "Thigh Injury"
+      }
+     ],
+     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Verletztenliste, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
+    },
+    {
+     "kickoff": "2027-01-02T21:00:00+01:00",
+     "home": "Toulouse",
+     "away": "Angers",
+     "homeIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/179.png",
+     "awayIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/7868.png",
+     "matchday": null,
+     "roundName": null,
+     "formHome": [
+      "S",
+      "U",
+      "S",
+      "N",
+      "U"
+     ],
+     "formAway": [
+      "N",
+      "N",
+      "N",
+      "N",
+      "S"
+     ],
+     "formHomeH": [
+      "S",
+      "U",
+      "S",
+      "S",
+      "N"
+     ],
+     "formAwayA": [
+      "U",
+      "N",
+      "N",
+      "N",
+      "N"
+     ],
+     "load14Home": 0,
+     "load14Away": 0,
+     "posHome": 12,
+     "posAway": 17,
+     "nTeams": 18,
+     "h2h": [
+      {
+       "date": "08.02.2026",
+       "home": "Angers",
+       "away": "Toulouse",
+       "score": "1:0"
+      },
+      {
+       "date": "23.11.2025",
+       "home": "Toulouse",
+       "away": "Angers",
+       "score": "0:1"
+      }
+     ],
+     "prediction": {
+      "pHome": 0.6482,
+      "pDraw": 0.2103,
+      "pAway": 0.1414,
+      "pOver25": 0.5082,
+      "pBtts": 0.4601,
+      "xgHome": 1.94,
+      "xgAway": 0.77,
+      "tipScore": "1:0",
+      "confidence": "hoch"
+     },
+     "pBtts": 0.4601,
+     "odds": {
+      "h": 1.5,
+      "d": 4.7,
+      "a": 6.42,
+      "src": "Pinnacle"
+     },
+     "value": null,
+     "scorersHome": [
+      {
+       "name": "C. Tengstedt",
+       "goals": 6
+      },
+      {
+       "name": "T. Jørgensen",
+       "goals": 4
+      }
+     ],
+     "scorersAway": [
+      {
+       "name": "A. El Ouazzani",
+       "goals": 5
+      }
+     ],
+     "scorersPeriod": "Saison",
+     "analysis": "Toulouse geht als klarer Favorit (65 %) in das Heimspiel gegen Angers. In der Tabelle stehen sich Platz 12 und Platz 17 gegenüber. Heim-/Auswärtsbilanz: Toulouse gewann 3 der letzten 5 Heimspiele, Angers 0 der letzten 5 Auswärtsspiele. Das letzte Duell (2026) endete 1:0 (Angers – Toulouse). Das Modell erwartet eine offene Tor-Ausbeute (xG 1,9:0,8; über 2,5 Tore: 51 %, beide Teams treffen zu 46 %). Personal: Toulouse fehlen 13 Spieler (u.a. A. Francis); Angers fehlen 10 Spieler (u.a. H. Belkebla).",
+     "injuriesHome": [
+      {
+       "name": "A. Francis",
+       "reason": "Muscle Injury"
+      },
+      {
+       "name": "A. Vossah",
+       "reason": "Yellow Cards"
+      },
+      {
+       "name": "Y. Gboho",
+       "reason": "Transfer negotiations"
+      },
+      {
+       "name": "R. Nicolaisen",
+       "reason": "Calf Injury"
+      },
+      {
+       "name": "G. Restes",
+       "reason": "Injury"
+      },
+      {
+       "name": "J. Vignolo",
+       "reason": "Inactive"
+      }
+     ],
+     "injuriesAway": [
+      {
+       "name": "H. Belkebla",
+       "reason": "Thigh Injury"
+      },
+      {
+       "name": "L. Mouton",
+       "reason": "Knee Injury"
+      },
+      {
+       "name": "U. Simbakoli",
+       "reason": "Muscle Injury"
+      },
+      {
+       "name": "O. Camara",
+       "reason": "Thigh Injury"
+      },
+      {
+       "name": "J. Lefort",
+       "reason": "Red Card"
+      },
+      {
+       "name": "A. El Ouazzani",
+       "reason": "Groin Injury"
+      }
+     ],
+     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Verletztenliste, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
+    },
+    {
+     "kickoff": "2027-01-02T21:00:00+01:00",
+     "home": "Troyes",
+     "away": "Stade Rennais",
+     "homeIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/170.png",
+     "awayIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/169.png",
+     "matchday": null,
+     "roundName": null,
+     "formHome": [
+      "N",
+      "S",
+      "N",
+      "N",
+      "S"
+     ],
+     "formAway": [],
+     "formHomeH": [
+      "N",
+      "N",
+      "S",
+      "S",
+      "N"
+     ],
+     "formAwayA": [],
+     "load14Home": 0,
+     "load14Away": 0,
+     "posHome": 14,
+     "posAway": null,
+     "nTeams": 18,
+     "h2h": [],
+     "prediction": null,
+     "pBtts": null,
+     "odds": null,
+     "value": null,
+     "scorersHome": [],
+     "scorersAway": [
+      {
+       "name": "Esteban Lepaul",
+       "goals": 12
+      },
+      {
+       "name": "Boulaye Dia",
+       "goals": 7
+      }
+     ],
+     "scorersPeriod": "Saison",
+     "analysis": "Gefährlichste Torschützen: bei Stade Rennais Esteban Lepaul (12 Tore). Personal: Troyes fehlen 12 Spieler (u.a. I. Boura).",
+     "injuriesHome": [
+      {
+       "name": "I. Boura",
+       "reason": "Injury"
+      },
+      {
+       "name": "A. Fatah",
+       "reason": "Hamstring Injury"
+      },
+      {
+       "name": "Y. Titi",
+       "reason": "Injury"
+      },
+      {
+       "name": "P. Gozzi",
+       "reason": "Muscle Injury"
+      },
+      {
+       "name": "M. Ifnaoui",
+       "reason": "Calf Injury"
+      },
+      {
+       "name": "A. Phliponeau",
+       "reason": "Knee Injury"
+      }
+     ],
+     "basis": "Datenbasis: Heim/Auswärts-Form, Tabelle, Verletztenliste. Nicht in den Zahlen enthalten: Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
+    }
+   ],
    "seasonHasStarted": true,
    "isCup": false
   },
@@ -290,7 +3500,723 @@
    "name": "Ligue 2",
    "flag": "🇫🇷",
    "espn": "fra.2",
-   "matches": [],
+   "matches": [
+    {
+     "kickoff": "2027-01-02T14:00:00+01:00",
+     "home": "Metz",
+     "away": "Nancy",
+     "homeIcon": null,
+     "awayIcon": null,
+     "matchday": null,
+     "roundName": "Regular Season - 16",
+     "formHome": [
+      "N",
+      "S",
+      "S",
+      "S",
+      "N"
+     ],
+     "formAway": [
+      "S",
+      "S",
+      "S",
+      "U",
+      "U"
+     ],
+     "formHomeH": [
+      "U",
+      "S",
+      "N",
+      "S",
+      "N"
+     ],
+     "formAwayA": [
+      "N",
+      "S",
+      "S",
+      "S",
+      "U"
+     ],
+     "load14Home": 0,
+     "load14Away": 0,
+     "posHome": 6,
+     "posAway": 2,
+     "nTeams": 18,
+     "h2h": [],
+     "prediction": {
+      "pHome": 0.4322,
+      "pDraw": 0.2492,
+      "pAway": 0.3186,
+      "pOver25": 0.5368,
+      "pBtts": 0.5686,
+      "xgHome": 1.54,
+      "xgAway": 1.29,
+      "tipScore": "1:1",
+      "confidence": "hoch"
+     },
+     "pBtts": 0.5686,
+     "odds": {
+      "h": 3.08,
+      "d": 3.5,
+      "a": 2.26,
+      "src": "Pinnacle"
+     },
+     "value": {
+      "outcome": "1",
+      "edge": 0.1238,
+      "modelP": 0.4322,
+      "odds": 3.08
+     },
+     "scorersHome": [
+      {
+       "name": "Pape Fall",
+       "goals": 9
+      }
+     ],
+     "scorersAway": [],
+     "scorersPeriod": "Saison",
+     "analysis": "Metz ist gegen Nancy leicht favorisiert (43 % zu 32 %). In der Tabelle stehen sich Platz 6 und Platz 2 gegenüber. Heim-/Auswärtsbilanz: Metz gewann 2 der letzten 5 Heimspiele, Nancy 3 der letzten 5 Auswärtsspiele. Das Modell erwartet eine offene Tor-Ausbeute (xG 1,5:1,3; über 2,5 Tore: 54 %, beide Teams treffen zu 57 %). Gefährlichste Torschützen: bei Metz Pape Fall (9 Tore). Quoten-Hinweis: Das Modell hält Tipp 1 (Quote 3,08) für 12 Prozentpunkte wahrscheinlicher als der Markt.",
+     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: bestätigte Ausfälle, Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
+    },
+    {
+     "kickoff": "2027-01-02T19:00:00+01:00",
+     "home": "Clermont Foot",
+     "away": "Pau",
+     "homeIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/3171.png",
+     "awayIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/10678.png",
+     "matchday": null,
+     "roundName": null,
+     "formHome": [
+      "U",
+      "S",
+      "N",
+      "N",
+      "U"
+     ],
+     "formAway": [
+      "S",
+      "N",
+      "U",
+      "N",
+      "U"
+     ],
+     "formHomeH": [
+      "U",
+      "N",
+      "N",
+      "S",
+      "N"
+     ],
+     "formAwayA": [],
+     "load14Home": 0,
+     "load14Away": 0,
+     "posHome": 17,
+     "posAway": 9,
+     "nTeams": 18,
+     "h2h": [
+      {
+       "date": "13.03.2026",
+       "home": "Clermont Foot",
+       "away": "PAU",
+       "score": "0:1"
+      },
+      {
+       "date": "03.10.2025",
+       "home": "PAU",
+       "away": "Clermont Foot",
+       "score": "3:1"
+      },
+      {
+       "date": "11.04.2025",
+       "home": "PAU",
+       "away": "Clermont Foot",
+       "score": "2:2"
+      },
+      {
+       "date": "16.08.2024",
+       "home": "Clermont Foot",
+       "away": "PAU",
+       "score": "2:2"
+      },
+      {
+       "date": "10.04.2021",
+       "home": "PAU",
+       "away": "Clermont Foot",
+       "score": "2:1"
+      }
+     ],
+     "prediction": {
+      "pHome": 0.4543,
+      "pDraw": 0.2095,
+      "pAway": 0.3361,
+      "pOver25": 0.7377,
+      "pBtts": 0.7251,
+      "xgHome": 2.07,
+      "xgAway": 1.77,
+      "tipScore": "2:1",
+      "confidence": "mittel"
+     },
+     "pBtts": 0.7251,
+     "odds": {
+      "h": 3.1,
+      "d": 3.2,
+      "a": 2.2,
+      "src": "William Hill"
+     },
+     "value": {
+      "outcome": "1",
+      "edge": 0.1583,
+      "modelP": 0.4543,
+      "odds": 3.1
+     },
+     "scorersHome": [],
+     "scorersAway": [
+      {
+       "name": "Hacène Benali",
+       "goals": 5
+      }
+     ],
+     "scorersPeriod": "Saison",
+     "analysis": "Clermont Foot ist gegen Pau leicht favorisiert (45 % zu 34 %). In der Tabelle stehen sich Platz 17 und Platz 9 gegenüber. Das letzte Duell (2026) endete 0:1 (Clermont Foot – PAU). Das Modell erwartet ein torreiches Spiel (xG 2,1:1,8; über 2,5 Tore: 74 %, beide Teams treffen zu 73 %). Gefährlichste Torschützen: bei Pau Hacène Benali (5 Tore). Quoten-Hinweis: Das Modell hält Tipp 1 (Quote 3,10) für 16 Prozentpunkte wahrscheinlicher als der Markt.",
+     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: bestätigte Ausfälle, Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
+    },
+    {
+     "kickoff": "2027-01-02T19:00:00+01:00",
+     "home": "Dijon FCO",
+     "away": "Nantes",
+     "homeIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/3170.png",
+     "awayIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/165.png",
+     "matchday": null,
+     "roundName": null,
+     "formHome": [
+      "S",
+      "S",
+      "N",
+      "U",
+      "S"
+     ],
+     "formAway": [
+      "U",
+      "S",
+      "S",
+      "U",
+      "U"
+     ],
+     "formHomeH": [
+      "S",
+      "S",
+      "N",
+      "S",
+      "U"
+     ],
+     "formAwayA": [
+      "N",
+      "S",
+      "N",
+      "S",
+      "U"
+     ],
+     "load14Home": 0,
+     "load14Away": 0,
+     "posHome": 8,
+     "posAway": 12,
+     "nTeams": 18,
+     "h2h": [],
+     "prediction": {
+      "pHome": 0.459,
+      "pDraw": 0.2554,
+      "pAway": 0.2856,
+      "pOver25": 0.4951,
+      "pBtts": 0.5305,
+      "xgHome": 1.52,
+      "xgAway": 1.14,
+      "tipScore": "1:1",
+      "confidence": "hoch"
+     },
+     "pBtts": 0.5305,
+     "odds": {
+      "h": 2.7,
+      "d": 3.54,
+      "a": 2.5,
+      "src": "Pinnacle"
+     },
+     "value": {
+      "outcome": "1",
+      "edge": 0.1072,
+      "modelP": 0.459,
+      "odds": 2.7
+     },
+     "scorersHome": [
+      {
+       "name": "Júlio Tavares",
+       "goals": 6
+      }
+     ],
+     "scorersAway": [],
+     "scorersPeriod": "Saison",
+     "analysis": "Dijon FCO ist gegen Nantes leicht favorisiert (45 % zu 29 %). In der Tabelle stehen sich Platz 8 und Platz 12 gegenüber. Heim-/Auswärtsbilanz: Dijon FCO gewann 3 der letzten 5 Heimspiele, Nantes 2 der letzten 5 Auswärtsspiele. Das Modell erwartet eine offene Tor-Ausbeute (xG 1,5:1,1; über 2,5 Tore: 50 %, beide Teams treffen zu 53 %). Gefährlichste Torschützen: bei Dijon FCO Júlio Tavares (6 Tore). Quoten-Hinweis: Das Modell hält Tipp 1 (Quote 2,70) für 11 Prozentpunkte wahrscheinlicher als der Markt.",
+     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: bestätigte Ausfälle, Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
+    },
+    {
+     "kickoff": "2027-01-02T19:00:00+01:00",
+     "home": "Dunkerque",
+     "away": "Boulogne",
+     "homeIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/7732.png",
+     "awayIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/7869.png",
+     "matchday": null,
+     "roundName": null,
+     "formHome": [
+      "N",
+      "S",
+      "S",
+      "S",
+      "S"
+     ],
+     "formAway": [
+      "N",
+      "S",
+      "N",
+      "S",
+      "S"
+     ],
+     "formHomeH": [
+      "S",
+      "N",
+      "U",
+      "S",
+      "S"
+     ],
+     "formAwayA": [
+      "U",
+      "U",
+      "S",
+      "N",
+      "N"
+     ],
+     "load14Home": 0,
+     "load14Away": 0,
+     "posHome": 5,
+     "posAway": 11,
+     "nTeams": 18,
+     "h2h": [
+      {
+       "date": "27.04.2026",
+       "home": "Boulogne",
+       "away": "Dunkerque",
+       "score": "2:6"
+      },
+      {
+       "date": "07.11.2025",
+       "home": "Dunkerque",
+       "away": "Boulogne",
+       "score": "1:1"
+      }
+     ],
+     "prediction": {
+      "pHome": 0.4736,
+      "pDraw": 0.2431,
+      "pAway": 0.2833,
+      "pOver25": 0.5463,
+      "pBtts": 0.5689,
+      "xgHome": 1.65,
+      "xgAway": 1.22,
+      "tipScore": "1:1",
+      "confidence": "hoch"
+     },
+     "pBtts": 0.5689,
+     "odds": {
+      "h": 2.43,
+      "d": 3.45,
+      "a": 2.85,
+      "src": "Pinnacle"
+     },
+     "value": {
+      "outcome": "1",
+      "edge": 0.0825,
+      "modelP": 0.4736,
+      "odds": 2.43
+     },
+     "scorersHome": [
+      {
+       "name": "S. Keita",
+       "goals": 4
+      }
+     ],
+     "scorersAway": [
+      {
+       "name": "A. Hbouch",
+       "goals": 4
+      },
+      {
+       "name": "J. Boyer",
+       "goals": 4
+      }
+     ],
+     "scorersPeriod": "Saison",
+     "analysis": "Dunkerque ist gegen Boulogne leicht favorisiert (48 % zu 28 %). In der Tabelle stehen sich Platz 5 und Platz 11 gegenüber. Heim-/Auswärtsbilanz: Dunkerque gewann 3 der letzten 5 Heimspiele, Boulogne 1 der letzten 5 Auswärtsspiele. Das letzte Duell (2026) endete 2:6 (Boulogne – Dunkerque). Das Modell erwartet eine offene Tor-Ausbeute (xG 1,6:1,2; über 2,5 Tore: 55 %, beide Teams treffen zu 57 %). Quoten-Hinweis: Das Modell hält Tipp 1 (Quote 2,43) für 8 Prozentpunkte wahrscheinlicher als der Markt.",
+     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: bestätigte Ausfälle, Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
+    },
+    {
+     "kickoff": "2027-01-02T19:00:00+01:00",
+     "home": "Grenoble",
+     "away": "Sochaux",
+     "homeIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/6994.png",
+     "awayIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/272.png",
+     "matchday": null,
+     "roundName": null,
+     "formHome": [
+      "N",
+      "S",
+      "N",
+      "N",
+      "N"
+     ],
+     "formAway": [
+      "N",
+      "N",
+      "N",
+      "U",
+      "U"
+     ],
+     "formHomeH": [
+      "U",
+      "N",
+      "N",
+      "S",
+      "N"
+     ],
+     "formAwayA": [
+      "U",
+      "N",
+      "N",
+      "N",
+      "U"
+     ],
+     "load14Home": 0,
+     "load14Away": 0,
+     "posHome": 18,
+     "posAway": 15,
+     "nTeams": 18,
+     "h2h": [],
+     "prediction": {
+      "pHome": 0.3772,
+      "pDraw": 0.3546,
+      "pAway": 0.2682,
+      "pOver25": 0.2095,
+      "pBtts": 0.2923,
+      "xgHome": 0.88,
+      "xgAway": 0.69,
+      "tipScore": "0:0",
+      "confidence": "hoch"
+     },
+     "pBtts": 0.2923,
+     "odds": {
+      "h": 2.51,
+      "d": 3.13,
+      "a": 3.0,
+      "src": "Pinnacle"
+     },
+     "value": {
+      "outcome": "X",
+      "edge": 0.0507,
+      "modelP": 0.3546,
+      "odds": 3.13
+     },
+     "scorersHome": [],
+     "scorersAway": [],
+     "scorersPeriod": "Saison",
+     "analysis": "Grenoble ist gegen Sochaux leicht favorisiert (38 % zu 27 %). In der Tabelle stehen sich Platz 18 und Platz 15 gegenüber. Heim-/Auswärtsbilanz: Grenoble gewann 1 der letzten 5 Heimspiele, Sochaux 0 der letzten 5 Auswärtsspiele. Das Modell erwartet eher wenige Tore (xG 0,9:0,7; über 2,5 Tore: 21 %, beide Teams treffen zu 29 %). Quoten-Hinweis: Das Modell hält Tipp X (Quote 3,13) für 5 Prozentpunkte wahrscheinlicher als der Markt.",
+     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: bestätigte Ausfälle, Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
+    },
+    {
+     "kickoff": "2027-01-02T19:00:00+01:00",
+     "home": "Montpellier",
+     "away": "Guingamp",
+     "homeIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/274.png",
+     "awayIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/171.png",
+     "matchday": null,
+     "roundName": null,
+     "formHome": [
+      "S",
+      "N",
+      "N",
+      "U",
+      "U"
+     ],
+     "formAway": [
+      "S",
+      "N",
+      "N",
+      "S",
+      "N"
+     ],
+     "formHomeH": [
+      "S",
+      "S",
+      "S",
+      "N",
+      "U"
+     ],
+     "formAwayA": [
+      "U",
+      "N",
+      "S",
+      "N",
+      "S"
+     ],
+     "load14Home": 0,
+     "load14Away": 0,
+     "posHome": 4,
+     "posAway": 13,
+     "nTeams": 18,
+     "h2h": [
+      {
+       "date": "30.01.2026",
+       "home": "Montpellier",
+       "away": "Guingamp",
+       "score": "3:1"
+      },
+      {
+       "date": "15.09.2025",
+       "home": "Guingamp",
+       "away": "Montpellier",
+       "score": "1:0"
+      }
+     ],
+     "prediction": {
+      "pHome": 0.5377,
+      "pDraw": 0.2729,
+      "pAway": 0.1895,
+      "pOver25": 0.3598,
+      "pBtts": 0.388,
+      "xgHome": 1.42,
+      "xgAway": 0.72,
+      "tipScore": "1:0",
+      "confidence": "hoch"
+     },
+     "pBtts": 0.388,
+     "odds": {
+      "h": 1.96,
+      "d": 3.6,
+      "a": 3.74,
+      "src": "Pinnacle"
+     },
+     "value": null,
+     "scorersHome": [
+      {
+       "name": "Nicolas Pays",
+       "goals": 5
+      }
+     ],
+     "scorersAway": [],
+     "scorersPeriod": "Saison",
+     "analysis": "Montpellier ist gegen Guingamp leicht favorisiert (54 % zu 19 %). In der Tabelle stehen sich Platz 4 und Platz 13 gegenüber. Heim-/Auswärtsbilanz: Montpellier gewann 3 der letzten 5 Heimspiele, Guingamp 2 der letzten 5 Auswärtsspiele. Das letzte Duell (2026) endete 3:1 (Montpellier – Guingamp). Das Modell erwartet eher wenige Tore (xG 1,4:0,7; über 2,5 Tore: 36 %, beide Teams treffen zu 39 %). Gefährlichste Torschützen: bei Montpellier Nicolas Pays (5 Tore).",
+     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: bestätigte Ausfälle, Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
+    },
+    {
+     "kickoff": "2027-01-02T19:00:00+01:00",
+     "home": "Rodez Aveyron",
+     "away": "Red Star FC 93",
+     "homeIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/7719.png",
+     "awayIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/11884.png",
+     "matchday": null,
+     "roundName": null,
+     "formHome": [
+      "S",
+      "N",
+      "S",
+      "N",
+      "N"
+     ],
+     "formAway": [
+      "N",
+      "N",
+      "S",
+      "N",
+      "S"
+     ],
+     "formHomeH": [
+      "N",
+      "N",
+      "N",
+      "S",
+      "N"
+     ],
+     "formAwayA": [
+      "S",
+      "S",
+      "N",
+      "N",
+      "N"
+     ],
+     "load14Home": 0,
+     "load14Away": 0,
+     "posHome": 14,
+     "posAway": 7,
+     "nTeams": 18,
+     "h2h": [
+      {
+       "date": "30.01.2026",
+       "home": "Rodez",
+       "away": "Red Star",
+       "score": "1:1"
+      },
+      {
+       "date": "04.10.2025",
+       "home": "Red Star",
+       "away": "Rodez",
+       "score": "1:1"
+      }
+     ],
+     "prediction": {
+      "pHome": 0.373,
+      "pDraw": 0.2507,
+      "pAway": 0.3763,
+      "pOver25": 0.5404,
+      "pBtts": 0.5753,
+      "xgHome": 1.42,
+      "xgAway": 1.42,
+      "tipScore": "1:1",
+      "confidence": "hoch"
+     },
+     "pBtts": 0.5753,
+     "odds": {
+      "h": 2.5,
+      "d": 3.4,
+      "a": 2.5,
+      "src": "William Hill"
+     },
+     "value": null,
+     "scorersHome": [
+      {
+       "name": "I. Baldé",
+       "goals": 5
+      }
+     ],
+     "scorersAway": [
+      {
+       "name": "Jovany Ikanga",
+       "goals": 6
+      },
+      {
+       "name": "Damien Durand",
+       "goals": 5
+      }
+     ],
+     "scorersPeriod": "Saison",
+     "analysis": "Zwischen Rodez Aveyron und Red Star FC 93 deutet das Modell auf ein Duell auf Augenhöhe hin (Sieg Rodez Aveyron 37 %, Unentschieden 25 %, Sieg Red Star FC 93 38 %). In der Tabelle stehen sich Platz 14 und Platz 7 gegenüber. Heim-/Auswärtsbilanz: Rodez Aveyron gewann 1 der letzten 5 Heimspiele, Red Star FC 93 2 der letzten 5 Auswärtsspiele. Das letzte Duell (2026) endete 1:1 (Rodez – Red Star). Das Modell erwartet eine offene Tor-Ausbeute (xG 1,4:1,4; über 2,5 Tore: 54 %, beide Teams treffen zu 58 %). Gefährlichste Torschützen: bei Red Star FC 93 Jovany Ikanga (6 Tore).",
+     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: bestätigte Ausfälle, Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren.",
+     "news": [
+      {
+       "title": "Fischers Frühstart und die Risiko-Abwägung im Fall Kohr",
+       "link": "https://www.kicker.de/fischers-fruehstart-und-die-risiko-abwaegung-im-fall-kohr-1284631/artikel#omrss"
+      },
+      {
+       "title": "Trotz Klausel: Stark auf Werder-Abschiedstour",
+       "link": "https://www.kicker.de/trotz-klausel-stark-auf-werder-abschiedstour-1284528/artikel#omrss"
+      }
+     ]
+    },
+    {
+     "kickoff": "2027-01-02T19:00:00+01:00",
+     "home": "Reims",
+     "away": "Laval",
+     "homeIcon": null,
+     "awayIcon": null,
+     "matchday": null,
+     "roundName": "Regular Season - 16",
+     "formHome": [
+      "S",
+      "N",
+      "N",
+      "S",
+      "S"
+     ],
+     "formAway": [
+      "S",
+      "N",
+      "S",
+      "U",
+      "N"
+     ],
+     "formHomeH": [
+      "U",
+      "U",
+      "S",
+      "S",
+      "N"
+     ],
+     "formAwayA": [
+      "N",
+      "N",
+      "N",
+      "N",
+      "U"
+     ],
+     "load14Home": 0,
+     "load14Away": 0,
+     "posHome": 3,
+     "posAway": 16,
+     "nTeams": 18,
+     "h2h": [
+      {
+       "date": "10.04.2026",
+       "home": "Laval",
+       "away": "Reims",
+       "score": "2:2"
+      },
+      {
+       "date": "08.12.2025",
+       "home": "Reims",
+       "away": "Laval",
+       "score": "4:0"
+      }
+     ],
+     "prediction": {
+      "pHome": 0.6738,
+      "pDraw": 0.1886,
+      "pAway": 0.1375,
+      "pOver25": 0.5946,
+      "pBtts": 0.5208,
+      "xgHome": 2.2,
+      "xgAway": 0.88,
+      "tipScore": "2:0",
+      "confidence": "hoch"
+     },
+     "pBtts": 0.5208,
+     "odds": {
+      "h": 1.74,
+      "d": 4.03,
+      "a": 4.28,
+      "src": "Pinnacle"
+     },
+     "value": {
+      "outcome": "1",
+      "edge": 0.1298,
+      "modelP": 0.6738,
+      "odds": 1.74
+     },
+     "scorersHome": [
+      {
+       "name": "Yaya Fofana",
+       "goals": 11
+      }
+     ],
+     "scorersAway": [
+      {
+       "name": "A. Kanté",
+       "goals": 5
+      },
+      {
+       "name": "E. Clavreul",
+       "goals": 4
+      }
+     ],
+     "scorersPeriod": "Saison",
+     "analysis": "Reims geht als klarer Favorit (67 %) in das Heimspiel gegen Laval. In der Tabelle stehen sich Platz 3 und Platz 16 gegenüber. Heim-/Auswärtsbilanz: Reims gewann 2 der letzten 5 Heimspiele, Laval 0 der letzten 5 Auswärtsspiele. Das letzte Duell (2026) endete 2:2 (Laval – Reims). Das Modell erwartet ein torreiches Spiel (xG 2,2:0,9; über 2,5 Tore: 59 %, beide Teams treffen zu 52 %). Gefährlichste Torschützen: bei Reims Yaya Fofana (11 Tore). Quoten-Hinweis: Das Modell hält Tipp 1 (Quote 1,74) für 13 Prozentpunkte wahrscheinlicher als der Markt.",
+     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: bestätigte Ausfälle, Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
+    }
+   ],
    "seasonHasStarted": true,
    "isCup": false
   },
@@ -335,7 +4261,114 @@
    "name": "Primeira Liga (Portugal)",
    "flag": "🇵🇹",
    "espn": "por.1",
-   "matches": [],
+   "matches": [
+    {
+     "kickoff": "2027-01-02T21:30:00+01:00",
+     "home": "Sporting CP",
+     "away": "Santa Clara",
+     "homeIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/2250.png",
+     "awayIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/12215.png",
+     "matchday": null,
+     "roundName": null,
+     "formHome": [
+      "U",
+      "S",
+      "S",
+      "S",
+      "N"
+     ],
+     "formAway": [
+      "S",
+      "U",
+      "N",
+      "U",
+      "S"
+     ],
+     "formHomeH": [],
+     "formAwayA": [
+      "S",
+      "S",
+      "S",
+      "S",
+      "N"
+     ],
+     "load14Home": 0,
+     "load14Away": 2,
+     "posHome": 3,
+     "posAway": 4,
+     "nTeams": 18,
+     "h2h": [
+      {
+       "date": "03.04.2026",
+       "home": "Sporting CP",
+       "away": "Santa Clara",
+       "score": "4:2"
+      },
+      {
+       "date": "18.12.2025",
+       "home": "Santa Clara",
+       "away": "Sporting CP",
+       "score": "2:3"
+      },
+      {
+       "date": "08.11.2025",
+       "home": "Santa Clara",
+       "away": "Sporting CP",
+       "score": "1:2"
+      },
+      {
+       "date": "12.04.2025",
+       "home": "Santa Clara",
+       "away": "Sporting CP",
+       "score": "0:1"
+      },
+      {
+       "date": "18.12.2024",
+       "home": "Sporting CP",
+       "away": "Santa Clara",
+       "score": "2:1"
+      }
+     ],
+     "prediction": {
+      "pHome": 0.5844,
+      "pDraw": 0.2154,
+      "pAway": 0.2002,
+      "pOver25": 0.5872,
+      "pBtts": 0.5658,
+      "xgHome": 1.98,
+      "xgAway": 1.07,
+      "tipScore": "1:1",
+      "confidence": "mittel"
+     },
+     "pBtts": 0.5658,
+     "odds": {
+      "h": 1.33,
+      "d": 4.8,
+      "a": 8.5,
+      "src": "William Hill"
+     },
+     "value": null,
+     "scorersHome": [
+      {
+       "name": "Luis Suárez",
+       "goals": 9
+      },
+      {
+       "name": "Rodrigo Zalazar",
+       "goals": 7
+      }
+     ],
+     "scorersAway": [
+      {
+       "name": "Gonçalo Paciência",
+       "goals": 5
+      }
+     ],
+     "scorersPeriod": "Saison",
+     "analysis": "Sporting CP geht als klarer Favorit (58 %) in das Heimspiel gegen Santa Clara. In der Tabelle stehen sich Platz 3 und Platz 4 gegenüber. Das letzte Duell (2026) endete 4:2 (Sporting CP – Santa Clara). Das Modell erwartet ein torreiches Spiel (xG 2,0:1,1; über 2,5 Tore: 59 %, beide Teams treffen zu 57 %). Gefährlichste Torschützen: bei Sporting CP Luis Suárez (9 Tore) und bei Santa Clara Gonçalo Paciência (5 Tore).",
+     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: bestätigte Ausfälle, Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
+    }
+   ],
    "seasonHasStarted": true,
    "isCup": false
   },
@@ -371,7 +4404,405 @@
    "name": "Premiership (Schottland)",
    "flag": "🏴󠁧󠁢󠁳󠁣󠁴󠁿",
    "espn": "sco.1",
-   "matches": [],
+   "matches": [
+    {
+     "kickoff": "2027-01-02T13:30:00+01:00",
+     "home": "Dundee",
+     "away": "Dundee United",
+     "homeIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/261.png",
+     "awayIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/264.png",
+     "matchday": null,
+     "roundName": null,
+     "formHome": [
+      "N",
+      "S",
+      "N",
+      "S",
+      "S"
+     ],
+     "formAway": [
+      "N",
+      "S",
+      "N",
+      "S",
+      "S"
+     ],
+     "formHomeH": [
+      "N",
+      "S",
+      "N",
+      "S",
+      "S"
+     ],
+     "formAwayA": [
+      "N",
+      "S",
+      "N",
+      "N",
+      "S"
+     ],
+     "load14Home": 4,
+     "load14Away": 4,
+     "posHome": 6,
+     "posAway": 4,
+     "nTeams": 12,
+     "h2h": [
+      {
+       "date": "22.08.2026",
+       "home": "Dundee United",
+       "away": "Dundee",
+       "score": "0:2"
+      },
+      {
+       "date": "26.04.2026",
+       "home": "Dundee United",
+       "away": "Dundee",
+       "score": "3:0"
+      },
+      {
+       "date": "15.03.2026",
+       "home": "Dundee",
+       "away": "Dundee United",
+       "score": "2:2"
+      },
+      {
+       "date": "03.01.2026",
+       "home": "Dundee United",
+       "away": "Dundee",
+       "score": "0:1"
+      },
+      {
+       "date": "31.08.2025",
+       "home": "Dundee",
+       "away": "Dundee United",
+       "score": "0:2"
+      }
+     ],
+     "prediction": {
+      "pHome": 0.3386,
+      "pDraw": 0.2491,
+      "pAway": 0.4123,
+      "pOver25": 0.5435,
+      "pBtts": 0.5761,
+      "xgHome": 1.35,
+      "xgAway": 1.51,
+      "tipScore": "1:1",
+      "confidence": "hoch"
+     },
+     "pBtts": 0.5761,
+     "odds": {
+      "h": 2.8,
+      "d": 3.6,
+      "a": 2.3,
+      "src": "Bet365"
+     },
+     "value": null,
+     "scorersHome": [
+      {
+       "name": "Zachary Sapsford",
+       "goals": 6
+      }
+     ],
+     "scorersAway": [
+      {
+       "name": "Zachary Sapsford",
+       "goals": 6
+      }
+     ],
+     "scorersPeriod": "Saison",
+     "analysis": "Zwischen Dundee und Dundee United deutet das Modell auf ein Duell auf Augenhöhe hin (Sieg Dundee 34 %, Unentschieden 25 %, Sieg Dundee United 41 %). In der Tabelle stehen sich Platz 6 und Platz 4 gegenüber. Heim-/Auswärtsbilanz: Dundee gewann 3 der letzten 5 Heimspiele, Dundee United 2 der letzten 5 Auswärtsspiele. Belastung beachten: Dundee (4 Ligaspiele in 14 Tagen) und Dundee United (4 Ligaspiele in 14 Tagen) stecken mitten in einer englischen Woche. Das letzte Duell (2026) endete 0:2 (Dundee United – Dundee). Das Modell erwartet eine offene Tor-Ausbeute (xG 1,4:1,5; über 2,5 Tore: 54 %, beide Teams treffen zu 58 %). Gefährlichste Torschützen: bei Dundee Zachary Sapsford (6 Tore) und bei Dundee United Zachary Sapsford (6 Tore).",
+     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: bestätigte Ausfälle, Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
+    },
+    {
+     "kickoff": "2027-01-02T16:00:00+01:00",
+     "home": "Falkirk",
+     "away": "Hibernian",
+     "homeIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/254.png",
+     "awayIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/258.png",
+     "matchday": null,
+     "roundName": null,
+     "formHome": [
+      "U",
+      "N",
+      "U",
+      "U",
+      "N"
+     ],
+     "formAway": [
+      "N",
+      "S",
+      "N",
+      "U",
+      "N"
+     ],
+     "formHomeH": [
+      "S",
+      "S",
+      "U",
+      "U",
+      "N"
+     ],
+     "formAwayA": [
+      "U",
+      "S",
+      "N",
+      "S",
+      "N"
+     ],
+     "load14Home": 2,
+     "load14Away": 2,
+     "posHome": 5,
+     "posAway": 10,
+     "nTeams": 12,
+     "h2h": [
+      {
+       "date": "17.10.2026",
+       "home": "Hibernian",
+       "away": "Falkirk",
+       "score": "1:2"
+      },
+      {
+       "date": "09.05.2026",
+       "home": "Falkirk",
+       "away": "Hibernian",
+       "score": "1:3"
+      },
+      {
+       "date": "24.01.2026",
+       "home": "Falkirk",
+       "away": "Hibernian",
+       "score": "4:1"
+      },
+      {
+       "date": "06.12.2025",
+       "home": "Hibernian",
+       "away": "Falkirk",
+       "score": "3:0"
+      },
+      {
+       "date": "23.09.2025",
+       "home": "Falkirk",
+       "away": "Hibernian",
+       "score": "2:2"
+      }
+     ],
+     "prediction": {
+      "pHome": 0.4103,
+      "pDraw": 0.2712,
+      "pAway": 0.3185,
+      "pOver25": 0.4454,
+      "pBtts": 0.4978,
+      "xgHome": 1.32,
+      "xgAway": 1.13,
+      "tipScore": "1:1",
+      "confidence": "hoch"
+     },
+     "pBtts": 0.4978,
+     "odds": {
+      "h": 2.8,
+      "d": 3.3,
+      "a": 2.3,
+      "src": "William Hill"
+     },
+     "value": null,
+     "scorersHome": [
+      {
+       "name": "Jacob Murrell",
+       "goals": 9
+      }
+     ],
+     "scorersAway": [
+      {
+       "name": "Owen Elding",
+       "goals": 6
+      }
+     ],
+     "scorersPeriod": "Saison",
+     "analysis": "Falkirk ist gegen Hibernian leicht favorisiert (41 % zu 32 %). In der Tabelle stehen sich Platz 5 und Platz 11 gegenüber. Heim-/Auswärtsbilanz: Falkirk gewann 2 der letzten 5 Heimspiele, Hibernian 2 der letzten 5 Auswärtsspiele. Das letzte Duell (2026) endete 1:2 (Hibernian – Falkirk). Das Modell erwartet eher wenige Tore (xG 1,3:1,1; über 2,5 Tore: 45 %, beide Teams treffen zu 50 %). Gefährlichste Torschützen: bei Falkirk Jacob Murrell (9 Tore) und bei Hibernian Owen Elding (6 Tore).",
+     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: bestätigte Ausfälle, Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
+    },
+    {
+     "kickoff": "2027-01-02T16:00:00+01:00",
+     "home": "Heart of Midlothian",
+     "away": "Kilmarnock",
+     "homeIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/262.png",
+     "awayIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/260.png",
+     "matchday": null,
+     "roundName": null,
+     "formHome": [
+      "S",
+      "S",
+      "N",
+      "S",
+      "U"
+     ],
+     "formAway": [
+      "N",
+      "S",
+      "S",
+      "N",
+      "N"
+     ],
+     "formHomeH": [],
+     "formAwayA": [
+      "N",
+      "N",
+      "S",
+      "S",
+      "N"
+     ],
+     "load14Home": 0,
+     "load14Away": 2,
+     "posHome": 3,
+     "posAway": 11,
+     "nTeams": 12,
+     "h2h": [
+      {
+       "date": "19.09.2026",
+       "home": "Kilmarnock",
+       "away": "Heart Of Midlothian",
+       "score": "1:1"
+      },
+      {
+       "date": "14.03.2026",
+       "home": "Kilmarnock",
+       "away": "Heart Of Midlothian",
+       "score": "1:0"
+      },
+      {
+       "date": "03.12.2025",
+       "home": "Heart Of Midlothian",
+       "away": "Kilmarnock",
+       "score": "1:1"
+      },
+      {
+       "date": "18.10.2025",
+       "home": "Kilmarnock",
+       "away": "Heart Of Midlothian",
+       "score": "0:3"
+      },
+      {
+       "date": "18.05.2025",
+       "home": "Kilmarnock",
+       "away": "Heart Of Midlothian",
+       "score": "0:1"
+      }
+     ],
+     "prediction": {
+      "pHome": 0.6844,
+      "pDraw": 0.168,
+      "pAway": 0.1472,
+      "pOver25": 0.7197,
+      "pBtts": 0.6298,
+      "xgHome": 2.59,
+      "xgAway": 1.14,
+      "tipScore": "2:1",
+      "confidence": "mittel"
+     },
+     "pBtts": 0.6298,
+     "odds": {
+      "h": 1.4,
+      "d": 4.8,
+      "a": 6.5,
+      "src": "William Hill"
+     },
+     "value": null,
+     "scorersHome": [
+      {
+       "name": "Cláudio Braga",
+       "goals": 11
+      }
+     ],
+     "scorersAway": [
+      {
+       "name": "Greg Kiltie",
+       "goals": 8
+      }
+     ],
+     "scorersPeriod": "Saison",
+     "analysis": "Heart of Midlothian geht als klarer Favorit (68 %) in das Heimspiel gegen Kilmarnock. In der Tabelle stehen sich Platz 3 und Platz 11 gegenüber. Das letzte Duell (2026) endete 1:1 (Kilmarnock – Heart Of Midlothian). Das Modell erwartet ein torreiches Spiel (xG 2,6:1,1; über 2,5 Tore: 72 %, beide Teams treffen zu 63 %). Gefährlichste Torschützen: bei Heart of Midlothian Cláudio Braga (11 Tore) und bei Kilmarnock Greg Kiltie (8 Tore).",
+     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: bestätigte Ausfälle, Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
+    },
+    {
+     "kickoff": "2027-01-02T16:00:00+01:00",
+     "home": "Motherwell",
+     "away": "St Johnstone",
+     "homeIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/266.png",
+     "awayIcon": "https://a.espncdn.com/i/teamlogos/soccer/500/267.png",
+     "matchday": null,
+     "roundName": null,
+     "formHome": [
+      "U",
+      "N",
+      "N",
+      "S",
+      "U"
+     ],
+     "formAway": [
+      "S",
+      "N",
+      "N",
+      "U",
+      "N"
+     ],
+     "formHomeH": [
+      "S",
+      "N",
+      "S",
+      "N",
+      "S"
+     ],
+     "formAwayA": [
+      "U",
+      "N",
+      "S",
+      "N",
+      "U"
+     ],
+     "load14Home": 2,
+     "load14Away": 2,
+     "posHome": 7,
+     "posAway": 8,
+     "nTeams": 12,
+     "h2h": [
+      {
+       "date": "28.10.2026",
+       "home": "St Johnstone",
+       "away": "Motherwell",
+       "score": "2:2"
+      }
+     ],
+     "prediction": {
+      "pHome": 0.5256,
+      "pDraw": 0.2208,
+      "pAway": 0.2536,
+      "pOver25": 0.6259,
+      "pBtts": 0.6202,
+      "xgHome": 1.94,
+      "xgAway": 1.29,
+      "tipScore": "1:1",
+      "confidence": "hoch"
+     },
+     "pBtts": 0.6202,
+     "odds": {
+      "h": 1.85,
+      "d": 3.6,
+      "a": 3.75,
+      "src": "William Hill"
+     },
+     "value": null,
+     "scorersHome": [],
+     "scorersAway": [
+      {
+       "name": "Josh Fowler",
+       "goals": 6
+      }
+     ],
+     "scorersPeriod": "Saison",
+     "analysis": "Motherwell ist gegen St Johnstone leicht favorisiert (53 % zu 25 %). In der Tabelle stehen sich Platz 7 und Platz 8 gegenüber. Heim-/Auswärtsbilanz: Motherwell gewann 3 der letzten 5 Heimspiele, St Johnstone 1 der letzten 5 Auswärtsspiele. Das letzte Duell (2026) endete 2:2 (St Johnstone – Motherwell). Das Modell erwartet ein torreiches Spiel (xG 1,9:1,3; über 2,5 Tore: 63 %, beide Teams treffen zu 62 %). Gefährlichste Torschützen: bei St Johnstone Josh Fowler (6 Tore).",
+     "basis": "Datenbasis: Poisson-Modell aus den letzten 12 Spielen beider Teams (alle Wettbewerbe), Heim/Auswärts-Form, Tabelle, Quoten (nur Vergleich, kein Modell-Input). Nicht in den Zahlen enthalten: bestätigte Ausfälle, Aufstellungen (erst ~1 h vor Anpfiff), xG-Detaildaten, Trainerwechsel/Motivation, Saisonziele – bei knappen Wahrscheinlichkeiten entsprechend vorsichtig interpretieren."
+    }
+   ],
    "seasonHasStarted": true,
    "isCup": false
   },
@@ -468,7 +4899,7 @@
    "n": 1745,
    "correct": 179
   },
-  "open": 58,
+  "open": 75,
   "value": {
    "n": 303,
    "correct": 121,
