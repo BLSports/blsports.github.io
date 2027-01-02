@@ -59,8 +59,8 @@
 <!--[if IE 8]>    <html class="no-js ie8 oldie" lang="en-US"> <![endif]-->
 <!--[if gt IE 8]><!--> <html class="no-js" lang="en-US"> <!
 total 8
-drwxr-xr-x  2 runner runner 4096 Jan  2 02:25 .
-drwxrwxrwt 13 root   root   4096 Jan  2 02:25 ..
+drwxr-xr-x  2 runner runner 4096 Jan  2 10:55 .
+drwxrwxrwt 12 root   root   4096 Jan  2 10:55 ..
   WARN: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/scoreboard?dates=20250701-20250928&limit=1000 nicht erreichbar (HTTP Error 400: Bad Request)
   WARN: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/scoreboard?dates=20250929-20251227&limit=1000 nicht erreichbar (HTTP Error 400: Bad Request)
   WARN: https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/scoreboard?dates=20251228-20260327&limit=1000 nicht erreichbar (HTTP Error 400: Bad Request)
@@ -188,11 +188,11 @@ drwxrwxrwt 13 root   root   4096 Jan  2 02:25 ..
   WARN: https://site.api.espn.com/apis/site/v2/sports/soccer/irl.1/scoreboard?dates=20261223-20270102&limit=1000 nicht erreichbar (HTTP Error 400: Bad Request)
   WARN: https://site.api.espn.com/apis/site/v2/sports/soccer/irl.1/scoreboard?dates=20270102-20270502&limit=50 nicht erreichbar (HTTP Error 400: Bad Request)
   WARN premium: https://tennis-api-atp-wta-itf.p.rapidapi.com/tennis/v2/atp/ranking/singles -> HTTP 403: {"message":"You are not subscribed to this API."}
-  WARN premium: https://tennis-api-atp-wta-itf.p.rapidapi.com/tennis/v2/atp/rankings/singles -> HTTP 429: {"message":"Too many requests"}
-  WARN premium: https://tennis-api-atp-wta-itf.p.rapidapi.com/tennis/v2/atp/ranking/singles -> HTTP 403: {"message":"You are not subscribed to this API."}
-  WARN premium: https://tennis-api-atp-wta-itf.p.rapidapi.com/tennis/v2/ms-api/atp/ranking/singles -> HTTP 429: {"message":"Too many requests"}
-  WARN premium: https://tennis-api-atp-wta-itf.p.rapidapi.com/tennis/v2/wta/ranking/singles -> HTTP 403: {"message":"You are not subscribed to this API."}
-  WARN premium: https://tennis-api-atp-wta-itf.p.rapidapi.com/tennis/v2/wta/rankings/singles -> HTTP 429: {"message":"Too many requests"}
+  WARN premium: https://tennis-api-atp-wta-itf.p.rapidapi.com/tennis/v2/atp/rankings/singles -> HTTP 403: {"message":"You are not subscribed to this API."}
+  WARN premium: https://tennis-api-atp-wta-itf.p.rapidapi.com/tennis/v2/atp/ranking/singles -> HTTP 429: {"message":"Too many requests"}
+  WARN premium: https://tennis-api-atp-wta-itf.p.rapidapi.com/tennis/v2/ms-api/atp/ranking/singles -> HTTP 403: {"message":"You are not subscribed to this API."}
+  WARN premium: https://tennis-api-atp-wta-itf.p.rapidapi.com/tennis/v2/wta/ranking/singles -> HTTP 429: {"message":"Too many requests"}
+  WARN premium: https://tennis-api-atp-wta-itf.p.rapidapi.com/tennis/v2/wta/rankings/singles -> HTTP 403: {"message":"You are not subscribed to this API."}
   WARN premium: https://tennis-api-atp-wta-itf.p.rapidapi.com/tennis/v2/wta/ranking/singles -> HTTP 403: {"message":"You are not subscribed to this API."}
   WARN premium: https://tennis-api-atp-wta-itf.p.rapidapi.com/tennis/v2/ms-api/wta/ranking/singles -> HTTP 429: {"message":"Too many requests"}
   WARN: https://www.tennis-data.co.uk/2023/2023.xlsx nicht erreichbar (binaer)
@@ -300,7 +300,7 @@ fixtures.csv: 132 Spiele mit Quoten
 == Premier Division (Irland) ==
   0 Ergebnisse geladen
   0 Spiele in den naechsten 3 Tagen
-  Kicker-News: 35 Schlagzeilen geladen
+  Kicker-News: 36 Schlagzeilen geladen
 == Tennis ==
   Rankings: ATP 150, WTA 150
   Tiefe Rankings (MatchStat): ATP 0, WTA 0
@@ -308,8 +308,8 @@ fixtures.csv: 132 Spiele mit Quoten
   Elo ATP: 0 Spieler bewertet
   Elo WTA: 0 Spieler bewertet
   Tennis-Quoten zugeordnet: 0
-  78 Tennis-Matches in den naechsten 3 Tagen
-  5 Tennis-Matches heute bereits beendet
-  Tipp-Log: 8086 Eintraege, 5390 ausgewertet, 3192 richtig
-  Premium-Abrufe: Tennis 10, Fussball 152 (Tennis AKTIV, Fussball AKTIV)
+  111 Tennis-Matches in den naechsten 3 Tagen
+  23 Tennis-Matches heute bereits beendet
+  Tipp-Log: 8118 Eintraege, 5406 ausgewertet, 3204 richtig
+  Premium-Abrufe: Tennis 10, Fussball 170 (Tennis AKTIV, Fussball AKTIV)
 OK -> /home/runner/work/blsports.github.io/blsports.github.io/scripts/../data/data.json
